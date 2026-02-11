@@ -32,33 +32,9 @@
               "fl_point": 0
             },
             {
-              "position": 60,
-              "driver": "72:56.64",
-              "team": "1:12.64",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
               "position": 2,
-              "driver": "15",
-              "team": "4",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "73:16.78",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 12,
-              "driver": "5",
-              "team": "Pierre Gäsly",
+              "driver": "Pierre Gäsly",
+              "team": "5",
               "laps": null,
               "total_time": null,
               "avg_lap": "73:17.91",
@@ -68,7 +44,7 @@
               "fl_point": 0
             },
             {
-              "position": 6,
+              "position": 3,
               "driver": "Nico Wagler",
               "team": "Opel Performance Motorsport",
               "laps": 60,
@@ -80,33 +56,9 @@
               "fl_point": 0
             },
             {
-              "position": 60,
-              "driver": "73:26.16",
-              "team": "1:12.77",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 2,
-              "driver": "4",
-              "team": "9",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "74:40.82",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 2,
-              "driver": "10",
-              "team": "Kenny Kleeberg",
+              "position": 4,
+              "driver": "Kenny Kleeberg",
+              "team": "10",
               "laps": null,
               "total_time": null,
               "avg_lap": "74:41.89",
@@ -116,7 +68,7 @@
               "fl_point": 1
             },
             {
-              "position": 11,
+              "position": 5,
               "driver": "Maximalian Verstoppen",
               "team": "DHL Racing",
               "laps": 60,
@@ -128,33 +80,9 @@
               "fl_point": 0
             },
             {
-              "position": 60,
-              "driver": "75:43.31",
-              "team": "1:15.38",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 2,
-              "driver": "0",
-              "team": "14",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "75:48.01",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
-              "driver": "15",
-              "team": "Richard Verschoor",
+              "position": 6,
+              "driver": "Richard Verschoor",
+              "team": "15",
               "laps": null,
               "total_time": null,
               "avg_lap": "76:07.44",
@@ -164,7 +92,7 @@
               "fl_point": 0
             },
             {
-              "position": 16,
+              "position": 7,
               "driver": "Sebastian Veuttel",
               "team": "Mercedes-AMG Petronas",
               "laps": 60,
@@ -176,33 +104,9 @@
               "fl_point": 0
             },
             {
-              "position": 60,
-              "driver": "76:34.04",
-              "team": "1:16.24",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "0",
-              "team": "19",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "77:32.87",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
-              "driver": "20",
-              "team": "Marcus Webberton",
+              "position": 8,
+              "driver": "Marcus Webberton",
+              "team": "20",
               "laps": null,
               "total_time": null,
               "avg_lap": "77:36.30",
@@ -354,33 +258,9 @@
               "fl_point": 0
             },
             {
-              "position": 62,
-              "driver": "73:47.61",
-              "team": "1:10.77",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "12",
-              "team": "5",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "74:18.92",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 10,
-              "driver": "6",
-              "team": "Kai Hai",
+              "position": 3,
+              "driver": "Kai Hai",
+              "team": "6",
               "laps": null,
               "total_time": null,
               "avg_lap": "74:29.04",
@@ -390,7 +270,7 @@
               "fl_point": 0
             },
             {
-              "position": 7,
+              "position": 4,
               "driver": "Johannes Lötschi",
               "team": "Opel Performance Motorsport",
               "laps": 62,
@@ -402,33 +282,9 @@
               "fl_point": 0
             },
             {
-              "position": 62,
-              "driver": "74:41.60",
-              "team": "1:11.67",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "2",
-              "team": "10",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "74:55.96",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "11",
-              "team": "Luca Jaculi",
+              "position": 5,
+              "driver": "Luca Jaculi",
+              "team": "11",
               "laps": null,
               "total_time": null,
               "avg_lap": "75:07.94",
@@ -438,7 +294,7 @@
               "fl_point": 0
             },
             {
-              "position": 12,
+              "position": 6,
               "driver": "Maximalian Verstoppen",
               "team": "DHL Racing",
               "laps": 62,
@@ -450,33 +306,9 @@
               "fl_point": 0
             },
             {
-              "position": 62,
-              "driver": "76:24.64",
-              "team": "1:13.04",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 3,
-              "driver": "0",
-              "team": "15",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "76:54.01",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 0,
-              "driver": "16",
-              "team": "Louis Schinkton",
+              "position": 7,
+              "driver": "Louis Schinkton",
+              "team": "16",
               "laps": null,
               "total_time": null,
               "avg_lap": "77:04.10",
@@ -486,7 +318,7 @@
               "fl_point": 0
             },
             {
-              "position": 17,
+              "position": 8,
               "driver": "Sebastian Veuttel",
               "team": "Mercedes-AMG Petronas",
               "laps": 62,
@@ -498,31 +330,7 @@
               "fl_point": 0
             },
             {
-              "position": 62,
-              "driver": "77:28.81",
-              "team": "1:14.02",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "0",
-              "team": "20",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "38:30.37",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 0,
+              "position": 9,
               "driver": "",
               "team": "",
               "laps": null,
@@ -664,45 +472,9 @@
               "fl_point": 0
             },
             {
-              "position": 58,
-              "driver": "72:30.93",
-              "team": "1:14.66",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": 3,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 58,
-              "driver": "72:40.77",
-              "team": "1:14.18",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "12",
-              "team": "5",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "73:39.82",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 10,
-              "driver": "6",
-              "team": "Kai Hai",
+              "position": 2,
+              "driver": "Kai Hai",
+              "team": "6",
               "laps": null,
               "total_time": null,
               "avg_lap": "73:44.36",
@@ -712,7 +484,7 @@
               "fl_point": 0
             },
             {
-              "position": 7,
+              "position": 3,
               "driver": "Ronny Rongus",
               "team": "ADAC Racing Team",
               "laps": 58,
@@ -724,33 +496,9 @@
               "fl_point": 0
             },
             {
-              "position": 58,
-              "driver": "73:49.08",
-              "team": "1:16.04",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "2",
-              "team": "10",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "74:19.60",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "11",
-              "team": "Max Mustermann",
+              "position": 4,
+              "driver": "Max Mustermann",
+              "team": "11",
               "laps": null,
               "total_time": null,
               "avg_lap": "74:20.77",
@@ -760,7 +508,7 @@
               "fl_point": 0
             },
             {
-              "position": 12,
+              "position": 5,
               "driver": "Sebastian Veuttel",
               "team": "Mercedes-AMG Petronas",
               "laps": 58,
@@ -772,33 +520,9 @@
               "fl_point": 0
             },
             {
-              "position": 58,
-              "driver": "74:49.21",
-              "team": "1:17.03",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 2,
-              "driver": "0",
-              "team": "15",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "75:09.88",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
-              "driver": "16",
-              "team": "Nico Hölkenberg",
+              "position": 6,
+              "driver": "Nico Hölkenberg",
+              "team": "16",
               "laps": null,
               "total_time": null,
               "avg_lap": "75:20.42",
@@ -808,7 +532,7 @@
               "fl_point": 0
             },
             {
-              "position": 17,
+              "position": 7,
               "driver": "Luca Jaculi",
               "team": "SAP VW Motorsport",
               "laps": 58,
@@ -820,31 +544,7 @@
               "fl_point": 0
             },
             {
-              "position": 58,
-              "driver": "75:59.97",
-              "team": "1:17.55",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "0",
-              "team": "20",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "76:39.87",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
+              "position": 8,
               "driver": "",
               "team": "",
               "laps": null,
@@ -986,45 +686,9 @@
               "fl_point": 0
             },
             {
-              "position": 72,
-              "driver": "80:46.72",
-              "team": "1:06.77",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": 3,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 72,
-              "driver": "81:16.41",
-              "team": "1:07.15",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "12",
-              "team": "5",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "81:25.90",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 10,
-              "driver": "6",
-              "team": "Max Mustermann",
+              "position": 2,
+              "driver": "Max Mustermann",
+              "team": "6",
               "laps": null,
               "total_time": null,
               "avg_lap": "81:30.43",
@@ -1034,7 +698,7 @@
               "fl_point": 0
             },
             {
-              "position": 7,
+              "position": 3,
               "driver": "Fernando Rookie",
               "team": "DHL Racing",
               "laps": 72,
@@ -1046,33 +710,9 @@
               "fl_point": 0
             },
             {
-              "position": 72,
-              "driver": "81:38.04",
-              "team": "1:07.47",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "2",
-              "team": "10",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "82:01.08",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 1,
-              "driver": "11",
-              "team": "Fritz Schibidi",
+              "position": 4,
+              "driver": "Fritz Schibidi",
+              "team": "11",
               "laps": null,
               "total_time": null,
               "avg_lap": "82:26.68",
@@ -1082,7 +722,7 @@
               "fl_point": 0
             },
             {
-              "position": 12,
+              "position": 5,
               "driver": "Luca Jaculi",
               "team": "SAP VW Motorsport",
               "laps": 72,
@@ -1094,33 +734,9 @@
               "fl_point": 0
             },
             {
-              "position": 72,
-              "driver": "82:39.15",
-              "team": "1:08.06",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "0",
-              "team": "15",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "83:22.41",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
-              "driver": "16",
-              "team": "Johannes Lötschi",
+              "position": 6,
+              "driver": "Johannes Lötschi",
+              "team": "16",
               "laps": null,
               "total_time": null,
               "avg_lap": "84:13.61",
@@ -1130,7 +746,7 @@
               "fl_point": 0
             },
             {
-              "position": 17,
+              "position": 7,
               "driver": "Sebastian Veuttel",
               "team": "Mercedes-AMG Petronas",
               "laps": 72,
@@ -1142,31 +758,7 @@
               "fl_point": 0
             },
             {
-              "position": 72,
-              "driver": "84:37.33",
-              "team": "1:09.71",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 3,
-              "driver": "0",
-              "team": "20",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "85:24.14",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
+              "position": 8,
               "driver": "",
               "team": "",
               "laps": null,
@@ -1308,45 +900,9 @@
               "fl_point": 0
             },
             {
-              "position": 55,
-              "driver": "73:05.11",
-              "team": "1:19.34",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": 3,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 55,
-              "driver": "73:06.47",
-              "team": "1:19.07",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
               "position": 2,
-              "driver": "12",
-              "team": "5",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "74:47.88",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 10,
-              "driver": "6",
-              "team": "Hennes Gelfert",
+              "driver": "Hennes Gelfert",
+              "team": "6",
               "laps": null,
               "total_time": null,
               "avg_lap": "75:05.95",
@@ -1356,7 +912,7 @@
               "fl_point": 0
             },
             {
-              "position": 7,
+              "position": 3,
               "driver": "Kenny Kleeberg",
               "team": "SAP VW Motorsport",
               "laps": 55,
@@ -1368,33 +924,9 @@
               "fl_point": 0
             },
             {
-              "position": 55,
-              "driver": "75:47.31",
-              "team": "1:22.02",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "2",
-              "team": "10",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "76:00.99",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "11",
-              "team": "Max Mustermann",
+              "position": 4,
+              "driver": "Max Mustermann",
+              "team": "11",
               "laps": null,
               "total_time": null,
               "avg_lap": "76:02.23",
@@ -1404,7 +936,7 @@
               "fl_point": 0
             },
             {
-              "position": 12,
+              "position": 5,
               "driver": "Richard Verschoor",
               "team": "Audi WD-40 Racing",
               "laps": 55,
@@ -1416,33 +948,9 @@
               "fl_point": 0
             },
             {
-              "position": 55,
-              "driver": "76:43.95",
-              "team": "1:22.95",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 2,
-              "driver": "0",
-              "team": "15",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "77:15.02",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 0,
-              "driver": "16",
-              "team": "Johannes Lötschi",
+              "position": 6,
+              "driver": "Johannes Lötschi",
+              "team": "16",
               "laps": null,
               "total_time": null,
               "avg_lap": "77:17.18",
@@ -1452,7 +960,7 @@
               "fl_point": 0
             },
             {
-              "position": 17,
+              "position": 7,
               "driver": "Marcus Webberton",
               "team": "Audi Redline Racing",
               "laps": 55,
@@ -1464,31 +972,7 @@
               "fl_point": 0
             },
             {
-              "position": 45,
-              "driver": "60:35.44",
-              "team": "1:20.30",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 2,
-              "driver": "0",
-              "team": "20",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "27:45.41",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 0,
+              "position": 8,
               "driver": "",
               "team": "",
               "laps": null,
@@ -1642,33 +1126,9 @@
               "fl_point": 0
             },
             {
-              "position": 64,
-              "driver": "76:00.95",
-              "team": "1:10.61",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 2,
-              "driver": "12",
-              "team": "5",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "76:25.93",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 10,
-              "driver": "6",
-              "team": "Charlie Löckle",
+              "position": 3,
+              "driver": "Charlie Löckle",
+              "team": "6",
               "laps": null,
               "total_time": null,
               "avg_lap": "76:53.88",
@@ -1678,7 +1138,7 @@
               "fl_point": 0
             },
             {
-              "position": 7,
+              "position": 4,
               "driver": "Fritz Schibidi",
               "team": "Porsche Motorsport",
               "laps": 64,
@@ -1690,33 +1150,9 @@
               "fl_point": 0
             },
             {
-              "position": 64,
-              "driver": "78:14.87",
-              "team": "1:13.03",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 2,
-              "driver": "2",
-              "team": "10",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "78:23.87",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "11",
-              "team": "Pierre Gäsly",
+              "position": 5,
+              "driver": "Pierre Gäsly",
+              "team": "11",
               "laps": null,
               "total_time": null,
               "avg_lap": "78:34.25",
@@ -1726,7 +1162,7 @@
               "fl_point": 0
             },
             {
-              "position": 12,
+              "position": 6,
               "driver": "Ralf Zumacher",
               "team": "Porsche Motorsport",
               "laps": 64,
@@ -1738,33 +1174,9 @@
               "fl_point": 0
             },
             {
-              "position": 64,
-              "driver": "79:02.20",
-              "team": "1:13.79",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 3,
-              "driver": "0",
-              "team": "15",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "79:20.07",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
-              "driver": "16",
-              "team": "Luca Jaculi",
+              "position": 7,
+              "driver": "Luca Jaculi",
+              "team": "16",
               "laps": null,
               "total_time": null,
               "avg_lap": "79:26.34",
@@ -1774,7 +1186,7 @@
               "fl_point": 0
             },
             {
-              "position": 17,
+              "position": 8,
               "driver": "Louis Schinkton",
               "team": "Mercedes-AMG Petronas",
               "laps": 64,
@@ -1786,31 +1198,7 @@
               "fl_point": 0
             },
             {
-              "position": 64,
-              "driver": "80:08.79",
-              "team": "1:14.48",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 3,
-              "driver": "0",
-              "team": "20",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "80:55.38",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
+              "position": 9,
               "driver": "",
               "team": "",
               "laps": null,
@@ -1964,33 +1352,9 @@
               "fl_point": 0
             },
             {
-              "position": 57,
-              "driver": "73:25.07",
-              "team": "1:16.92",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 2,
-              "driver": "12",
-              "team": "5",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "74:11.87",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 10,
-              "driver": "6",
-              "team": "Kenny Kleeberg",
+              "position": 3,
+              "driver": "Kenny Kleeberg",
+              "team": "6",
               "laps": null,
               "total_time": null,
               "avg_lap": "74:18.37",
@@ -2000,7 +1364,7 @@
               "fl_point": 0
             },
             {
-              "position": 7,
+              "position": 4,
               "driver": "Charlie Löckle",
               "team": "Liqui Moly Motorsport",
               "laps": 57,
@@ -2012,33 +1376,9 @@
               "fl_point": 0
             },
             {
-              "position": 57,
-              "driver": "74:25.62",
-              "team": "1:17.97",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "2",
-              "team": "10",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "75:20.06",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 1,
-              "driver": "11",
-              "team": "Sebastian Veuttel",
+              "position": 5,
+              "driver": "Sebastian Veuttel",
+              "team": "11",
               "laps": null,
               "total_time": null,
               "avg_lap": "75:20.34",
@@ -2048,7 +1388,7 @@
               "fl_point": 0
             },
             {
-              "position": 12,
+              "position": 6,
               "driver": "Fritz Schibidi",
               "team": "Porsche Motorsport",
               "laps": 57,
@@ -2060,33 +1400,9 @@
               "fl_point": 0
             },
             {
-              "position": 57,
-              "driver": "75:46.65",
-              "team": "1:19.40",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "0",
-              "team": "15",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "77:12.77",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
-              "driver": "16",
-              "team": "Johannes Lötschi",
+              "position": 7,
+              "driver": "Johannes Lötschi",
+              "team": "16",
               "laps": null,
               "total_time": null,
               "avg_lap": "77:16.68",
@@ -2096,7 +1412,7 @@
               "fl_point": 0
             },
             {
-              "position": 17,
+              "position": 8,
               "driver": "Kai Hai",
               "team": "DEKRA BMW Motorsport",
               "laps": 57,
@@ -2108,31 +1424,7 @@
               "fl_point": 0
             },
             {
-              "position": 57,
-              "driver": "77:48.54",
-              "team": "1:21.55",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "0",
-              "team": "20",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "33:02.76",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
+              "position": 9,
               "driver": "",
               "team": "",
               "laps": null,
@@ -2286,33 +1578,9 @@
               "fl_point": 0
             },
             {
-              "position": 70,
-              "driver": "80:22.70",
-              "team": "1:08.61",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
               "position": 3,
-              "driver": "12",
-              "team": "5",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "80:42.30",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 10,
-              "driver": "6",
-              "team": "Ronny Rongus",
+              "driver": "Ronny Rongus",
+              "team": "6",
               "laps": null,
               "total_time": null,
               "avg_lap": "80:44.80",
@@ -2322,7 +1590,7 @@
               "fl_point": 0
             },
             {
-              "position": 7,
+              "position": 4,
               "driver": "Sebastian Veuttel",
               "team": "Mercedes-AMG Petronas",
               "laps": 70,
@@ -2334,33 +1602,9 @@
               "fl_point": 0
             },
             {
-              "position": 70,
-              "driver": "81:39.28",
-              "team": "1:09.70",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 2,
-              "driver": "2",
-              "team": "10",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "81:53.02",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "11",
-              "team": "Max Mustermann",
+              "position": 5,
+              "driver": "Max Mustermann",
+              "team": "11",
               "laps": null,
               "total_time": null,
               "avg_lap": "82:13.07",
@@ -2370,7 +1614,7 @@
               "fl_point": 0
             },
             {
-              "position": 12,
+              "position": 6,
               "driver": "Richard Verschoor",
               "team": "Audi WD-40 Racing",
               "laps": 70,
@@ -2382,33 +1626,9 @@
               "fl_point": 0
             },
             {
-              "position": 70,
-              "driver": "82:29.34",
-              "team": "1:10.10",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 2,
-              "driver": "0",
-              "team": "15",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "83:41.39",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 0,
-              "driver": "16",
-              "team": "Maximalian Verstoppen",
+              "position": 7,
+              "driver": "Maximalian Verstoppen",
+              "team": "16",
               "laps": null,
               "total_time": null,
               "avg_lap": "83:56.45",
@@ -2418,7 +1638,7 @@
               "fl_point": 0
             },
             {
-              "position": 17,
+              "position": 8,
               "driver": "Luca Jaculi",
               "team": "SAP VW Motorsport",
               "laps": 70,
@@ -2430,31 +1650,7 @@
               "fl_point": 0
             },
             {
-              "position": 70,
-              "driver": "84:44.54",
-              "team": "1:11.82",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 2,
-              "driver": "0",
-              "team": "20",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "58:12.59",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
+              "position": 9,
               "driver": "",
               "team": "",
               "laps": null,
@@ -2596,45 +1792,9 @@
               "fl_point": 0
             },
             {
-              "position": 74,
-              "driver": "78:39.72",
-              "team": "1:03.50",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": 3,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 74,
-              "driver": "79:03.85",
-              "team": "1:03.60",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
               "position": 2,
-              "driver": "12",
-              "team": "5",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "80:02.20",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 10,
-              "driver": "6",
-              "team": "Kenny Kleeberg",
+              "driver": "Kenny Kleeberg",
+              "team": "6",
               "laps": null,
               "total_time": null,
               "avg_lap": "81:28.56",
@@ -2644,7 +1804,7 @@
               "fl_point": 0
             },
             {
-              "position": 7,
+              "position": 3,
               "driver": "Fritz Schibidi",
               "team": "Porsche Motorsport",
               "laps": 74,
@@ -2656,33 +1816,9 @@
               "fl_point": 0
             },
             {
-              "position": 74,
-              "driver": "82:09.25",
-              "team": "1:06.08",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "2",
-              "team": "10",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "83:07.42",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "11",
-              "team": "Ralf Zumacher",
+              "position": 4,
+              "driver": "Ralf Zumacher",
+              "team": "11",
               "laps": null,
               "total_time": null,
               "avg_lap": "83:15.93",
@@ -2692,7 +1828,7 @@
               "fl_point": 0
             },
             {
-              "position": 12,
+              "position": 5,
               "driver": "Kai Hai",
               "team": "DEKRA BMW Motorsport",
               "laps": 74,
@@ -2704,33 +1840,9 @@
               "fl_point": 0
             },
             {
-              "position": 74,
-              "driver": "83:32.88",
-              "team": "1:06.88",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 2,
-              "driver": "0",
-              "team": "15",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "83:57.57",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 0,
-              "driver": "16",
-              "team": "Marcus Webberton",
+              "position": 6,
+              "driver": "Marcus Webberton",
+              "team": "16",
               "laps": null,
               "total_time": null,
               "avg_lap": "84:37.59",
@@ -2740,7 +1852,7 @@
               "fl_point": 0
             },
             {
-              "position": 17,
+              "position": 7,
               "driver": "Richard Verschoor",
               "team": "Audi WD-40 Racing",
               "laps": 74,
@@ -2752,31 +1864,7 @@
               "fl_point": 0
             },
             {
-              "position": 61,
-              "driver": "66:42.09",
-              "team": "1:04.92",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 2,
-              "driver": "0",
-              "team": "20",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "38:45.72",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 0,
+              "position": 8,
               "driver": "",
               "team": "",
               "laps": null,
@@ -2918,45 +2006,9 @@
               "fl_point": 0
             },
             {
-              "position": 59,
-              "driver": "72:33.57",
-              "team": "1:12.82",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": 3,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 59,
-              "driver": "73:16.66",
-              "team": "1:13.56",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "12",
-              "team": "5",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "73:36.47",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 10,
-              "driver": "6",
-              "team": "Fernando Rookie",
+              "position": 2,
+              "driver": "Fernando Rookie",
+              "team": "6",
               "laps": null,
               "total_time": null,
               "avg_lap": "74:22.91",
@@ -2966,7 +2018,7 @@
               "fl_point": 0
             },
             {
-              "position": 7,
+              "position": 3,
               "driver": "Sebastian Veuttel",
               "team": "Mercedes-AMG Petronas",
               "laps": 59,
@@ -2978,33 +2030,9 @@
               "fl_point": 0
             },
             {
-              "position": 59,
-              "driver": "74:46.34",
-              "team": "1:15.40",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 2,
-              "driver": "2",
-              "team": "10",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "75:05.16",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "11",
-              "team": "Maximalian Verstoppen",
+              "position": 4,
+              "driver": "Maximalian Verstoppen",
+              "team": "11",
               "laps": null,
               "total_time": null,
               "avg_lap": "75:33.14",
@@ -3014,7 +2042,7 @@
               "fl_point": 0
             },
             {
-              "position": 12,
+              "position": 5,
               "driver": "Kai Hai",
               "team": "DEKRA BMW Motorsport",
               "laps": 59,
@@ -3026,33 +2054,9 @@
               "fl_point": 0
             },
             {
-              "position": 59,
-              "driver": "76:02.22",
-              "team": "1:16.27",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 3,
-              "driver": "0",
-              "team": "15",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "76:13.89",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 0,
-              "driver": "16",
-              "team": "Luca Jaculi",
+              "position": 6,
+              "driver": "Luca Jaculi",
+              "team": "16",
               "laps": null,
               "total_time": null,
               "avg_lap": "76:17.14",
@@ -3062,7 +2066,7 @@
               "fl_point": 0
             },
             {
-              "position": 17,
+              "position": 7,
               "driver": "Ralf Zumacher",
               "team": "Porsche Motorsport",
               "laps": 59,
@@ -3074,31 +2078,7 @@
               "fl_point": 0
             },
             {
-              "position": 59,
-              "driver": "77:20.61",
-              "team": "1:17.93",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 3,
-              "driver": "0",
-              "team": "20",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "62:30.25",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
+              "position": 8,
               "driver": "",
               "team": "",
               "laps": null,
@@ -3240,33 +2220,9 @@
               "fl_point": 0
             },
             {
-              "position": 73,
-              "driver": "80:34.32",
-              "team": "1:05.94",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
               "position": 2,
-              "driver": "15",
-              "team": "4",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "81:18.47",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 12,
-              "driver": "5",
-              "team": "Nico Wagler",
+              "driver": "Nico Wagler",
+              "team": "5",
               "laps": null,
               "total_time": null,
               "avg_lap": "81:26.83",
@@ -3276,7 +2232,7 @@
               "fl_point": 0
             },
             {
-              "position": 6,
+              "position": 3,
               "driver": "Fritz Schibidi",
               "team": "Porsche Motorsport",
               "laps": 73,
@@ -3288,33 +2244,9 @@
               "fl_point": 0
             },
             {
-              "position": 73,
-              "driver": "82:25.73",
-              "team": "1:06.96",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 2,
-              "driver": "4",
-              "team": "9",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "82:33.71",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 2,
-              "driver": "10",
-              "team": "Thomas Gobilod",
+              "position": 4,
+              "driver": "Thomas Gobilod",
+              "team": "10",
               "laps": null,
               "total_time": null,
               "avg_lap": "82:37.67",
@@ -3324,7 +2256,7 @@
               "fl_point": 1
             },
             {
-              "position": 11,
+              "position": 5,
               "driver": "Luca Jaculi",
               "team": "SAP VW Motorsport",
               "laps": 73,
@@ -3336,33 +2268,9 @@
               "fl_point": 0
             },
             {
-              "position": 73,
-              "driver": "83:08.90",
-              "team": "1:07.83",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 3,
-              "driver": "0",
-              "team": "14",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "83:19.39",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 0,
-              "driver": "15",
-              "team": "Louis Schinkton",
+              "position": 6,
+              "driver": "Louis Schinkton",
+              "team": "15",
               "laps": null,
               "total_time": null,
               "avg_lap": "84:18.20",
@@ -3372,7 +2280,7 @@
               "fl_point": 0
             },
             {
-              "position": 16,
+              "position": 7,
               "driver": "Kenny Kleeberg",
               "team": "SAP VW Motorsport",
               "laps": 73,
@@ -3384,33 +2292,9 @@
               "fl_point": 0
             },
             {
-              "position": 73,
-              "driver": "85:07.18",
-              "team": "1:09.38",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 3,
-              "driver": "0",
-              "team": "19",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "68:16.57",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
-              "driver": "20",
-              "team": "Johannes Lötschi",
+              "position": 8,
+              "driver": "Johannes Lötschi",
+              "team": "20",
               "laps": null,
               "total_time": null,
               "avg_lap": "34:29.54",
@@ -3550,45 +2434,9 @@
               "fl_point": 0
             },
             {
-              "position": 70,
-              "driver": "79:05.47",
-              "team": "1:06.93",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": 3,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 70,
-              "driver": "79:34.03",
-              "team": "1:07.66",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "12",
-              "team": "5",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "80:01.49",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 10,
-              "driver": "6",
-              "team": "Fernando Rookie",
+              "position": 2,
+              "driver": "Fernando Rookie",
+              "team": "6",
               "laps": null,
               "total_time": null,
               "avg_lap": "80:33.21",
@@ -3598,7 +2446,7 @@
               "fl_point": 0
             },
             {
-              "position": 7,
+              "position": 3,
               "driver": "Fritz Schibidi",
               "team": "Porsche Motorsport",
               "laps": 70,
@@ -3610,33 +2458,9 @@
               "fl_point": 0
             },
             {
-              "position": 70,
-              "driver": "80:42.58",
-              "team": "1:08.65",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 2,
-              "driver": "2",
-              "team": "10",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "81:29.45",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "11",
-              "team": "Kenny Kleeberg",
+              "position": 4,
+              "driver": "Kenny Kleeberg",
+              "team": "11",
               "laps": null,
               "total_time": null,
               "avg_lap": "81:47.43",
@@ -3646,7 +2470,7 @@
               "fl_point": 0
             },
             {
-              "position": 12,
+              "position": 5,
               "driver": "Max Mustermann",
               "team": "ADAC Racing Team",
               "laps": 70,
@@ -3658,33 +2482,9 @@
               "fl_point": 0
             },
             {
-              "position": 70,
-              "driver": "82:23.10",
-              "team": "1:10.02",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 2,
-              "driver": "0",
-              "team": "15",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "83:14.11",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
-              "driver": "16",
-              "team": "Johannes Lötschi",
+              "position": 6,
+              "driver": "Johannes Lötschi",
+              "team": "16",
               "laps": null,
               "total_time": null,
               "avg_lap": "83:18.42",
@@ -3694,7 +2494,7 @@
               "fl_point": 0
             },
             {
-              "position": 17,
+              "position": 7,
               "driver": "Nico Hölkenberg",
               "team": "DEKRA BMW Motorsport",
               "laps": 70,
@@ -3706,31 +2506,7 @@
               "fl_point": 0
             },
             {
-              "position": 70,
-              "driver": "84:59.80",
-              "team": "1:11.95",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 3,
-              "driver": "0",
-              "team": "20",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "39:12.81",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 0,
+              "position": 8,
               "driver": "",
               "team": "",
               "laps": null,
@@ -3872,45 +2648,9 @@
               "fl_point": 0
             },
             {
-              "position": 56,
-              "driver": "70:01.86",
-              "team": "1:14.68",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "16",
-              "team": "✓",
-              "laps": 4,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
               "position": 2,
-              "driver": "12",
-              "team": "5",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "72:05.82",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 10,
-              "driver": "6",
-              "team": "Hennes Gelfert",
+              "driver": "Hennes Gelfert",
+              "team": "6",
               "laps": null,
               "total_time": null,
               "avg_lap": "72:19.61",
@@ -3920,7 +2660,7 @@
               "fl_point": 0
             },
             {
-              "position": 7,
+              "position": 3,
               "driver": "Kenny Kleeberg",
               "team": "SAP VW Motorsport",
               "laps": 56,
@@ -3932,33 +2672,9 @@
               "fl_point": 0
             },
             {
-              "position": 56,
-              "driver": "72:52.76",
-              "team": "1:17.35",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 3,
-              "driver": "2",
-              "team": "10",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "73:27.75",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "11",
-              "team": "Kai Hai",
+              "position": 4,
+              "driver": "Kai Hai",
+              "team": "11",
               "laps": null,
               "total_time": null,
               "avg_lap": "73:44.98",
@@ -3968,7 +2684,7 @@
               "fl_point": 0
             },
             {
-              "position": 12,
+              "position": 5,
               "driver": "Ralf Zumacher",
               "team": "Porsche Motorsport",
               "laps": 56,
@@ -3980,33 +2696,9 @@
               "fl_point": 0
             },
             {
-              "position": 56,
-              "driver": "73:58.34",
-              "team": "1:18.18",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 3,
-              "driver": "0",
-              "team": "15",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "74:07.46",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
-              "driver": "16",
-              "team": "Nico Hölkenberg",
+              "position": 6,
+              "driver": "Nico Hölkenberg",
+              "team": "16",
               "laps": null,
               "total_time": null,
               "avg_lap": "74:21.76",
@@ -4016,7 +2708,7 @@
               "fl_point": 0
             },
             {
-              "position": 17,
+              "position": 7,
               "driver": "Johannes Lötschi",
               "team": "Opel Performance Motorsport",
               "laps": 56,
@@ -4028,31 +2720,7 @@
               "fl_point": 0
             },
             {
-              "position": 56,
-              "driver": "75:41.51",
-              "team": "1:19.97",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 3,
-              "driver": "0",
-              "team": "20",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "60:22.03",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
+              "position": 8,
               "driver": "",
               "team": "",
               "laps": null,
@@ -4510,33 +3178,9 @@
               "fl_point": 0
             },
             {
-              "position": 70,
-              "driver": "81:41.90",
-              "team": "1:08.72",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
               "position": 3,
-              "driver": "12",
-              "team": "5",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "82:11.66",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 10,
-              "driver": "6",
-              "team": "Fritz Schibidi",
+              "driver": "Fritz Schibidi",
+              "team": "6",
               "laps": null,
               "total_time": null,
               "avg_lap": "82:13.08",
@@ -4546,7 +3190,7 @@
               "fl_point": 0
             },
             {
-              "position": 7,
+              "position": 4,
               "driver": "Nico Hölkenberg",
               "team": "DEKRA BMW Motorsport",
               "laps": 70,
@@ -4558,33 +3202,9 @@
               "fl_point": 0
             },
             {
-              "position": 70,
-              "driver": "82:25.52",
-              "team": "1:09.46",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 4,
-              "driver": "2",
-              "team": "10",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "82:29.39",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "11",
-              "team": "Kenny Kleeberg",
+              "position": 5,
+              "driver": "Kenny Kleeberg",
+              "team": "11",
               "laps": null,
               "total_time": null,
               "avg_lap": "82:30.09",
@@ -4594,7 +3214,7 @@
               "fl_point": 0
             },
             {
-              "position": 12,
+              "position": 6,
               "driver": "Louis Schinkton",
               "team": "Mercedes-AMG Petronas",
               "laps": 70,
@@ -4606,33 +3226,9 @@
               "fl_point": 0
             },
             {
-              "position": 70,
-              "driver": "82:37.97",
-              "team": "1:09.53",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 3,
-              "driver": "0",
-              "team": "15",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "82:44.29",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
-              "driver": "16",
-              "team": "Luca Jaculi",
+              "position": 7,
+              "driver": "Luca Jaculi",
+              "team": "16",
               "laps": null,
               "total_time": null,
               "avg_lap": "82:50.44",
@@ -4642,7 +3238,7 @@
               "fl_point": 0
             },
             {
-              "position": 17,
+              "position": 8,
               "driver": "Marcus Webberton",
               "team": "Audi Redline Racing",
               "laps": 70,
@@ -4654,31 +3250,7 @@
               "fl_point": 0
             },
             {
-              "position": 70,
-              "driver": "82:58.08",
-              "team": "1:10.22",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 4,
-              "driver": "0",
-              "team": "20",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "47:57.51",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
+              "position": 9,
               "driver": "",
               "team": "",
               "laps": null,
@@ -4833,33 +3405,9 @@
               "fl_point": 0
             },
             {
-              "position": 57,
-              "driver": "73:50.71",
-              "team": "1:16.72",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
               "position": 3,
-              "driver": "12",
-              "team": "5",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "74:18.68",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 10,
-              "driver": "6",
-              "team": "Charlie Löckle",
+              "driver": "Charlie Löckle",
+              "team": "6",
               "laps": null,
               "total_time": null,
               "avg_lap": "74:34.75",
@@ -4869,7 +3417,7 @@
               "fl_point": 0
             },
             {
-              "position": 7,
+              "position": 4,
               "driver": "Hennes Gelfert",
               "team": "Liqui Moly Motorsport",
               "laps": 57,
@@ -4881,33 +3429,9 @@
               "fl_point": 0
             },
             {
-              "position": 57,
-              "driver": "74:41.25",
-              "team": "1:17.67",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 3,
-              "driver": "2",
-              "team": "10",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "74:45.05",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "11",
-              "team": "Richard Verschoor",
+              "position": 5,
+              "driver": "Richard Verschoor",
+              "team": "11",
               "laps": null,
               "total_time": null,
               "avg_lap": "74:46.85",
@@ -4917,7 +3441,7 @@
               "fl_point": 0
             },
             {
-              "position": 12,
+              "position": 6,
               "driver": "Kenny Kleeberg",
               "team": "SAP VW Motorsport",
               "laps": 57,
@@ -4929,33 +3453,9 @@
               "fl_point": 0
             },
             {
-              "position": 57,
-              "driver": "75:03.24",
-              "team": "1:17.84",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 4,
-              "driver": "0",
-              "team": "15",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "75:16.86",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
-              "driver": "16",
-              "team": "Maximalian Verstoppen",
+              "position": 7,
+              "driver": "Maximalian Verstoppen",
+              "team": "16",
               "laps": null,
               "total_time": null,
               "avg_lap": "75:17.83",
@@ -4965,7 +3465,7 @@
               "fl_point": 0
             },
             {
-              "position": 17,
+              "position": 8,
               "driver": "Louis Schinkton",
               "team": "Mercedes-AMG Petronas",
               "laps": 57,
@@ -4977,31 +3477,7 @@
               "fl_point": 0
             },
             {
-              "position": 57,
-              "driver": "75:23.76",
-              "team": "1:17.97",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 3,
-              "driver": "0",
-              "team": "20",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "40:21.68",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
+              "position": 9,
               "driver": "",
               "team": "",
               "laps": null,
@@ -5156,33 +3632,9 @@
               "fl_point": 0
             },
             {
-              "position": 58,
-              "driver": "71:18.40",
-              "team": "1:13.45",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "12",
-              "team": "5",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "71:41.39",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 10,
-              "driver": "6",
-              "team": "Kai Hai",
+              "position": 3,
+              "driver": "Kai Hai",
+              "team": "6",
               "laps": null,
               "total_time": null,
               "avg_lap": "71:41.90",
@@ -5192,7 +3644,7 @@
               "fl_point": 0
             },
             {
-              "position": 7,
+              "position": 4,
               "driver": "Fritz Schibidi",
               "team": "Porsche Motorsport",
               "laps": 58,
@@ -5204,33 +3656,9 @@
               "fl_point": 0
             },
             {
-              "position": 58,
-              "driver": "72:02.33",
-              "team": "1:14.14",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "2",
-              "team": "10",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "72:07.28",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "11",
-              "team": "Richard Verschoor",
+              "position": 5,
+              "driver": "Richard Verschoor",
+              "team": "11",
               "laps": null,
               "total_time": null,
               "avg_lap": "72:10.30",
@@ -5240,7 +3668,7 @@
               "fl_point": 0
             },
             {
-              "position": 12,
+              "position": 6,
               "driver": "Hennes Gelfert",
               "team": "Liqui Moly Motorsport",
               "laps": 58,
@@ -5252,33 +3680,9 @@
               "fl_point": 0
             },
             {
-              "position": 58,
-              "driver": "72:20.30",
-              "team": "1:14.57",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "0",
-              "team": "15",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "72:25.21",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 0,
-              "driver": "16",
-              "team": "Kenny Kleeberg",
+              "position": 7,
+              "driver": "Kenny Kleeberg",
+              "team": "16",
               "laps": null,
               "total_time": null,
               "avg_lap": "72:35.45",
@@ -5288,7 +3692,7 @@
               "fl_point": 0
             },
             {
-              "position": 17,
+              "position": 8,
               "driver": "Sebastian Veuttel",
               "team": "Mercedes-AMG Petronas",
               "laps": 58,
@@ -5300,31 +3704,7 @@
               "fl_point": 0
             },
             {
-              "position": 58,
-              "driver": "72:39.45",
-              "team": "1:14.35",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 2,
-              "driver": "0",
-              "team": "20",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "73:06.19",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
+              "position": 9,
               "driver": "",
               "team": "",
               "laps": null,
@@ -5467,33 +3847,9 @@
               "fl_point": 0
             },
             {
-              "position": 59,
-              "driver": "71:29.90",
-              "team": "1:12.30",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "15",
-              "team": "4",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "71:34.13",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 12,
-              "driver": "5",
-              "team": "Sebastian Veuttel",
+              "position": 2,
+              "driver": "Sebastian Veuttel",
+              "team": "5",
               "laps": null,
               "total_time": null,
               "avg_lap": "71:44.66",
@@ -5503,7 +3859,7 @@
               "fl_point": 0
             },
             {
-              "position": 6,
+              "position": 3,
               "driver": "Nico Wagler",
               "team": "Opel Performance Motorsport",
               "laps": 59,
@@ -5515,7 +3871,7 @@
               "fl_point": 1
             },
             {
-              "position": 7,
+              "position": 4,
               "driver": "Hennes Gelfert",
               "team": "Liqui Moly Motorsport",
               "laps": 59,
@@ -5527,33 +3883,9 @@
               "fl_point": 0
             },
             {
-              "position": 59,
-              "driver": "71:49.48",
-              "team": "1:12.78",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 2,
-              "driver": "2",
-              "team": "10",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "71:56.15",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 1,
-              "driver": "11",
-              "team": "Luca Jaculi",
+              "position": 5,
+              "driver": "Luca Jaculi",
+              "team": "11",
               "laps": null,
               "total_time": null,
               "avg_lap": "71:59.06",
@@ -5563,7 +3895,7 @@
               "fl_point": 0
             },
             {
-              "position": 12,
+              "position": 6,
               "driver": "Richard Verschoor",
               "team": "Audi WD-40 Racing",
               "laps": 59,
@@ -5575,33 +3907,9 @@
               "fl_point": 0
             },
             {
-              "position": 59,
-              "driver": "72:08.65",
-              "team": "1:13.11",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "0",
-              "team": "15",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "72:21.68",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 0,
-              "driver": "16",
-              "team": "Thomas Gobilod",
+              "position": 7,
+              "driver": "Thomas Gobilod",
+              "team": "16",
               "laps": null,
               "total_time": null,
               "avg_lap": "72:22.62",
@@ -5611,7 +3919,7 @@
               "fl_point": 0
             },
             {
-              "position": 17,
+              "position": 8,
               "driver": "Ralf Zumacher",
               "team": "Porsche Motorsport",
               "laps": 59,
@@ -5623,31 +3931,7 @@
               "fl_point": 0
             },
             {
-              "position": 59,
-              "driver": "72:27.17",
-              "team": "1:13.27",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "0",
-              "team": "20",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "72:30.07",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
+              "position": 9,
               "driver": "",
               "team": "",
               "laps": null,
@@ -5790,33 +4074,9 @@
               "fl_point": 0
             },
             {
-              "position": 56,
-              "driver": "71:57.80",
-              "team": "1:15.98",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 3,
-              "driver": "15",
-              "team": "4",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "72:03.21",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 12,
-              "driver": "5",
-              "team": "Richard Verschoor",
+              "position": 2,
+              "driver": "Richard Verschoor",
+              "team": "5",
               "laps": null,
               "total_time": null,
               "avg_lap": "72:07.97",
@@ -5826,7 +4086,7 @@
               "fl_point": 0
             },
             {
-              "position": 6,
+              "position": 3,
               "driver": "Pierre Gäsly",
               "team": "Audi Redline Racing",
               "laps": 56,
@@ -5838,33 +4098,9 @@
               "fl_point": 0
             },
             {
-              "position": 56,
-              "driver": "72:18.79",
-              "team": "1:16.33",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 3,
-              "driver": "4",
-              "team": "9",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "72:21.95",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 2,
-              "driver": "10",
-              "team": "Thomas Gobilod",
+              "position": 4,
+              "driver": "Thomas Gobilod",
+              "team": "10",
               "laps": null,
               "total_time": null,
               "avg_lap": "72:30.75",
@@ -5874,7 +4110,7 @@
               "fl_point": 1
             },
             {
-              "position": 11,
+              "position": 5,
               "driver": "Johannes Lötschi",
               "team": "Opel Performance Motorsport",
               "laps": 56,
@@ -5886,33 +4122,9 @@
               "fl_point": 0
             },
             {
-              "position": 56,
-              "driver": "72:41.41",
-              "team": "1:16.77",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 3,
-              "driver": "0",
-              "team": "14",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "72:51.56",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
-              "driver": "15",
-              "team": "Nico Hölkenberg",
+              "position": 6,
+              "driver": "Nico Hölkenberg",
+              "team": "15",
               "laps": null,
               "total_time": null,
               "avg_lap": "72:59.19",
@@ -5922,7 +4134,7 @@
               "fl_point": 0
             },
             {
-              "position": 16,
+              "position": 7,
               "driver": "Marcus Webberton",
               "team": "Audi Redline Racing",
               "laps": 56,
@@ -5934,33 +4146,9 @@
               "fl_point": 0
             },
             {
-              "position": 47,
-              "driver": "60:42.43",
-              "team": "1:15.96",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 3,
-              "driver": "0",
-              "team": "19",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "56:18.24",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
-              "driver": "20",
-              "team": "Kai Hai",
+              "position": 8,
+              "driver": "Kai Hai",
+              "team": "20",
               "laps": null,
               "total_time": null,
               "avg_lap": "52:13.06",
@@ -6101,33 +4289,9 @@
               "fl_point": 0
             },
             {
-              "position": 64,
-              "driver": "75:21.30",
-              "team": "1:10.40",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "15",
-              "team": "4",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "75:32.29",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 12,
-              "driver": "5",
-              "team": "Max Mustermann",
+              "position": 2,
+              "driver": "Max Mustermann",
+              "team": "5",
               "laps": null,
               "total_time": null,
               "avg_lap": "75:32.74",
@@ -6137,7 +4301,7 @@
               "fl_point": 0
             },
             {
-              "position": 6,
+              "position": 3,
               "driver": "Charlie Löckle",
               "team": "Liqui Moly Motorsport",
               "laps": 64,
@@ -6149,45 +4313,9 @@
               "fl_point": 0
             },
             {
-              "position": 64,
-              "driver": "75:42.94",
-              "team": "1:10.44",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "5",
-              "team": "✓",
-              "laps": 9,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "2",
-              "team": "10",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "75:57.48",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 1,
-              "driver": "11",
-              "team": "Louis Schinkton",
+              "position": 4,
+              "driver": "Louis Schinkton",
+              "team": "11",
               "laps": null,
               "total_time": null,
               "avg_lap": "75:59.30",
@@ -6197,7 +4325,7 @@
               "fl_point": 0
             },
             {
-              "position": 12,
+              "position": 5,
               "driver": "Kenny Kleeberg",
               "team": "SAP VW Motorsport",
               "laps": 64,
@@ -6209,33 +4337,9 @@
               "fl_point": 0
             },
             {
-              "position": 64,
-              "driver": "76:04.55",
-              "team": "1:10.96",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 2,
-              "driver": "0",
-              "team": "15",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "76:12.48",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
-              "driver": "16",
-              "team": "Fritz Schibidi",
+              "position": 6,
+              "driver": "Fritz Schibidi",
+              "team": "16",
               "laps": null,
               "total_time": null,
               "avg_lap": "76:16.03",
@@ -6245,7 +4349,7 @@
               "fl_point": 0
             },
             {
-              "position": 17,
+              "position": 7,
               "driver": "Ralf Zumacher",
               "team": "Porsche Motorsport",
               "laps": 64,
@@ -6257,31 +4361,7 @@
               "fl_point": 0
             },
             {
-              "position": 64,
-              "driver": "76:22.99",
-              "team": "1:10.96",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 2,
-              "driver": "0",
-              "team": "20",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "77:03.36",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
+              "position": 8,
               "driver": "",
               "team": "",
               "laps": null,
@@ -6424,45 +4504,9 @@
               "fl_point": 0
             },
             {
-              "position": 70,
-              "driver": "78:43.34",
-              "team": "1:06.59",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": 3,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 70,
-              "driver": "78:49.58",
-              "team": "1:06.91",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
               "position": 2,
-              "driver": "12",
-              "team": "5",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "79:07.01",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 10,
-              "driver": "6",
-              "team": "Fernando Rookie",
+              "driver": "Fernando Rookie",
+              "team": "6",
               "laps": null,
               "total_time": null,
               "avg_lap": "79:11.25",
@@ -6472,7 +4516,7 @@
               "fl_point": 0
             },
             {
-              "position": 7,
+              "position": 3,
               "driver": "Maximalian Verstoppen",
               "team": "DHL Racing",
               "laps": 70,
@@ -6484,33 +4528,9 @@
               "fl_point": 0
             },
             {
-              "position": 70,
-              "driver": "79:19.91",
-              "team": "1:07.07",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 3,
-              "driver": "2",
-              "team": "10",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "79:28.12",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "11",
-              "team": "Nico Hölkenberg",
+              "position": 4,
+              "driver": "Nico Hölkenberg",
+              "team": "11",
               "laps": null,
               "total_time": null,
               "avg_lap": "79:33.41",
@@ -6520,7 +4540,7 @@
               "fl_point": 0
             },
             {
-              "position": 12,
+              "position": 5,
               "driver": "Johannes Lötschi",
               "team": "Opel Performance Motorsport",
               "laps": 70,
@@ -6532,33 +4552,9 @@
               "fl_point": 0
             },
             {
-              "position": 70,
-              "driver": "79:50.70",
-              "team": "1:07.56",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 2,
-              "driver": "0",
-              "team": "15",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "79:53.97",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
-              "driver": "16",
-              "team": "Luca Jaculi",
+              "position": 6,
+              "driver": "Luca Jaculi",
+              "team": "16",
               "laps": null,
               "total_time": null,
               "avg_lap": "80:01.59",
@@ -6568,7 +4564,7 @@
               "fl_point": 0
             },
             {
-              "position": 17,
+              "position": 7,
               "driver": "Marcus Webberton",
               "team": "Audi Redline Racing",
               "laps": 70,
@@ -6580,31 +4576,7 @@
               "fl_point": 0
             },
             {
-              "position": 70,
-              "driver": "80:16.19",
-              "team": "1:08.21",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 3,
-              "driver": "0",
-              "team": "20",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "43:34.91",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
+              "position": 8,
               "driver": "",
               "team": "",
               "laps": null,
@@ -6759,33 +4731,9 @@
               "fl_point": 0
             },
             {
-              "position": 74,
-              "driver": "78:44.84",
-              "team": "1:03.55",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "12",
-              "team": "5",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "78:53.52",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 10,
-              "driver": "6",
-              "team": "Ronny Rongus",
+              "position": 3,
+              "driver": "Ronny Rongus",
+              "team": "6",
               "laps": null,
               "total_time": null,
               "avg_lap": "78:58.84",
@@ -6795,7 +4743,7 @@
               "fl_point": 0
             },
             {
-              "position": 7,
+              "position": 4,
               "driver": "Richard Verschoor",
               "team": "Audi WD-40 Racing",
               "laps": 74,
@@ -6807,33 +4755,9 @@
               "fl_point": 0
             },
             {
-              "position": 74,
-              "driver": "79:07.71",
-              "team": "1:03.96",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 2,
-              "driver": "2",
-              "team": "10",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "79:11.82",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 1,
-              "driver": "11",
-              "team": "Ralf Zumacher",
+              "position": 5,
+              "driver": "Ralf Zumacher",
+              "team": "11",
               "laps": null,
               "total_time": null,
               "avg_lap": "79:12.19",
@@ -6843,7 +4767,7 @@
               "fl_point": 0
             },
             {
-              "position": 12,
+              "position": 6,
               "driver": "Hennes Gelfert",
               "team": "Liqui Moly Motorsport",
               "laps": 74,
@@ -6855,33 +4779,9 @@
               "fl_point": 0
             },
             {
-              "position": 74,
-              "driver": "79:25.14",
-              "team": "1:04.05",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "0",
-              "team": "15",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "79:34.53",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
-              "driver": "16",
-              "team": "Thomas Gobilod",
+              "position": 7,
+              "driver": "Thomas Gobilod",
+              "team": "16",
               "laps": null,
               "total_time": null,
               "avg_lap": "79:37.23",
@@ -6891,7 +4791,7 @@
               "fl_point": 0
             },
             {
-              "position": 17,
+              "position": 8,
               "driver": "Nico Hölkenberg",
               "team": "DEKRA BMW Motorsport",
               "laps": 74,
@@ -6903,31 +4803,7 @@
               "fl_point": 0
             },
             {
-              "position": 74,
-              "driver": "79:49.17",
-              "team": "1:04.15",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 2,
-              "driver": "0",
-              "team": "20",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "48:30.85",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 0,
+              "position": 9,
               "driver": "",
               "team": "",
               "laps": null,
@@ -7070,45 +4946,9 @@
               "fl_point": 0
             },
             {
-              "position": 72,
-              "driver": "79:44.25",
-              "team": "1:05.49",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": 3,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 72,
-              "driver": "79:44.80",
-              "team": "1:05.99",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
               "position": 2,
-              "driver": "12",
-              "team": "5",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "79:56.49",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 10,
-              "driver": "6",
-              "team": "Nico Wagler",
+              "driver": "Nico Wagler",
+              "team": "6",
               "laps": null,
               "total_time": null,
               "avg_lap": "80:00.93",
@@ -7118,7 +4958,7 @@
               "fl_point": 0
             },
             {
-              "position": 7,
+              "position": 3,
               "driver": "Ralf Zumacher",
               "team": "Liqui Moly Motorsport",
               "laps": 72,
@@ -7130,33 +4970,9 @@
               "fl_point": 0
             },
             {
-              "position": 72,
-              "driver": "80:05.50",
-              "team": "1:06.22",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 2,
-              "driver": "2",
-              "team": "10",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "80:11.23",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "11",
-              "team": "Charlie Löckle",
+              "position": 4,
+              "driver": "Charlie Löckle",
+              "team": "11",
               "laps": null,
               "total_time": null,
               "avg_lap": "80:13.95",
@@ -7166,7 +4982,7 @@
               "fl_point": 0
             },
             {
-              "position": 12,
+              "position": 5,
               "driver": "Luca Jaculi",
               "team": "SAP VW Motorsport",
               "laps": 72,
@@ -7178,33 +4994,9 @@
               "fl_point": 0
             },
             {
-              "position": 72,
-              "driver": "80:19.77",
-              "team": "1:06.36",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 3,
-              "driver": "0",
-              "team": "15",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "80:43.63",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
-              "driver": "16",
-              "team": "Fritz Schibidi",
+              "position": 6,
+              "driver": "Fritz Schibidi",
+              "team": "16",
               "laps": null,
               "total_time": null,
               "avg_lap": "80:55.24",
@@ -7214,7 +5006,7 @@
               "fl_point": 0
             },
             {
-              "position": 17,
+              "position": 7,
               "driver": "Sebastian Veuttel",
               "team": "Mercedes-AMG Petronas",
               "laps": 72,
@@ -7226,31 +5018,7 @@
               "fl_point": 0
             },
             {
-              "position": 72,
-              "driver": "81:00.02",
-              "team": "1:06.76",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 3,
-              "driver": "0",
-              "team": "20",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "81:17.69",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
+              "position": 8,
               "driver": "",
               "team": "",
               "laps": null,
@@ -7393,31 +5161,7 @@
               "fl_point": 0
             },
             {
-              "position": 55,
-              "driver": "73:18.04",
-              "team": "1:18.91",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 3,
-              "driver": "15",
-              "team": "4",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "73:25.61",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 13,
+              "position": 2,
               "driver": "✓",
               "team": "5",
               "laps": null,
@@ -7429,9 +5173,9 @@
               "fl_point": 0
             },
             {
-              "position": 10,
-              "driver": "6",
-              "team": "Kai Hai",
+              "position": 3,
+              "driver": "Kai Hai",
+              "team": "6",
               "laps": null,
               "total_time": null,
               "avg_lap": "73:31.74",
@@ -7441,7 +5185,7 @@
               "fl_point": 0
             },
             {
-              "position": 7,
+              "position": 4,
               "driver": "Nico Wagler",
               "team": "Audi WD-40 Racing",
               "laps": 55,
@@ -7453,33 +5197,9 @@
               "fl_point": 0
             },
             {
-              "position": 55,
-              "driver": "73:37.34",
-              "team": "1:19.56",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 2,
-              "driver": "2",
-              "team": "10",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "73:39.61",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "11",
-              "team": "Fritz Schibidi",
+              "position": 5,
+              "driver": "Fritz Schibidi",
+              "team": "11",
               "laps": null,
               "total_time": null,
               "avg_lap": "73:40.71",
@@ -7489,7 +5209,7 @@
               "fl_point": 0
             },
             {
-              "position": 12,
+              "position": 6,
               "driver": "Kenny Kleeberg",
               "team": "SAP VW Motorsport",
               "laps": 55,
@@ -7501,33 +5221,9 @@
               "fl_point": 0
             },
             {
-              "position": 55,
-              "driver": "73:51.59",
-              "team": "1:19.38",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 3,
-              "driver": "0",
-              "team": "15",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "74:05.06",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
-              "driver": "16",
-              "team": "Marcus Webberton",
+              "position": 7,
+              "driver": "Marcus Webberton",
+              "team": "16",
               "laps": null,
               "total_time": null,
               "avg_lap": "74:19.55",
@@ -7537,7 +5233,7 @@
               "fl_point": 0
             },
             {
-              "position": 17,
+              "position": 8,
               "driver": "Louis Schinkton",
               "team": "Mercedes-AMG Petronas",
               "laps": 55,
@@ -7549,31 +5245,7 @@
               "fl_point": 0
             },
             {
-              "position": 43,
-              "driver": "57:55.88",
-              "team": "1:19.46",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 3,
-              "driver": "0",
-              "team": "20",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "42:39.76",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
+              "position": 9,
               "driver": "",
               "team": "",
               "laps": null,
@@ -7716,45 +5388,9 @@
               "fl_point": 0
             },
             {
-              "position": 60,
-              "driver": "72:04.80",
-              "team": "1:11.42",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": 3,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 60,
-              "driver": "72:38.36",
-              "team": "1:11.95",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 3,
-              "driver": "12",
-              "team": "5",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "72:44.35",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 10,
-              "driver": "6",
-              "team": "Kenny Kleeberg",
+              "position": 2,
+              "driver": "Kenny Kleeberg",
+              "team": "6",
               "laps": null,
               "total_time": null,
               "avg_lap": "72:51.66",
@@ -7764,7 +5400,7 @@
               "fl_point": 0
             },
             {
-              "position": 7,
+              "position": 3,
               "driver": "Richard Verschoor",
               "team": "Audi WD-40 Racing",
               "laps": 60,
@@ -7776,33 +5412,9 @@
               "fl_point": 0
             },
             {
-              "position": 60,
-              "driver": "73:03.97",
-              "team": "1:12.34",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 3,
-              "driver": "2",
-              "team": "10",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "73:08.08",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "11",
-              "team": "Kai Hai",
+              "position": 4,
+              "driver": "Kai Hai",
+              "team": "11",
               "laps": null,
               "total_time": null,
               "avg_lap": "73:13.64",
@@ -7812,7 +5424,7 @@
               "fl_point": 0
             },
             {
-              "position": 12,
+              "position": 5,
               "driver": "Johannes Lötschi",
               "team": "Opel Performance Motorsport",
               "laps": 60,
@@ -7824,33 +5436,9 @@
               "fl_point": 0
             },
             {
-              "position": 60,
-              "driver": "73:17.74",
-              "team": "1:12.59",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 3,
-              "driver": "0",
-              "team": "15",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "73:21.12",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
-              "driver": "16",
-              "team": "Nico Hölkenberg",
+              "position": 6,
+              "driver": "Nico Hölkenberg",
+              "team": "16",
               "laps": null,
               "total_time": null,
               "avg_lap": "73:23.75",
@@ -7860,7 +5448,7 @@
               "fl_point": 0
             },
             {
-              "position": 17,
+              "position": 7,
               "driver": "Sebastian Veuttel",
               "team": "Mercedes-AMG Petronas",
               "laps": 60,
@@ -7872,31 +5460,7 @@
               "fl_point": 0
             },
             {
-              "position": 60,
-              "driver": "73:29.54",
-              "team": "1:12.73",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 3,
-              "driver": "0",
-              "team": "20",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "73:54.51",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
+              "position": 8,
               "driver": "",
               "team": "",
               "laps": null,
@@ -8051,33 +5615,9 @@
               "fl_point": 0
             },
             {
-              "position": 62,
-              "driver": "72:10.53",
-              "team": "1:09.11",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "12",
-              "team": "5",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "72:19.61",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 10,
-              "driver": "6",
-              "team": "Charlie Löckle",
+              "position": 3,
+              "driver": "Charlie Löckle",
+              "team": "6",
               "laps": null,
               "total_time": null,
               "avg_lap": "72:22.42",
@@ -8087,7 +5627,7 @@
               "fl_point": 0
             },
             {
-              "position": 7,
+              "position": 4,
               "driver": "Fernando Rookie",
               "team": "DHL Racing",
               "laps": 62,
@@ -8099,33 +5639,9 @@
               "fl_point": 0
             },
             {
-              "position": 62,
-              "driver": "72:26.01",
-              "team": "1:09.77",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 2,
-              "driver": "2",
-              "team": "10",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "72:41.42",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 1,
-              "driver": "11",
-              "team": "Maximalian Verstoppen",
+              "position": 5,
+              "driver": "Maximalian Verstoppen",
+              "team": "11",
               "laps": null,
               "total_time": null,
               "avg_lap": "72:43.01",
@@ -8135,7 +5651,7 @@
               "fl_point": 0
             },
             {
-              "position": 12,
+              "position": 6,
               "driver": "Johannes Lötschi",
               "team": "Opel Performance Motorsport",
               "laps": 62,
@@ -8147,33 +5663,9 @@
               "fl_point": 0
             },
             {
-              "position": 62,
-              "driver": "72:49.83",
-              "team": "1:09.80",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "0",
-              "team": "15",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "72:54.16",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
-              "driver": "16",
-              "team": "Nico Hölkenberg",
+              "position": 7,
+              "driver": "Nico Hölkenberg",
+              "team": "16",
               "laps": null,
               "total_time": null,
               "avg_lap": "72:57.15",
@@ -8183,7 +5675,7 @@
               "fl_point": 0
             },
             {
-              "position": 17,
+              "position": 8,
               "driver": "Fritz Schibidi",
               "team": "Porsche Motorsport",
               "laps": 62,
@@ -8195,31 +5687,7 @@
               "fl_point": 0
             },
             {
-              "position": 62,
-              "driver": "73:23.70",
-              "team": "1:10.38",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 2,
-              "driver": "0",
-              "team": "20",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "37:31.47",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 0,
+              "position": 9,
               "driver": "",
               "team": "",
               "laps": null,
@@ -8362,33 +5830,9 @@
               "fl_point": 0
             },
             {
-              "position": 73,
-              "driver": "78:57.64",
-              "team": "1:04.69",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "15",
-              "team": "4",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "79:11.38",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 12,
-              "driver": "5",
-              "team": "Charlie Löckle",
+              "position": 2,
+              "driver": "Charlie Löckle",
+              "team": "5",
               "laps": null,
               "total_time": null,
               "avg_lap": "79:13.28",
@@ -8398,7 +5842,7 @@
               "fl_point": 0
             },
             {
-              "position": 6,
+              "position": 3,
               "driver": "Nico Hölkenberg",
               "team": "DEKRA BMW Motorsport",
               "laps": 73,
@@ -8410,33 +5854,9 @@
               "fl_point": 0
             },
             {
-              "position": 73,
-              "driver": "79:22.78",
-              "team": "1:04.98",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 2,
-              "driver": "4",
-              "team": "9",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "79:25.47",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 2,
-              "driver": "10",
-              "team": "Thomas Gobilod",
+              "position": 4,
+              "driver": "Thomas Gobilod",
+              "team": "10",
               "laps": null,
               "total_time": null,
               "avg_lap": "79:31.22",
@@ -8446,7 +5866,7 @@
               "fl_point": 1
             },
             {
-              "position": 11,
+              "position": 5,
               "driver": "Fritz Schibidi",
               "team": "Porsche Motorsport",
               "laps": 73,
@@ -8458,33 +5878,9 @@
               "fl_point": 0
             },
             {
-              "position": 73,
-              "driver": "79:39.69",
-              "team": "1:05.14",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 1,
-              "driver": "0",
-              "team": "14",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "79:52.34",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 0,
-              "driver": "15",
-              "team": "Kenny Kleeberg",
+              "position": 6,
+              "driver": "Kenny Kleeberg",
+              "team": "15",
               "laps": null,
               "total_time": null,
               "avg_lap": "79:52.51",
@@ -8494,7 +5890,7 @@
               "fl_point": 0
             },
             {
-              "position": 16,
+              "position": 7,
               "driver": "Richard Verschoor",
               "team": "Audi WD-40 Racing",
               "laps": 73,
@@ -8506,33 +5902,9 @@
               "fl_point": 0
             },
             {
-              "position": 73,
-              "driver": "80:02.82",
-              "team": "1:05.24",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": null,
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 0
-            },
-            {
-              "position": 2,
-              "driver": "0",
-              "team": "19",
-              "laps": null,
-              "total_time": null,
-              "avg_lap": null,
-              "best_lap": "56:38.02",
-              "pit_stops": null,
-              "points": null,
-              "fl_point": 1
-            },
-            {
-              "position": 0,
-              "driver": "20",
-              "team": "Ronny Rongus",
+              "position": 8,
+              "driver": "Ronny Rongus",
+              "team": "20",
               "laps": null,
               "total_time": null,
               "avg_lap": "49:31.49",
@@ -8817,7 +6189,9 @@
             "distance_laps": 57,
             "base_lap_time_hint": "1:16.00",
             "weather": "Sonnig, 22–28°C",
-            "tyres": ["Soft"],
+            "tyres": [
+              "Soft"
+            ],
             "fastest_overall": {
               "driver": "Max Mustermann",
               "time": "1:14.05"
@@ -9177,7 +6551,9 @@
             "distance_laps": 64,
             "base_lap_time_hint": "1:11.00",
             "weather": "Heiß, 30–35°C",
-            "tyres": ["Soft"],
+            "tyres": [
+              "Soft"
+            ],
             "fastest_overall": {
               "driver": "Pierre Gäsly",
               "time": "1:08.79"
@@ -9537,7 +6913,10 @@
             "distance_laps": 70,
             "base_lap_time_hint": "1:07.00",
             "weather": "Leichter Regen, 11–16°C",
-            "tyres": ["Intermediates", "Wet"],
+            "tyres": [
+              "Intermediates",
+              "Wet"
+            ],
             "fastest_overall": {
               "driver": "Pierre Gäsly",
               "time": "1:06.76"
@@ -9897,7 +7276,9 @@
             "distance_laps": 72,
             "base_lap_time_hint": "1:06.00",
             "weather": "Sonnig, 22–28°C",
-            "tyres": ["Soft"],
+            "tyres": [
+              "Soft"
+            ],
             "fastest_overall": {
               "driver": "Charlie Löckle",
               "time": "1:03.37"
@@ -10257,7 +7638,10 @@
             "distance_laps": 60,
             "base_lap_time_hint": "1:12.00",
             "weather": "Leichter Regen, 11–16°C",
-            "tyres": ["Intermediates", "Wet"],
+            "tyres": [
+              "Intermediates",
+              "Wet"
+            ],
             "fastest_overall": {
               "driver": "Nico Wagler",
               "time": "1:11.79"
@@ -10617,7 +8001,9 @@
             "distance_laps": 56,
             "base_lap_time_hint": "1:15.00",
             "weather": "Starker Regen, 9–13°C",
-            "tyres": ["Wet"],
+            "tyres": [
+              "Wet"
+            ],
             "fastest_overall": {
               "driver": "Pierre Gäsly",
               "time": "1:16.41"
@@ -10977,7 +8363,10 @@
             "distance_laps": 73,
             "base_lap_time_hint": "1:05.00",
             "weather": "Leichter Regen, 11–16°C",
-            "tyres": ["Intermediates", "Wet"],
+            "tyres": [
+              "Intermediates",
+              "Wet"
+            ],
             "fastest_overall": {
               "driver": "Fernando Rookie",
               "time": "1:05.22"
@@ -11337,7 +8726,9 @@
             "distance_laps": 59,
             "base_lap_time_hint": "1:13.00",
             "weather": "Starker Regen, 9–13°C",
-            "tyres": ["Wet"],
+            "tyres": [
+              "Wet"
+            ],
             "fastest_overall": {
               "driver": "Max Mustermann",
               "time": "1:14.69"
@@ -12056,7 +9447,9 @@
             "distance_laps": 70,
             "base_lap_time_hint": "1:08.00",
             "weather": "Sonnig, 22–28°C",
-            "tyres": ["Soft"],
+            "tyres": [
+              "Soft"
+            ],
             "fastest_overall": {
               "driver": "Nico Wagler",
               "time": "1:05.78"
@@ -12416,7 +9809,9 @@
             "distance_laps": 74,
             "base_lap_time_hint": "1:04.00",
             "weather": "Sonnig, 22–28°C",
-            "tyres": ["Soft"],
+            "tyres": [
+              "Soft"
+            ],
             "fastest_overall": {
               "driver": "Ronny Rongus",
               "time": "1:02.20"
@@ -12776,7 +10171,9 @@
             "distance_laps": 62,
             "base_lap_time_hint": "1:10.00",
             "weather": "Bewölkt, 14–20°C",
-            "tyres": ["Soft"],
+            "tyres": [
+              "Soft"
+            ],
             "fastest_overall": {
               "driver": "Pierre Gäsly",
               "time": "1:08.20"

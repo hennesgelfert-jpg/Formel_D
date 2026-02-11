@@ -1,0 +1,73 @@
+Summary of issues found in data_full.json
+
+Scope:
+- I scanned `data_full.json` for classification entries where the `driver` (or `team`) field contains time-like values (e.g. "72:56.64") or purely numeric strings (e.g. "15", "0"). These indicate malformed records (export/mapping errors).
+
+Findings (representative examples):
+
+Example 1 (around line ~36):
+{
+  "position": 60,
+  "driver": "72:56.64",
+  "team": "1:12.64",
+  "laps": null,
+  "total_time": null
+}
+
+Example 2 (around line ~48):
+{
+  "position": 2,
+  "driver": "15",
+  "team": "4",
+  "best_lap": "73:16.78"
+}
+
+Example 3 (around line ~84):
+{
+  "position": 60,
+  "driver": "73:26.16",
+  "team": "1:12.77"
+}
+
+Example 4 (around line ~108):
+{
+  "position": 2,
+  "driver": "10",
+  "team": "Kenny Kleeberg",
+  "avg_lap": "74:41.89",
+  "best_lap": "1:14.36"
+}
+
+(There are many similar occurrences across the file — time-like strings and short numeric strings found in `driver` and `team` fields.)
+
+Probable causes:
+- Misaligned CSV->JSON conversion where columns shifted (time values inserted into the wrong columns).
+- Incomplete / corrupted export where summary/time rows were included in the classification array.
+- Programmatic assembly that concatenated multiple lists and lost ordering.
+
+Recommended remediation options (choose one):
+1) Conservative automatic cleanup (non-destructive):
+   - Remove classification objects where `driver` is clearly a time (regex: `^\d+:\d{2}(?:\.\d+)?$`) or `driver` is numeric-only (< 4 chars) and `team` is time-like as well. These rows are probably summary/time lines, not drivers.
+   - Keep driver entries that contain letters; reindex positions sequentially afterwards.
+   - Pros: fast, safe; Cons: may drop some rows that actually contain short driver codes.
+
+2) Attempt field-repair (best-effort):
+   - If a classification object has `driver` time-like but `team` looks like a driver name (contains letters), swap `driver` and `team` fields.
+   - If `driver` is numeric and `team` is a person name, treat `team` as driver and shift fields.
+   - After heuristics, reindex positions.
+   - Pros: can recover some data; Cons: heuristics can be wrong and introduce incorrect mappings.
+
+3) Manual review / source re-export (recommended when possible):
+   - Re-export the original source (CSV/DB) with strict field mapping so classification objects are clean.
+   - Pros: correct at source; Cons: requires access to original source.
+
+Suggested next steps (I can do these):
+- Generate a detailed issues list with file offsets / line numbers and suggested action per entry (I can produce this programmatically).
+- Apply the conservative automatic cleanup (option 1) and produce a cleaned copy `data_full.cleaned.json` for review.
+- Or, implement option 2 (field-repair) with a test mode and a diff output showing changes.
+
+What I need from you:
+- Permission to run an automated cleanup (option 1) and produce a cleaned file for review — or
+- If you prefer, I can generate the detailed list first so you can inspect before any modification.
+
+I can proceed with either generating the detailed per-entry report or applying a safe cleanup. Which do you prefer? (If unsure, I suggest the conservative cleanup + review file.)

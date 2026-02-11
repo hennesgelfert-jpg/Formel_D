@@ -1,0 +1,994 @@
+data_full.json cleanup report
+
+Total seasons scanned: 3
+Total issues found: 301
+Swapped entries: 82
+Cleared team fields: 0
+Removed entries: 219
+
+Detailed issues (first 500 shown):
+[1] season=2026 (no=1) race_index=0 track='Nürburgring (verkürzt)' class_idx=1 action=removed
+  original: {"position": 60, "driver": "72:56.64", "team": "1:12.64", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[2] season=2026 (no=1) race_index=0 track='Nürburgring (verkürzt)' class_idx=2 action=removed
+  original: {"position": 2, "driver": "15", "team": "4", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "73:16.78", "pit_stops": null, "points": null, "fl_point": 0}
+
+[3] season=2026 (no=1) race_index=0 track='Nürburgring (verkürzt)' class_idx=3 action=swapped
+  original: {"position": 12, "driver": "5", "team": "Pierre Gäsly", "laps": null, "total_time": null, "avg_lap": "73:17.91", "best_lap": "1:12.67", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 2, "driver": "Pierre Gäsly", "team": "5", "laps": null, "total_time": null, "avg_lap": "73:17.91", "best_lap": "1:12.67", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[4] season=2026 (no=1) race_index=0 track='Nürburgring (verkürzt)' class_idx=5 action=removed
+  original: {"position": 60, "driver": "73:26.16", "team": "1:12.77", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[5] season=2026 (no=1) race_index=0 track='Nürburgring (verkürzt)' class_idx=6 action=removed
+  original: {"position": 2, "driver": "4", "team": "9", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "74:40.82", "pit_stops": null, "points": null, "fl_point": 0}
+
+[6] season=2026 (no=1) race_index=0 track='Nürburgring (verkürzt)' class_idx=7 action=swapped
+  original: {"position": 2, "driver": "10", "team": "Kenny Kleeberg", "laps": null, "total_time": null, "avg_lap": "74:41.89", "best_lap": "1:14.36", "pit_stops": null, "points": 1, "fl_point": 1}
+  repaired: {"position": 4, "driver": "Kenny Kleeberg", "team": "10", "laps": null, "total_time": null, "avg_lap": "74:41.89", "best_lap": "1:14.36", "pit_stops": null, "points": 1, "fl_point": 1}
+
+[7] season=2026 (no=1) race_index=0 track='Nürburgring (verkürzt)' class_idx=9 action=removed
+  original: {"position": 60, "driver": "75:43.31", "team": "1:15.38", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[8] season=2026 (no=1) race_index=0 track='Nürburgring (verkürzt)' class_idx=10 action=removed
+  original: {"position": 2, "driver": "0", "team": "14", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "75:48.01", "pit_stops": null, "points": null, "fl_point": 0}
+
+[9] season=2026 (no=1) race_index=0 track='Nürburgring (verkürzt)' class_idx=11 action=swapped
+  original: {"position": 0, "driver": "15", "team": "Richard Verschoor", "laps": null, "total_time": null, "avg_lap": "76:07.44", "best_lap": "1:15.81", "pit_stops": null, "points": 1, "fl_point": 0}
+  repaired: {"position": 6, "driver": "Richard Verschoor", "team": "15", "laps": null, "total_time": null, "avg_lap": "76:07.44", "best_lap": "1:15.81", "pit_stops": null, "points": 1, "fl_point": 0}
+
+[10] season=2026 (no=1) race_index=0 track='Nürburgring (verkürzt)' class_idx=13 action=removed
+  original: {"position": 60, "driver": "76:34.04", "team": "1:16.24", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[11] season=2026 (no=1) race_index=0 track='Nürburgring (verkürzt)' class_idx=14 action=removed
+  original: {"position": 1, "driver": "0", "team": "19", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "77:32.87", "pit_stops": null, "points": null, "fl_point": 0}
+
+[12] season=2026 (no=1) race_index=0 track='Nürburgring (verkürzt)' class_idx=15 action=swapped
+  original: {"position": 0, "driver": "20", "team": "Marcus Webberton", "laps": null, "total_time": null, "avg_lap": "77:36.30", "best_lap": "1:16.95", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 8, "driver": "Marcus Webberton", "team": "20", "laps": null, "total_time": null, "avg_lap": "77:36.30", "best_lap": "1:16.95", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[13] season=2026 (no=1) race_index=1 track='Hockenheimring (Kurzlayout)' class_idx=2 action=removed
+  original: {"position": 62, "driver": "73:47.61", "team": "1:10.77", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[14] season=2026 (no=1) race_index=1 track='Hockenheimring (Kurzlayout)' class_idx=3 action=removed
+  original: {"position": 1, "driver": "12", "team": "5", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "74:18.92", "pit_stops": null, "points": null, "fl_point": 0}
+
+[15] season=2026 (no=1) race_index=1 track='Hockenheimring (Kurzlayout)' class_idx=4 action=swapped
+  original: {"position": 10, "driver": "6", "team": "Kai Hai", "laps": null, "total_time": null, "avg_lap": "74:29.04", "best_lap": "1:11.48", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 3, "driver": "Kai Hai", "team": "6", "laps": null, "total_time": null, "avg_lap": "74:29.04", "best_lap": "1:11.48", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[16] season=2026 (no=1) race_index=1 track='Hockenheimring (Kurzlayout)' class_idx=6 action=removed
+  original: {"position": 62, "driver": "74:41.60", "team": "1:11.67", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[17] season=2026 (no=1) race_index=1 track='Hockenheimring (Kurzlayout)' class_idx=7 action=removed
+  original: {"position": 1, "driver": "2", "team": "10", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "74:55.96", "pit_stops": null, "points": null, "fl_point": 0}
+
+[18] season=2026 (no=1) race_index=1 track='Hockenheimring (Kurzlayout)' class_idx=8 action=swapped
+  original: {"position": 1, "driver": "11", "team": "Luca Jaculi", "laps": null, "total_time": null, "avg_lap": "75:07.94", "best_lap": "1:12.09", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 5, "driver": "Luca Jaculi", "team": "11", "laps": null, "total_time": null, "avg_lap": "75:07.94", "best_lap": "1:12.09", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[19] season=2026 (no=1) race_index=1 track='Hockenheimring (Kurzlayout)' class_idx=10 action=removed
+  original: {"position": 62, "driver": "76:24.64", "team": "1:13.04", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[20] season=2026 (no=1) race_index=1 track='Hockenheimring (Kurzlayout)' class_idx=11 action=removed
+  original: {"position": 3, "driver": "0", "team": "15", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "76:54.01", "pit_stops": null, "points": null, "fl_point": 1}
+
+[21] season=2026 (no=1) race_index=1 track='Hockenheimring (Kurzlayout)' class_idx=12 action=swapped
+  original: {"position": 0, "driver": "16", "team": "Louis Schinkton", "laps": null, "total_time": null, "avg_lap": "77:04.10", "best_lap": "1:14.24", "pit_stops": null, "points": 1, "fl_point": 0}
+  repaired: {"position": 7, "driver": "Louis Schinkton", "team": "16", "laps": null, "total_time": null, "avg_lap": "77:04.10", "best_lap": "1:14.24", "pit_stops": null, "points": 1, "fl_point": 0}
+
+[22] season=2026 (no=1) race_index=1 track='Hockenheimring (Kurzlayout)' class_idx=14 action=removed
+  original: {"position": 62, "driver": "77:28.81", "team": "1:14.02", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[23] season=2026 (no=1) race_index=1 track='Hockenheimring (Kurzlayout)' class_idx=15 action=removed
+  original: {"position": 1, "driver": "0", "team": "20", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "38:30.37", "pit_stops": null, "points": null, "fl_point": 1}
+
+[24] season=2026 (no=1) race_index=2 track='Lausitzring' class_idx=1 action=removed
+  original: {"position": 58, "driver": "72:30.93", "team": "1:14.66", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": 3, "points": null, "fl_point": 0}
+
+[25] season=2026 (no=1) race_index=2 track='Lausitzring' class_idx=2 action=removed
+  original: {"position": 58, "driver": "72:40.77", "team": "1:14.18", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[26] season=2026 (no=1) race_index=2 track='Lausitzring' class_idx=3 action=removed
+  original: {"position": 1, "driver": "12", "team": "5", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "73:39.82", "pit_stops": null, "points": null, "fl_point": 0}
+
+[27] season=2026 (no=1) race_index=2 track='Lausitzring' class_idx=4 action=swapped
+  original: {"position": 10, "driver": "6", "team": "Kai Hai", "laps": null, "total_time": null, "avg_lap": "73:44.36", "best_lap": "1:15.61", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 2, "driver": "Kai Hai", "team": "6", "laps": null, "total_time": null, "avg_lap": "73:44.36", "best_lap": "1:15.61", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[28] season=2026 (no=1) race_index=2 track='Lausitzring' class_idx=6 action=removed
+  original: {"position": 58, "driver": "73:49.08", "team": "1:16.04", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[29] season=2026 (no=1) race_index=2 track='Lausitzring' class_idx=7 action=removed
+  original: {"position": 1, "driver": "2", "team": "10", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "74:19.60", "pit_stops": null, "points": null, "fl_point": 0}
+
+[30] season=2026 (no=1) race_index=2 track='Lausitzring' class_idx=8 action=swapped
+  original: {"position": 1, "driver": "11", "team": "Max Mustermann", "laps": null, "total_time": null, "avg_lap": "74:20.77", "best_lap": "1:16.57", "pit_stops": null, "points": 1, "fl_point": 0}
+  repaired: {"position": 4, "driver": "Max Mustermann", "team": "11", "laps": null, "total_time": null, "avg_lap": "74:20.77", "best_lap": "1:16.57", "pit_stops": null, "points": 1, "fl_point": 0}
+
+[31] season=2026 (no=1) race_index=2 track='Lausitzring' class_idx=10 action=removed
+  original: {"position": 58, "driver": "74:49.21", "team": "1:17.03", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[32] season=2026 (no=1) race_index=2 track='Lausitzring' class_idx=11 action=removed
+  original: {"position": 2, "driver": "0", "team": "15", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "75:09.88", "pit_stops": null, "points": null, "fl_point": 0}
+
+[33] season=2026 (no=1) race_index=2 track='Lausitzring' class_idx=12 action=swapped
+  original: {"position": 0, "driver": "16", "team": "Nico Hölkenberg", "laps": null, "total_time": null, "avg_lap": "75:20.42", "best_lap": "1:17.57", "pit_stops": null, "points": 1, "fl_point": 0}
+  repaired: {"position": 6, "driver": "Nico Hölkenberg", "team": "16", "laps": null, "total_time": null, "avg_lap": "75:20.42", "best_lap": "1:17.57", "pit_stops": null, "points": 1, "fl_point": 0}
+
+[34] season=2026 (no=1) race_index=2 track='Lausitzring' class_idx=14 action=removed
+  original: {"position": 58, "driver": "75:59.97", "team": "1:17.55", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[35] season=2026 (no=1) race_index=2 track='Lausitzring' class_idx=15 action=removed
+  original: {"position": 1, "driver": "0", "team": "20", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "76:39.87", "pit_stops": null, "points": null, "fl_point": 0}
+
+[36] season=2026 (no=1) race_index=3 track='Norisring – Nürnberg (Stadtkurs)' class_idx=1 action=removed
+  original: {"position": 72, "driver": "80:46.72", "team": "1:06.77", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": 3, "points": null, "fl_point": 0}
+
+[37] season=2026 (no=1) race_index=3 track='Norisring – Nürnberg (Stadtkurs)' class_idx=2 action=removed
+  original: {"position": 72, "driver": "81:16.41", "team": "1:07.15", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[38] season=2026 (no=1) race_index=3 track='Norisring – Nürnberg (Stadtkurs)' class_idx=3 action=removed
+  original: {"position": 1, "driver": "12", "team": "5", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "81:25.90", "pit_stops": null, "points": null, "fl_point": 0}
+
+[39] season=2026 (no=1) race_index=3 track='Norisring – Nürnberg (Stadtkurs)' class_idx=4 action=swapped
+  original: {"position": 10, "driver": "6", "team": "Max Mustermann", "laps": null, "total_time": null, "avg_lap": "81:30.43", "best_lap": "1:07.35", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 2, "driver": "Max Mustermann", "team": "6", "laps": null, "total_time": null, "avg_lap": "81:30.43", "best_lap": "1:07.35", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[40] season=2026 (no=1) race_index=3 track='Norisring – Nürnberg (Stadtkurs)' class_idx=6 action=removed
+  original: {"position": 72, "driver": "81:38.04", "team": "1:07.47", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[41] season=2026 (no=1) race_index=3 track='Norisring – Nürnberg (Stadtkurs)' class_idx=7 action=removed
+  original: {"position": 1, "driver": "2", "team": "10", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "82:01.08", "pit_stops": null, "points": null, "fl_point": 1}
+
+[42] season=2026 (no=1) race_index=3 track='Norisring – Nürnberg (Stadtkurs)' class_idx=8 action=swapped
+  original: {"position": 1, "driver": "11", "team": "Fritz Schibidi", "laps": null, "total_time": null, "avg_lap": "82:26.68", "best_lap": "1:07.88", "pit_stops": null, "points": 3, "fl_point": 0}
+  repaired: {"position": 4, "driver": "Fritz Schibidi", "team": "11", "laps": null, "total_time": null, "avg_lap": "82:26.68", "best_lap": "1:07.88", "pit_stops": null, "points": 3, "fl_point": 0}
+
+[43] season=2026 (no=1) race_index=3 track='Norisring – Nürnberg (Stadtkurs)' class_idx=10 action=removed
+  original: {"position": 72, "driver": "82:39.15", "team": "1:08.06", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[44] season=2026 (no=1) race_index=3 track='Norisring – Nürnberg (Stadtkurs)' class_idx=11 action=removed
+  original: {"position": 1, "driver": "0", "team": "15", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "83:22.41", "pit_stops": null, "points": null, "fl_point": 0}
+
+[45] season=2026 (no=1) race_index=3 track='Norisring – Nürnberg (Stadtkurs)' class_idx=12 action=swapped
+  original: {"position": 0, "driver": "16", "team": "Johannes Lötschi", "laps": null, "total_time": null, "avg_lap": "84:13.61", "best_lap": "1:09.64", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 6, "driver": "Johannes Lötschi", "team": "16", "laps": null, "total_time": null, "avg_lap": "84:13.61", "best_lap": "1:09.64", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[46] season=2026 (no=1) race_index=3 track='Norisring – Nürnberg (Stadtkurs)' class_idx=14 action=removed
+  original: {"position": 72, "driver": "84:37.33", "team": "1:09.71", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[47] season=2026 (no=1) race_index=3 track='Norisring – Nürnberg (Stadtkurs)' class_idx=15 action=removed
+  original: {"position": 3, "driver": "0", "team": "20", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "85:24.14", "pit_stops": null, "points": null, "fl_point": 0}
+
+[48] season=2026 (no=1) race_index=4 track='Schleizer Dreieck' class_idx=1 action=removed
+  original: {"position": 55, "driver": "73:05.11", "team": "1:19.34", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": 3, "points": null, "fl_point": 0}
+
+[49] season=2026 (no=1) race_index=4 track='Schleizer Dreieck' class_idx=2 action=removed
+  original: {"position": 55, "driver": "73:06.47", "team": "1:19.07", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[50] season=2026 (no=1) race_index=4 track='Schleizer Dreieck' class_idx=3 action=removed
+  original: {"position": 2, "driver": "12", "team": "5", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "74:47.88", "pit_stops": null, "points": null, "fl_point": 0}
+
+[51] season=2026 (no=1) race_index=4 track='Schleizer Dreieck' class_idx=4 action=swapped
+  original: {"position": 10, "driver": "6", "team": "Hennes Gelfert", "laps": null, "total_time": null, "avg_lap": "75:05.95", "best_lap": "1:21.26", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 2, "driver": "Hennes Gelfert", "team": "6", "laps": null, "total_time": null, "avg_lap": "75:05.95", "best_lap": "1:21.26", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[52] season=2026 (no=1) race_index=4 track='Schleizer Dreieck' class_idx=6 action=removed
+  original: {"position": 55, "driver": "75:47.31", "team": "1:22.02", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[53] season=2026 (no=1) race_index=4 track='Schleizer Dreieck' class_idx=7 action=removed
+  original: {"position": 1, "driver": "2", "team": "10", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "76:00.99", "pit_stops": null, "points": null, "fl_point": 0}
+
+[54] season=2026 (no=1) race_index=4 track='Schleizer Dreieck' class_idx=8 action=swapped
+  original: {"position": 1, "driver": "11", "team": "Max Mustermann", "laps": null, "total_time": null, "avg_lap": "76:02.23", "best_lap": "1:22.17", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 4, "driver": "Max Mustermann", "team": "11", "laps": null, "total_time": null, "avg_lap": "76:02.23", "best_lap": "1:22.17", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[55] season=2026 (no=1) race_index=4 track='Schleizer Dreieck' class_idx=10 action=removed
+  original: {"position": 55, "driver": "76:43.95", "team": "1:22.95", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[56] season=2026 (no=1) race_index=4 track='Schleizer Dreieck' class_idx=11 action=removed
+  original: {"position": 2, "driver": "0", "team": "15", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "77:15.02", "pit_stops": null, "points": null, "fl_point": 1}
+
+[57] season=2026 (no=1) race_index=4 track='Schleizer Dreieck' class_idx=12 action=swapped
+  original: {"position": 0, "driver": "16", "team": "Johannes Lötschi", "laps": null, "total_time": null, "avg_lap": "77:17.18", "best_lap": "1:23.94", "pit_stops": null, "points": 1, "fl_point": 0}
+  repaired: {"position": 6, "driver": "Johannes Lötschi", "team": "16", "laps": null, "total_time": null, "avg_lap": "77:17.18", "best_lap": "1:23.94", "pit_stops": null, "points": 1, "fl_point": 0}
+
+[58] season=2026 (no=1) race_index=4 track='Schleizer Dreieck' class_idx=14 action=removed
+  original: {"position": 45, "driver": "60:35.44", "team": "1:20.30", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[59] season=2026 (no=1) race_index=4 track='Schleizer Dreieck' class_idx=15 action=removed
+  original: {"position": 2, "driver": "0", "team": "20", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "27:45.41", "pit_stops": null, "points": null, "fl_point": 1}
+
+[60] season=2026 (no=1) race_index=5 track='Motorsport Arena Oschersleben' class_idx=2 action=removed
+  original: {"position": 64, "driver": "76:00.95", "team": "1:10.61", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[61] season=2026 (no=1) race_index=5 track='Motorsport Arena Oschersleben' class_idx=3 action=removed
+  original: {"position": 2, "driver": "12", "team": "5", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "76:25.93", "pit_stops": null, "points": null, "fl_point": 1}
+
+[62] season=2026 (no=1) race_index=5 track='Motorsport Arena Oschersleben' class_idx=4 action=swapped
+  original: {"position": 10, "driver": "6", "team": "Charlie Löckle", "laps": null, "total_time": null, "avg_lap": "76:53.88", "best_lap": "1:11.78", "pit_stops": null, "points": 1, "fl_point": 0}
+  repaired: {"position": 3, "driver": "Charlie Löckle", "team": "6", "laps": null, "total_time": null, "avg_lap": "76:53.88", "best_lap": "1:11.78", "pit_stops": null, "points": 1, "fl_point": 0}
+
+[63] season=2026 (no=1) race_index=5 track='Motorsport Arena Oschersleben' class_idx=6 action=removed
+  original: {"position": 64, "driver": "78:14.87", "team": "1:13.03", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[64] season=2026 (no=1) race_index=5 track='Motorsport Arena Oschersleben' class_idx=7 action=removed
+  original: {"position": 2, "driver": "2", "team": "10", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "78:23.87", "pit_stops": null, "points": null, "fl_point": 0}
+
+[65] season=2026 (no=1) race_index=5 track='Motorsport Arena Oschersleben' class_idx=8 action=swapped
+  original: {"position": 1, "driver": "11", "team": "Pierre Gäsly", "laps": null, "total_time": null, "avg_lap": "78:34.25", "best_lap": "1:12.76", "pit_stops": null, "points": 3, "fl_point": 0}
+  repaired: {"position": 5, "driver": "Pierre Gäsly", "team": "11", "laps": null, "total_time": null, "avg_lap": "78:34.25", "best_lap": "1:12.76", "pit_stops": null, "points": 3, "fl_point": 0}
+
+[66] season=2026 (no=1) race_index=5 track='Motorsport Arena Oschersleben' class_idx=10 action=removed
+  original: {"position": 64, "driver": "79:02.20", "team": "1:13.79", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[67] season=2026 (no=1) race_index=5 track='Motorsport Arena Oschersleben' class_idx=11 action=removed
+  original: {"position": 3, "driver": "0", "team": "15", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "79:20.07", "pit_stops": null, "points": null, "fl_point": 0}
+
+[68] season=2026 (no=1) race_index=5 track='Motorsport Arena Oschersleben' class_idx=12 action=swapped
+  original: {"position": 0, "driver": "16", "team": "Luca Jaculi", "laps": null, "total_time": null, "avg_lap": "79:26.34", "best_lap": "1:13.59", "pit_stops": null, "points": 3, "fl_point": 0}
+  repaired: {"position": 7, "driver": "Luca Jaculi", "team": "16", "laps": null, "total_time": null, "avg_lap": "79:26.34", "best_lap": "1:13.59", "pit_stops": null, "points": 3, "fl_point": 0}
+
+[69] season=2026 (no=1) race_index=5 track='Motorsport Arena Oschersleben' class_idx=14 action=removed
+  original: {"position": 64, "driver": "80:08.79", "team": "1:14.48", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[70] season=2026 (no=1) race_index=5 track='Motorsport Arena Oschersleben' class_idx=15 action=removed
+  original: {"position": 3, "driver": "0", "team": "20", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "80:55.38", "pit_stops": null, "points": null, "fl_point": 0}
+
+[71] season=2026 (no=1) race_index=6 track='Bilster Berg' class_idx=2 action=removed
+  original: {"position": 57, "driver": "73:25.07", "team": "1:16.92", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[72] season=2026 (no=1) race_index=6 track='Bilster Berg' class_idx=3 action=removed
+  original: {"position": 2, "driver": "12", "team": "5", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "74:11.87", "pit_stops": null, "points": null, "fl_point": 0}
+
+[73] season=2026 (no=1) race_index=6 track='Bilster Berg' class_idx=4 action=swapped
+  original: {"position": 10, "driver": "6", "team": "Kenny Kleeberg", "laps": null, "total_time": null, "avg_lap": "74:18.37", "best_lap": "1:17.53", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 3, "driver": "Kenny Kleeberg", "team": "6", "laps": null, "total_time": null, "avg_lap": "74:18.37", "best_lap": "1:17.53", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[74] season=2026 (no=1) race_index=6 track='Bilster Berg' class_idx=6 action=removed
+  original: {"position": 57, "driver": "74:25.62", "team": "1:17.97", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[75] season=2026 (no=1) race_index=6 track='Bilster Berg' class_idx=7 action=removed
+  original: {"position": 1, "driver": "2", "team": "10", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "75:20.06", "pit_stops": null, "points": null, "fl_point": 1}
+
+[76] season=2026 (no=1) race_index=6 track='Bilster Berg' class_idx=8 action=swapped
+  original: {"position": 1, "driver": "11", "team": "Sebastian Veuttel", "laps": null, "total_time": null, "avg_lap": "75:20.34", "best_lap": "1:18.95", "pit_stops": null, "points": 1, "fl_point": 0}
+  repaired: {"position": 5, "driver": "Sebastian Veuttel", "team": "11", "laps": null, "total_time": null, "avg_lap": "75:20.34", "best_lap": "1:18.95", "pit_stops": null, "points": 1, "fl_point": 0}
+
+[77] season=2026 (no=1) race_index=6 track='Bilster Berg' class_idx=10 action=removed
+  original: {"position": 57, "driver": "75:46.65", "team": "1:19.40", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[78] season=2026 (no=1) race_index=6 track='Bilster Berg' class_idx=11 action=removed
+  original: {"position": 1, "driver": "0", "team": "15", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "77:12.77", "pit_stops": null, "points": null, "fl_point": 0}
+
+[79] season=2026 (no=1) race_index=6 track='Bilster Berg' class_idx=12 action=swapped
+  original: {"position": 0, "driver": "16", "team": "Johannes Lötschi", "laps": null, "total_time": null, "avg_lap": "77:16.68", "best_lap": "1:20.63", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 7, "driver": "Johannes Lötschi", "team": "16", "laps": null, "total_time": null, "avg_lap": "77:16.68", "best_lap": "1:20.63", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[80] season=2026 (no=1) race_index=6 track='Bilster Berg' class_idx=14 action=removed
+  original: {"position": 57, "driver": "77:48.54", "team": "1:21.55", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[81] season=2026 (no=1) race_index=6 track='Bilster Berg' class_idx=15 action=removed
+  original: {"position": 1, "driver": "0", "team": "20", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "33:02.76", "pit_stops": null, "points": null, "fl_point": 0}
+
+[82] season=2026 (no=1) race_index=7 track='Tempelhofer Feld – Berlin Rundkurs' class_idx=2 action=removed
+  original: {"position": 70, "driver": "80:22.70", "team": "1:08.61", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[83] season=2026 (no=1) race_index=7 track='Tempelhofer Feld – Berlin Rundkurs' class_idx=3 action=removed
+  original: {"position": 3, "driver": "12", "team": "5", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "80:42.30", "pit_stops": null, "points": null, "fl_point": 0}
+
+[84] season=2026 (no=1) race_index=7 track='Tempelhofer Feld – Berlin Rundkurs' class_idx=4 action=swapped
+  original: {"position": 10, "driver": "6", "team": "Ronny Rongus", "laps": null, "total_time": null, "avg_lap": "80:44.80", "best_lap": "1:08.91", "pit_stops": null, "points": 1, "fl_point": 0}
+  repaired: {"position": 3, "driver": "Ronny Rongus", "team": "6", "laps": null, "total_time": null, "avg_lap": "80:44.80", "best_lap": "1:08.91", "pit_stops": null, "points": 1, "fl_point": 0}
+
+[85] season=2026 (no=1) race_index=7 track='Tempelhofer Feld – Berlin Rundkurs' class_idx=6 action=removed
+  original: {"position": 70, "driver": "81:39.28", "team": "1:09.70", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[86] season=2026 (no=1) race_index=7 track='Tempelhofer Feld – Berlin Rundkurs' class_idx=7 action=removed
+  original: {"position": 2, "driver": "2", "team": "10", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "81:53.02", "pit_stops": null, "points": null, "fl_point": 0}
+
+[87] season=2026 (no=1) race_index=7 track='Tempelhofer Feld – Berlin Rundkurs' class_idx=8 action=swapped
+  original: {"position": 1, "driver": "11", "team": "Max Mustermann", "laps": null, "total_time": null, "avg_lap": "82:13.07", "best_lap": "1:09.88", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 5, "driver": "Max Mustermann", "team": "11", "laps": null, "total_time": null, "avg_lap": "82:13.07", "best_lap": "1:09.88", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[88] season=2026 (no=1) race_index=7 track='Tempelhofer Feld – Berlin Rundkurs' class_idx=10 action=removed
+  original: {"position": 70, "driver": "82:29.34", "team": "1:10.10", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[89] season=2026 (no=1) race_index=7 track='Tempelhofer Feld – Berlin Rundkurs' class_idx=11 action=removed
+  original: {"position": 2, "driver": "0", "team": "15", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "83:41.39", "pit_stops": null, "points": null, "fl_point": 1}
+
+[90] season=2026 (no=1) race_index=7 track='Tempelhofer Feld – Berlin Rundkurs' class_idx=12 action=swapped
+  original: {"position": 0, "driver": "16", "team": "Maximalian Verstoppen", "laps": null, "total_time": null, "avg_lap": "83:56.45", "best_lap": "1:11.40", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 7, "driver": "Maximalian Verstoppen", "team": "16", "laps": null, "total_time": null, "avg_lap": "83:56.45", "best_lap": "1:11.40", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[91] season=2026 (no=1) race_index=7 track='Tempelhofer Feld – Berlin Rundkurs' class_idx=14 action=removed
+  original: {"position": 70, "driver": "84:44.54", "team": "1:11.82", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[92] season=2026 (no=1) race_index=7 track='Tempelhofer Feld – Berlin Rundkurs' class_idx=15 action=removed
+  original: {"position": 2, "driver": "0", "team": "20", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "58:12.59", "pit_stops": null, "points": null, "fl_point": 0}
+
+[93] season=2026 (no=1) race_index=8 track='Nordküsten Kurzstrecke Schleswig Holstein' class_idx=1 action=removed
+  original: {"position": 74, "driver": "78:39.72", "team": "1:03.50", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": 3, "points": null, "fl_point": 0}
+
+[94] season=2026 (no=1) race_index=8 track='Nordküsten Kurzstrecke Schleswig Holstein' class_idx=2 action=removed
+  original: {"position": 74, "driver": "79:03.85", "team": "1:03.60", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[95] season=2026 (no=1) race_index=8 track='Nordküsten Kurzstrecke Schleswig Holstein' class_idx=3 action=removed
+  original: {"position": 2, "driver": "12", "team": "5", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "80:02.20", "pit_stops": null, "points": null, "fl_point": 1}
+
+[96] season=2026 (no=1) race_index=8 track='Nordküsten Kurzstrecke Schleswig Holstein' class_idx=4 action=swapped
+  original: {"position": 10, "driver": "6", "team": "Kenny Kleeberg", "laps": null, "total_time": null, "avg_lap": "81:28.56", "best_lap": "1:05.55", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 2, "driver": "Kenny Kleeberg", "team": "6", "laps": null, "total_time": null, "avg_lap": "81:28.56", "best_lap": "1:05.55", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[97] season=2026 (no=1) race_index=8 track='Nordküsten Kurzstrecke Schleswig Holstein' class_idx=6 action=removed
+  original: {"position": 74, "driver": "82:09.25", "team": "1:06.08", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[98] season=2026 (no=1) race_index=8 track='Nordküsten Kurzstrecke Schleswig Holstein' class_idx=7 action=removed
+  original: {"position": 1, "driver": "2", "team": "10", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "83:07.42", "pit_stops": null, "points": null, "fl_point": 0}
+
+[99] season=2026 (no=1) race_index=8 track='Nordküsten Kurzstrecke Schleswig Holstein' class_idx=8 action=swapped
+  original: {"position": 1, "driver": "11", "team": "Ralf Zumacher", "laps": null, "total_time": null, "avg_lap": "83:15.93", "best_lap": "1:07.25", "pit_stops": null, "points": 1, "fl_point": 0}
+  repaired: {"position": 4, "driver": "Ralf Zumacher", "team": "11", "laps": null, "total_time": null, "avg_lap": "83:15.93", "best_lap": "1:07.25", "pit_stops": null, "points": 1, "fl_point": 0}
+
+[100] season=2026 (no=1) race_index=8 track='Nordküsten Kurzstrecke Schleswig Holstein' class_idx=10 action=removed
+  original: {"position": 74, "driver": "83:32.88", "team": "1:06.88", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[101] season=2026 (no=1) race_index=8 track='Nordküsten Kurzstrecke Schleswig Holstein' class_idx=11 action=removed
+  original: {"position": 2, "driver": "0", "team": "15", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "83:57.57", "pit_stops": null, "points": null, "fl_point": 1}
+
+[102] season=2026 (no=1) race_index=8 track='Nordküsten Kurzstrecke Schleswig Holstein' class_idx=12 action=swapped
+  original: {"position": 0, "driver": "16", "team": "Marcus Webberton", "laps": null, "total_time": null, "avg_lap": "84:37.59", "best_lap": "1:08.35", "pit_stops": null, "points": 1, "fl_point": 0}
+  repaired: {"position": 6, "driver": "Marcus Webberton", "team": "16", "laps": null, "total_time": null, "avg_lap": "84:37.59", "best_lap": "1:08.35", "pit_stops": null, "points": 1, "fl_point": 0}
+
+[103] season=2026 (no=1) race_index=8 track='Nordküsten Kurzstrecke Schleswig Holstein' class_idx=14 action=removed
+  original: {"position": 61, "driver": "66:42.09", "team": "1:04.92", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[104] season=2026 (no=1) race_index=8 track='Nordküsten Kurzstrecke Schleswig Holstein' class_idx=15 action=removed
+  original: {"position": 2, "driver": "0", "team": "20", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "38:45.72", "pit_stops": null, "points": null, "fl_point": 1}
+
+[105] season=2026 (no=1) race_index=9 track='Breisgau Sprintkurs Freiburg' class_idx=1 action=removed
+  original: {"position": 59, "driver": "72:33.57", "team": "1:12.82", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": 3, "points": null, "fl_point": 0}
+
+[106] season=2026 (no=1) race_index=9 track='Breisgau Sprintkurs Freiburg' class_idx=2 action=removed
+  original: {"position": 59, "driver": "73:16.66", "team": "1:13.56", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[107] season=2026 (no=1) race_index=9 track='Breisgau Sprintkurs Freiburg' class_idx=3 action=removed
+  original: {"position": 1, "driver": "12", "team": "5", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "73:36.47", "pit_stops": null, "points": null, "fl_point": 1}
+
+[108] season=2026 (no=1) race_index=9 track='Breisgau Sprintkurs Freiburg' class_idx=4 action=swapped
+  original: {"position": 10, "driver": "6", "team": "Fernando Rookie", "laps": null, "total_time": null, "avg_lap": "74:22.91", "best_lap": "1:14.95", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 2, "driver": "Fernando Rookie", "team": "6", "laps": null, "total_time": null, "avg_lap": "74:22.91", "best_lap": "1:14.95", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[109] season=2026 (no=1) race_index=9 track='Breisgau Sprintkurs Freiburg' class_idx=6 action=removed
+  original: {"position": 59, "driver": "74:46.34", "team": "1:15.40", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[110] season=2026 (no=1) race_index=9 track='Breisgau Sprintkurs Freiburg' class_idx=7 action=removed
+  original: {"position": 2, "driver": "2", "team": "10", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "75:05.16", "pit_stops": null, "points": null, "fl_point": 0}
+
+[111] season=2026 (no=1) race_index=9 track='Breisgau Sprintkurs Freiburg' class_idx=8 action=swapped
+  original: {"position": 1, "driver": "11", "team": "Maximalian Verstoppen", "laps": null, "total_time": null, "avg_lap": "75:33.14", "best_lap": "1:16.17", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 4, "driver": "Maximalian Verstoppen", "team": "11", "laps": null, "total_time": null, "avg_lap": "75:33.14", "best_lap": "1:16.17", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[112] season=2026 (no=1) race_index=9 track='Breisgau Sprintkurs Freiburg' class_idx=10 action=removed
+  original: {"position": 59, "driver": "76:02.22", "team": "1:16.27", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[113] season=2026 (no=1) race_index=9 track='Breisgau Sprintkurs Freiburg' class_idx=11 action=removed
+  original: {"position": 3, "driver": "0", "team": "15", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "76:13.89", "pit_stops": null, "points": null, "fl_point": 1}
+
+[114] season=2026 (no=1) race_index=9 track='Breisgau Sprintkurs Freiburg' class_idx=12 action=swapped
+  original: {"position": 0, "driver": "16", "team": "Luca Jaculi", "laps": null, "total_time": null, "avg_lap": "76:17.14", "best_lap": "1:16.59", "pit_stops": null, "points": 3, "fl_point": 0}
+  repaired: {"position": 6, "driver": "Luca Jaculi", "team": "16", "laps": null, "total_time": null, "avg_lap": "76:17.14", "best_lap": "1:16.59", "pit_stops": null, "points": 3, "fl_point": 0}
+
+[115] season=2026 (no=1) race_index=9 track='Breisgau Sprintkurs Freiburg' class_idx=14 action=removed
+  original: {"position": 59, "driver": "77:20.61", "team": "1:17.93", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[116] season=2026 (no=1) race_index=9 track='Breisgau Sprintkurs Freiburg' class_idx=15 action=removed
+  original: {"position": 3, "driver": "0", "team": "20", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "62:30.25", "pit_stops": null, "points": null, "fl_point": 0}
+
+[117] season=2026 (no=1) race_index=10 track='Senftenberg See Rundkurs' class_idx=1 action=removed
+  original: {"position": 73, "driver": "80:34.32", "team": "1:05.94", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[118] season=2026 (no=1) race_index=10 track='Senftenberg See Rundkurs' class_idx=2 action=removed
+  original: {"position": 2, "driver": "15", "team": "4", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "81:18.47", "pit_stops": null, "points": null, "fl_point": 1}
+
+[119] season=2026 (no=1) race_index=10 track='Senftenberg See Rundkurs' class_idx=3 action=swapped
+  original: {"position": 12, "driver": "5", "team": "Nico Wagler", "laps": null, "total_time": null, "avg_lap": "81:26.83", "best_lap": "1:06.67", "pit_stops": null, "points": 1, "fl_point": 0}
+  repaired: {"position": 2, "driver": "Nico Wagler", "team": "5", "laps": null, "total_time": null, "avg_lap": "81:26.83", "best_lap": "1:06.67", "pit_stops": null, "points": 1, "fl_point": 0}
+
+[120] season=2026 (no=1) race_index=10 track='Senftenberg See Rundkurs' class_idx=5 action=removed
+  original: {"position": 73, "driver": "82:25.73", "team": "1:06.96", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[121] season=2026 (no=1) race_index=10 track='Senftenberg See Rundkurs' class_idx=6 action=removed
+  original: {"position": 2, "driver": "4", "team": "9", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "82:33.71", "pit_stops": null, "points": null, "fl_point": 1}
+
+[122] season=2026 (no=1) race_index=10 track='Senftenberg See Rundkurs' class_idx=7 action=swapped
+  original: {"position": 2, "driver": "10", "team": "Thomas Gobilod", "laps": null, "total_time": null, "avg_lap": "82:37.67", "best_lap": "1:07.64", "pit_stops": null, "points": 1, "fl_point": 1}
+  repaired: {"position": 4, "driver": "Thomas Gobilod", "team": "10", "laps": null, "total_time": null, "avg_lap": "82:37.67", "best_lap": "1:07.64", "pit_stops": null, "points": 1, "fl_point": 1}
+
+[123] season=2026 (no=1) race_index=10 track='Senftenberg See Rundkurs' class_idx=9 action=removed
+  original: {"position": 73, "driver": "83:08.90", "team": "1:07.83", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[124] season=2026 (no=1) race_index=10 track='Senftenberg See Rundkurs' class_idx=10 action=removed
+  original: {"position": 3, "driver": "0", "team": "14", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "83:19.39", "pit_stops": null, "points": null, "fl_point": 1}
+
+[125] season=2026 (no=1) race_index=10 track='Senftenberg See Rundkurs' class_idx=11 action=swapped
+  original: {"position": 0, "driver": "15", "team": "Louis Schinkton", "laps": null, "total_time": null, "avg_lap": "84:18.20", "best_lap": "1:08.76", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 6, "driver": "Louis Schinkton", "team": "15", "laps": null, "total_time": null, "avg_lap": "84:18.20", "best_lap": "1:08.76", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[126] season=2026 (no=1) race_index=10 track='Senftenberg See Rundkurs' class_idx=13 action=removed
+  original: {"position": 73, "driver": "85:07.18", "team": "1:09.38", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[127] season=2026 (no=1) race_index=10 track='Senftenberg See Rundkurs' class_idx=14 action=removed
+  original: {"position": 3, "driver": "0", "team": "19", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "68:16.57", "pit_stops": null, "points": null, "fl_point": 0}
+
+[128] season=2026 (no=1) race_index=10 track='Senftenberg See Rundkurs' class_idx=15 action=swapped
+  original: {"position": 0, "driver": "20", "team": "Johannes Lötschi", "laps": null, "total_time": null, "avg_lap": "34:29.54", "best_lap": "1:08.37", "pit_stops": null, "points": 1, "fl_point": 0}
+  repaired: {"position": 8, "driver": "Johannes Lötschi", "team": "20", "laps": null, "total_time": null, "avg_lap": "34:29.54", "best_lap": "1:08.37", "pit_stops": null, "points": 1, "fl_point": 0}
+
+[129] season=2026 (no=1) race_index=11 track='Bodensee Ring Konstanz (Stadtkurs)' class_idx=1 action=removed
+  original: {"position": 70, "driver": "79:05.47", "team": "1:06.93", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": 3, "points": null, "fl_point": 0}
+
+[130] season=2026 (no=1) race_index=11 track='Bodensee Ring Konstanz (Stadtkurs)' class_idx=2 action=removed
+  original: {"position": 70, "driver": "79:34.03", "team": "1:07.66", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[131] season=2026 (no=1) race_index=11 track='Bodensee Ring Konstanz (Stadtkurs)' class_idx=3 action=removed
+  original: {"position": 1, "driver": "12", "team": "5", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "80:01.49", "pit_stops": null, "points": null, "fl_point": 0}
+
+[132] season=2026 (no=1) race_index=11 track='Bodensee Ring Konstanz (Stadtkurs)' class_idx=4 action=swapped
+  original: {"position": 10, "driver": "6", "team": "Fernando Rookie", "laps": null, "total_time": null, "avg_lap": "80:33.21", "best_lap": "1:08.77", "pit_stops": null, "points": 1, "fl_point": 0}
+  repaired: {"position": 2, "driver": "Fernando Rookie", "team": "6", "laps": null, "total_time": null, "avg_lap": "80:33.21", "best_lap": "1:08.77", "pit_stops": null, "points": 1, "fl_point": 0}
+
+[133] season=2026 (no=1) race_index=11 track='Bodensee Ring Konstanz (Stadtkurs)' class_idx=6 action=removed
+  original: {"position": 70, "driver": "80:42.58", "team": "1:08.65", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[134] season=2026 (no=1) race_index=11 track='Bodensee Ring Konstanz (Stadtkurs)' class_idx=7 action=removed
+  original: {"position": 2, "driver": "2", "team": "10", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "81:29.45", "pit_stops": null, "points": null, "fl_point": 0}
+
+[135] season=2026 (no=1) race_index=11 track='Bodensee Ring Konstanz (Stadtkurs)' class_idx=8 action=swapped
+  original: {"position": 1, "driver": "11", "team": "Kenny Kleeberg", "laps": null, "total_time": null, "avg_lap": "81:47.43", "best_lap": "1:09.54", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 4, "driver": "Kenny Kleeberg", "team": "11", "laps": null, "total_time": null, "avg_lap": "81:47.43", "best_lap": "1:09.54", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[136] season=2026 (no=1) race_index=11 track='Bodensee Ring Konstanz (Stadtkurs)' class_idx=10 action=removed
+  original: {"position": 70, "driver": "82:23.10", "team": "1:10.02", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[137] season=2026 (no=1) race_index=11 track='Bodensee Ring Konstanz (Stadtkurs)' class_idx=11 action=removed
+  original: {"position": 2, "driver": "0", "team": "15", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "83:14.11", "pit_stops": null, "points": null, "fl_point": 0}
+
+[138] season=2026 (no=1) race_index=11 track='Bodensee Ring Konstanz (Stadtkurs)' class_idx=12 action=swapped
+  original: {"position": 0, "driver": "16", "team": "Johannes Lötschi", "laps": null, "total_time": null, "avg_lap": "83:18.42", "best_lap": "1:11.14", "pit_stops": null, "points": 1, "fl_point": 0}
+  repaired: {"position": 6, "driver": "Johannes Lötschi", "team": "16", "laps": null, "total_time": null, "avg_lap": "83:18.42", "best_lap": "1:11.14", "pit_stops": null, "points": 1, "fl_point": 0}
+
+[139] season=2026 (no=1) race_index=11 track='Bodensee Ring Konstanz (Stadtkurs)' class_idx=14 action=removed
+  original: {"position": 70, "driver": "84:59.80", "team": "1:11.95", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[140] season=2026 (no=1) race_index=11 track='Bodensee Ring Konstanz (Stadtkurs)' class_idx=15 action=removed
+  original: {"position": 3, "driver": "0", "team": "20", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "39:12.81", "pit_stops": null, "points": null, "fl_point": 1}
+
+[141] season=2026 (no=1) race_index=12 track='Sachsenring (Finale)' class_idx=1 action=removed
+  original: {"position": 56, "driver": "70:01.86", "team": "1:14.68", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[142] season=2026 (no=1) race_index=12 track='Sachsenring (Finale)' class_idx=2 action=removed
+  original: {"position": 1, "driver": "16", "team": "✓", "laps": 4, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[143] season=2026 (no=1) race_index=12 track='Sachsenring (Finale)' class_idx=3 action=removed
+  original: {"position": 2, "driver": "12", "team": "5", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "72:05.82", "pit_stops": null, "points": null, "fl_point": 1}
+
+[144] season=2026 (no=1) race_index=12 track='Sachsenring (Finale)' class_idx=4 action=swapped
+  original: {"position": 10, "driver": "6", "team": "Hennes Gelfert", "laps": null, "total_time": null, "avg_lap": "72:19.61", "best_lap": "1:16.75", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 2, "driver": "Hennes Gelfert", "team": "6", "laps": null, "total_time": null, "avg_lap": "72:19.61", "best_lap": "1:16.75", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[145] season=2026 (no=1) race_index=12 track='Sachsenring (Finale)' class_idx=6 action=removed
+  original: {"position": 56, "driver": "72:52.76", "team": "1:17.35", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[146] season=2026 (no=1) race_index=12 track='Sachsenring (Finale)' class_idx=7 action=removed
+  original: {"position": 3, "driver": "2", "team": "10", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "73:27.75", "pit_stops": null, "points": null, "fl_point": 0}
+
+[147] season=2026 (no=1) race_index=12 track='Sachsenring (Finale)' class_idx=8 action=swapped
+  original: {"position": 1, "driver": "11", "team": "Kai Hai", "laps": null, "total_time": null, "avg_lap": "73:44.98", "best_lap": "1:18.69", "pit_stops": null, "points": 1, "fl_point": 0}
+  repaired: {"position": 4, "driver": "Kai Hai", "team": "11", "laps": null, "total_time": null, "avg_lap": "73:44.98", "best_lap": "1:18.69", "pit_stops": null, "points": 1, "fl_point": 0}
+
+[148] season=2026 (no=1) race_index=12 track='Sachsenring (Finale)' class_idx=10 action=removed
+  original: {"position": 56, "driver": "73:58.34", "team": "1:18.18", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[149] season=2026 (no=1) race_index=12 track='Sachsenring (Finale)' class_idx=11 action=removed
+  original: {"position": 3, "driver": "0", "team": "15", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "74:07.46", "pit_stops": null, "points": null, "fl_point": 0}
+
+[150] season=2026 (no=1) race_index=12 track='Sachsenring (Finale)' class_idx=12 action=swapped
+  original: {"position": 0, "driver": "16", "team": "Nico Hölkenberg", "laps": null, "total_time": null, "avg_lap": "74:21.76", "best_lap": "1:18.53", "pit_stops": null, "points": 3, "fl_point": 0}
+  repaired: {"position": 6, "driver": "Nico Hölkenberg", "team": "16", "laps": null, "total_time": null, "avg_lap": "74:21.76", "best_lap": "1:18.53", "pit_stops": null, "points": 3, "fl_point": 0}
+
+[151] season=2026 (no=1) race_index=12 track='Sachsenring (Finale)' class_idx=14 action=removed
+  original: {"position": 56, "driver": "75:41.51", "team": "1:19.97", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[152] season=2026 (no=1) race_index=12 track='Sachsenring (Finale)' class_idx=15 action=removed
+  original: {"position": 3, "driver": "0", "team": "20", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "60:22.03", "pit_stops": null, "points": null, "fl_point": 0}
+
+[153] season=2027 (no=2) race_index=0 track='Tempelhofer Feld – Berlin Rundkurs' class_idx=2 action=removed
+  original: {"position": 70, "driver": "81:41.90", "team": "1:08.72", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[154] season=2027 (no=2) race_index=0 track='Tempelhofer Feld – Berlin Rundkurs' class_idx=3 action=removed
+  original: {"position": 3, "driver": "12", "team": "5", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "82:11.66", "pit_stops": null, "points": null, "fl_point": 0}
+
+[155] season=2027 (no=2) race_index=0 track='Tempelhofer Feld – Berlin Rundkurs' class_idx=4 action=swapped
+  original: {"position": 10, "driver": "6", "team": "Fritz Schibidi", "laps": null, "total_time": null, "avg_lap": "82:13.08", "best_lap": "1:09.53", "pit_stops": null, "points": 3, "fl_point": 0}
+  repaired: {"position": 3, "driver": "Fritz Schibidi", "team": "6", "laps": null, "total_time": null, "avg_lap": "82:13.08", "best_lap": "1:09.53", "pit_stops": null, "points": 3, "fl_point": 0}
+
+[156] season=2027 (no=2) race_index=0 track='Tempelhofer Feld – Berlin Rundkurs' class_idx=6 action=removed
+  original: {"position": 70, "driver": "82:25.52", "team": "1:09.46", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[157] season=2027 (no=2) race_index=0 track='Tempelhofer Feld – Berlin Rundkurs' class_idx=7 action=removed
+  original: {"position": 4, "driver": "2", "team": "10", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "82:29.39", "pit_stops": null, "points": null, "fl_point": 0}
+
+[158] season=2027 (no=2) race_index=0 track='Tempelhofer Feld – Berlin Rundkurs' class_idx=8 action=swapped
+  original: {"position": 1, "driver": "11", "team": "Kenny Kleeberg", "laps": null, "total_time": null, "avg_lap": "82:30.09", "best_lap": "1:09.73", "pit_stops": null, "points": 3, "fl_point": 0}
+  repaired: {"position": 5, "driver": "Kenny Kleeberg", "team": "11", "laps": null, "total_time": null, "avg_lap": "82:30.09", "best_lap": "1:09.73", "pit_stops": null, "points": 3, "fl_point": 0}
+
+[159] season=2027 (no=2) race_index=0 track='Tempelhofer Feld – Berlin Rundkurs' class_idx=10 action=removed
+  original: {"position": 70, "driver": "82:37.97", "team": "1:09.53", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[160] season=2027 (no=2) race_index=0 track='Tempelhofer Feld – Berlin Rundkurs' class_idx=11 action=removed
+  original: {"position": 3, "driver": "0", "team": "15", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "82:44.29", "pit_stops": null, "points": null, "fl_point": 0}
+
+[161] season=2027 (no=2) race_index=0 track='Tempelhofer Feld – Berlin Rundkurs' class_idx=12 action=swapped
+  original: {"position": 0, "driver": "16", "team": "Luca Jaculi", "laps": null, "total_time": null, "avg_lap": "82:50.44", "best_lap": "1:09.76", "pit_stops": null, "points": 4, "fl_point": 0}
+  repaired: {"position": 7, "driver": "Luca Jaculi", "team": "16", "laps": null, "total_time": null, "avg_lap": "82:50.44", "best_lap": "1:09.76", "pit_stops": null, "points": 4, "fl_point": 0}
+
+[162] season=2027 (no=2) race_index=0 track='Tempelhofer Feld – Berlin Rundkurs' class_idx=14 action=removed
+  original: {"position": 70, "driver": "82:58.08", "team": "1:10.22", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[163] season=2027 (no=2) race_index=0 track='Tempelhofer Feld – Berlin Rundkurs' class_idx=15 action=removed
+  original: {"position": 4, "driver": "0", "team": "20", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "47:57.51", "pit_stops": null, "points": null, "fl_point": 0}
+
+[164] season=2027 (no=2) race_index=1 track='Bilster Berg' class_idx=2 action=removed
+  original: {"position": 57, "driver": "73:50.71", "team": "1:16.72", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[165] season=2027 (no=2) race_index=1 track='Bilster Berg' class_idx=3 action=removed
+  original: {"position": 3, "driver": "12", "team": "5", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "74:18.68", "pit_stops": null, "points": null, "fl_point": 0}
+
+[166] season=2027 (no=2) race_index=1 track='Bilster Berg' class_idx=4 action=swapped
+  original: {"position": 10, "driver": "6", "team": "Charlie Löckle", "laps": null, "total_time": null, "avg_lap": "74:34.75", "best_lap": "1:17.39", "pit_stops": null, "points": 3, "fl_point": 0}
+  repaired: {"position": 3, "driver": "Charlie Löckle", "team": "6", "laps": null, "total_time": null, "avg_lap": "74:34.75", "best_lap": "1:17.39", "pit_stops": null, "points": 3, "fl_point": 0}
+
+[167] season=2027 (no=2) race_index=1 track='Bilster Berg' class_idx=6 action=removed
+  original: {"position": 57, "driver": "74:41.25", "team": "1:17.67", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[168] season=2027 (no=2) race_index=1 track='Bilster Berg' class_idx=7 action=removed
+  original: {"position": 3, "driver": "2", "team": "10", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "74:45.05", "pit_stops": null, "points": null, "fl_point": 0}
+
+[169] season=2027 (no=2) race_index=1 track='Bilster Berg' class_idx=8 action=swapped
+  original: {"position": 1, "driver": "11", "team": "Richard Verschoor", "laps": null, "total_time": null, "avg_lap": "74:46.85", "best_lap": "1:17.29", "pit_stops": null, "points": 4, "fl_point": 0}
+  repaired: {"position": 5, "driver": "Richard Verschoor", "team": "11", "laps": null, "total_time": null, "avg_lap": "74:46.85", "best_lap": "1:17.29", "pit_stops": null, "points": 4, "fl_point": 0}
+
+[170] season=2027 (no=2) race_index=1 track='Bilster Berg' class_idx=10 action=removed
+  original: {"position": 57, "driver": "75:03.24", "team": "1:17.84", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[171] season=2027 (no=2) race_index=1 track='Bilster Berg' class_idx=11 action=removed
+  original: {"position": 4, "driver": "0", "team": "15", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "75:16.86", "pit_stops": null, "points": null, "fl_point": 0}
+
+[172] season=2027 (no=2) race_index=1 track='Bilster Berg' class_idx=12 action=swapped
+  original: {"position": 0, "driver": "16", "team": "Maximalian Verstoppen", "laps": null, "total_time": null, "avg_lap": "75:17.83", "best_lap": "1:17.80", "pit_stops": null, "points": 4, "fl_point": 0}
+  repaired: {"position": 7, "driver": "Maximalian Verstoppen", "team": "16", "laps": null, "total_time": null, "avg_lap": "75:17.83", "best_lap": "1:17.80", "pit_stops": null, "points": 4, "fl_point": 0}
+
+[173] season=2027 (no=2) race_index=1 track='Bilster Berg' class_idx=14 action=removed
+  original: {"position": 57, "driver": "75:23.76", "team": "1:17.97", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[174] season=2027 (no=2) race_index=1 track='Bilster Berg' class_idx=15 action=removed
+  original: {"position": 3, "driver": "0", "team": "20", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "40:21.68", "pit_stops": null, "points": null, "fl_point": 0}
+
+[175] season=2027 (no=2) race_index=2 track='Lausitzring' class_idx=2 action=removed
+  original: {"position": 58, "driver": "71:18.40", "team": "1:13.45", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[176] season=2027 (no=2) race_index=2 track='Lausitzring' class_idx=3 action=removed
+  original: {"position": 1, "driver": "12", "team": "5", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "71:41.39", "pit_stops": null, "points": null, "fl_point": 1}
+
+[177] season=2027 (no=2) race_index=2 track='Lausitzring' class_idx=4 action=swapped
+  original: {"position": 10, "driver": "6", "team": "Kai Hai", "laps": null, "total_time": null, "avg_lap": "71:41.90", "best_lap": "1:13.88", "pit_stops": null, "points": 1, "fl_point": 0}
+  repaired: {"position": 3, "driver": "Kai Hai", "team": "6", "laps": null, "total_time": null, "avg_lap": "71:41.90", "best_lap": "1:13.88", "pit_stops": null, "points": 1, "fl_point": 0}
+
+[178] season=2027 (no=2) race_index=2 track='Lausitzring' class_idx=6 action=removed
+  original: {"position": 58, "driver": "72:02.33", "team": "1:14.14", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[179] season=2027 (no=2) race_index=2 track='Lausitzring' class_idx=7 action=removed
+  original: {"position": 1, "driver": "2", "team": "10", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "72:07.28", "pit_stops": null, "points": null, "fl_point": 0}
+
+[180] season=2027 (no=2) race_index=2 track='Lausitzring' class_idx=8 action=swapped
+  original: {"position": 1, "driver": "11", "team": "Richard Verschoor", "laps": null, "total_time": null, "avg_lap": "72:10.30", "best_lap": "1:14.27", "pit_stops": null, "points": 1, "fl_point": 0}
+  repaired: {"position": 5, "driver": "Richard Verschoor", "team": "11", "laps": null, "total_time": null, "avg_lap": "72:10.30", "best_lap": "1:14.27", "pit_stops": null, "points": 1, "fl_point": 0}
+
+[181] season=2027 (no=2) race_index=2 track='Lausitzring' class_idx=10 action=removed
+  original: {"position": 58, "driver": "72:20.30", "team": "1:14.57", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[182] season=2027 (no=2) race_index=2 track='Lausitzring' class_idx=11 action=removed
+  original: {"position": 1, "driver": "0", "team": "15", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "72:25.21", "pit_stops": null, "points": null, "fl_point": 1}
+
+[183] season=2027 (no=2) race_index=2 track='Lausitzring' class_idx=12 action=swapped
+  original: {"position": 0, "driver": "16", "team": "Kenny Kleeberg", "laps": null, "total_time": null, "avg_lap": "72:35.45", "best_lap": "1:14.33", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 7, "driver": "Kenny Kleeberg", "team": "16", "laps": null, "total_time": null, "avg_lap": "72:35.45", "best_lap": "1:14.33", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[184] season=2027 (no=2) race_index=2 track='Lausitzring' class_idx=14 action=removed
+  original: {"position": 58, "driver": "72:39.45", "team": "1:14.35", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[185] season=2027 (no=2) race_index=2 track='Lausitzring' class_idx=15 action=removed
+  original: {"position": 2, "driver": "0", "team": "20", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "73:06.19", "pit_stops": null, "points": null, "fl_point": 0}
+
+[186] season=2027 (no=2) race_index=3 track='Breisgau–Sprintkurs Freiburg' class_idx=1 action=removed
+  original: {"position": 59, "driver": "71:29.90", "team": "1:12.30", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[187] season=2027 (no=2) race_index=3 track='Breisgau–Sprintkurs Freiburg' class_idx=2 action=removed
+  original: {"position": 1, "driver": "15", "team": "4", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "71:34.13", "pit_stops": null, "points": null, "fl_point": 1}
+
+[188] season=2027 (no=2) race_index=3 track='Breisgau–Sprintkurs Freiburg' class_idx=3 action=swapped
+  original: {"position": 12, "driver": "5", "team": "Sebastian Veuttel", "laps": null, "total_time": null, "avg_lap": "71:44.66", "best_lap": "1:12.57", "pit_stops": null, "points": 1, "fl_point": 0}
+  repaired: {"position": 2, "driver": "Sebastian Veuttel", "team": "5", "laps": null, "total_time": null, "avg_lap": "71:44.66", "best_lap": "1:12.57", "pit_stops": null, "points": 1, "fl_point": 0}
+
+[189] season=2027 (no=2) race_index=3 track='Breisgau–Sprintkurs Freiburg' class_idx=6 action=removed
+  original: {"position": 59, "driver": "71:49.48", "team": "1:12.78", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[190] season=2027 (no=2) race_index=3 track='Breisgau–Sprintkurs Freiburg' class_idx=7 action=removed
+  original: {"position": 2, "driver": "2", "team": "10", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "71:56.15", "pit_stops": null, "points": null, "fl_point": 1}
+
+[191] season=2027 (no=2) race_index=3 track='Breisgau–Sprintkurs Freiburg' class_idx=8 action=swapped
+  original: {"position": 1, "driver": "11", "team": "Luca Jaculi", "laps": null, "total_time": null, "avg_lap": "71:59.06", "best_lap": "1:12.93", "pit_stops": null, "points": 1, "fl_point": 0}
+  repaired: {"position": 5, "driver": "Luca Jaculi", "team": "11", "laps": null, "total_time": null, "avg_lap": "71:59.06", "best_lap": "1:12.93", "pit_stops": null, "points": 1, "fl_point": 0}
+
+[192] season=2027 (no=2) race_index=3 track='Breisgau–Sprintkurs Freiburg' class_idx=10 action=removed
+  original: {"position": 59, "driver": "72:08.65", "team": "1:13.11", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[193] season=2027 (no=2) race_index=3 track='Breisgau–Sprintkurs Freiburg' class_idx=11 action=removed
+  original: {"position": 1, "driver": "0", "team": "15", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "72:21.68", "pit_stops": null, "points": null, "fl_point": 1}
+
+[194] season=2027 (no=2) race_index=3 track='Breisgau–Sprintkurs Freiburg' class_idx=12 action=swapped
+  original: {"position": 0, "driver": "16", "team": "Thomas Gobilod", "laps": null, "total_time": null, "avg_lap": "72:22.62", "best_lap": "1:12.85", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 7, "driver": "Thomas Gobilod", "team": "16", "laps": null, "total_time": null, "avg_lap": "72:22.62", "best_lap": "1:12.85", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[195] season=2027 (no=2) race_index=3 track='Breisgau–Sprintkurs Freiburg' class_idx=14 action=removed
+  original: {"position": 59, "driver": "72:27.17", "team": "1:13.27", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[196] season=2027 (no=2) race_index=3 track='Breisgau–Sprintkurs Freiburg' class_idx=15 action=removed
+  original: {"position": 1, "driver": "0", "team": "20", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "72:30.07", "pit_stops": null, "points": null, "fl_point": 0}
+
+[197] season=2027 (no=2) race_index=4 track='Sachsenring (Finale)' class_idx=1 action=removed
+  original: {"position": 56, "driver": "71:57.80", "team": "1:15.98", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[198] season=2027 (no=2) race_index=4 track='Sachsenring (Finale)' class_idx=2 action=removed
+  original: {"position": 3, "driver": "15", "team": "4", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "72:03.21", "pit_stops": null, "points": null, "fl_point": 0}
+
+[199] season=2027 (no=2) race_index=4 track='Sachsenring (Finale)' class_idx=3 action=swapped
+  original: {"position": 12, "driver": "5", "team": "Richard Verschoor", "laps": null, "total_time": null, "avg_lap": "72:07.97", "best_lap": "1:16.29", "pit_stops": null, "points": 3, "fl_point": 0}
+  repaired: {"position": 2, "driver": "Richard Verschoor", "team": "5", "laps": null, "total_time": null, "avg_lap": "72:07.97", "best_lap": "1:16.29", "pit_stops": null, "points": 3, "fl_point": 0}
+
+[200] season=2027 (no=2) race_index=4 track='Sachsenring (Finale)' class_idx=5 action=removed
+  original: {"position": 56, "driver": "72:18.79", "team": "1:16.33", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[201] season=2027 (no=2) race_index=4 track='Sachsenring (Finale)' class_idx=6 action=removed
+  original: {"position": 3, "driver": "4", "team": "9", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "72:21.95", "pit_stops": null, "points": null, "fl_point": 0}
+
+[202] season=2027 (no=2) race_index=4 track='Sachsenring (Finale)' class_idx=7 action=swapped
+  original: {"position": 2, "driver": "10", "team": "Thomas Gobilod", "laps": null, "total_time": null, "avg_lap": "72:30.75", "best_lap": "1:16.29", "pit_stops": null, "points": 4, "fl_point": 1}
+  repaired: {"position": 4, "driver": "Thomas Gobilod", "team": "10", "laps": null, "total_time": null, "avg_lap": "72:30.75", "best_lap": "1:16.29", "pit_stops": null, "points": 4, "fl_point": 1}
+
+[203] season=2027 (no=2) race_index=4 track='Sachsenring (Finale)' class_idx=9 action=removed
+  original: {"position": 56, "driver": "72:41.41", "team": "1:16.77", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[204] season=2027 (no=2) race_index=4 track='Sachsenring (Finale)' class_idx=10 action=removed
+  original: {"position": 3, "driver": "0", "team": "14", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "72:51.56", "pit_stops": null, "points": null, "fl_point": 0}
+
+[205] season=2027 (no=2) race_index=4 track='Sachsenring (Finale)' class_idx=11 action=swapped
+  original: {"position": 0, "driver": "15", "team": "Nico Hölkenberg", "laps": null, "total_time": null, "avg_lap": "72:59.19", "best_lap": "1:17.10", "pit_stops": null, "points": 3, "fl_point": 0}
+  repaired: {"position": 6, "driver": "Nico Hölkenberg", "team": "15", "laps": null, "total_time": null, "avg_lap": "72:59.19", "best_lap": "1:17.10", "pit_stops": null, "points": 3, "fl_point": 0}
+
+[206] season=2027 (no=2) race_index=4 track='Sachsenring (Finale)' class_idx=13 action=removed
+  original: {"position": 47, "driver": "60:42.43", "team": "1:15.96", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[207] season=2027 (no=2) race_index=4 track='Sachsenring (Finale)' class_idx=14 action=removed
+  original: {"position": 3, "driver": "0", "team": "19", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "56:18.24", "pit_stops": null, "points": null, "fl_point": 0}
+
+[208] season=2027 (no=2) race_index=4 track='Sachsenring (Finale)' class_idx=15 action=swapped
+  original: {"position": 0, "driver": "20", "team": "Kai Hai", "laps": null, "total_time": null, "avg_lap": "52:13.06", "best_lap": "1:16.22", "pit_stops": null, "points": 4, "fl_point": 0}
+  repaired: {"position": 8, "driver": "Kai Hai", "team": "20", "laps": null, "total_time": null, "avg_lap": "52:13.06", "best_lap": "1:16.22", "pit_stops": null, "points": 4, "fl_point": 0}
+
+[209] season=2027 (no=2) race_index=5 track='Motorsport Arena Oschersleben' class_idx=1 action=removed
+  original: {"position": 64, "driver": "75:21.30", "team": "1:10.40", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[210] season=2027 (no=2) race_index=5 track='Motorsport Arena Oschersleben' class_idx=2 action=removed
+  original: {"position": 1, "driver": "15", "team": "4", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "75:32.29", "pit_stops": null, "points": null, "fl_point": 1}
+
+[211] season=2027 (no=2) race_index=5 track='Motorsport Arena Oschersleben' class_idx=3 action=swapped
+  original: {"position": 12, "driver": "5", "team": "Max Mustermann", "laps": null, "total_time": null, "avg_lap": "75:32.74", "best_lap": "1:10.57", "pit_stops": null, "points": 1, "fl_point": 0}
+  repaired: {"position": 2, "driver": "Max Mustermann", "team": "5", "laps": null, "total_time": null, "avg_lap": "75:32.74", "best_lap": "1:10.57", "pit_stops": null, "points": 1, "fl_point": 0}
+
+[212] season=2027 (no=2) race_index=5 track='Motorsport Arena Oschersleben' class_idx=5 action=removed
+  original: {"position": 64, "driver": "75:42.94", "team": "1:10.44", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[213] season=2027 (no=2) race_index=5 track='Motorsport Arena Oschersleben' class_idx=6 action=removed
+  original: {"position": 1, "driver": "5", "team": "✓", "laps": 9, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[214] season=2027 (no=2) race_index=5 track='Motorsport Arena Oschersleben' class_idx=7 action=removed
+  original: {"position": 1, "driver": "2", "team": "10", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "75:57.48", "pit_stops": null, "points": null, "fl_point": 1}
+
+[215] season=2027 (no=2) race_index=5 track='Motorsport Arena Oschersleben' class_idx=8 action=swapped
+  original: {"position": 1, "driver": "11", "team": "Louis Schinkton", "laps": null, "total_time": null, "avg_lap": "75:59.30", "best_lap": "1:10.85", "pit_stops": null, "points": 1, "fl_point": 0}
+  repaired: {"position": 4, "driver": "Louis Schinkton", "team": "11", "laps": null, "total_time": null, "avg_lap": "75:59.30", "best_lap": "1:10.85", "pit_stops": null, "points": 1, "fl_point": 0}
+
+[216] season=2027 (no=2) race_index=5 track='Motorsport Arena Oschersleben' class_idx=10 action=removed
+  original: {"position": 64, "driver": "76:04.55", "team": "1:10.96", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[217] season=2027 (no=2) race_index=5 track='Motorsport Arena Oschersleben' class_idx=11 action=removed
+  original: {"position": 2, "driver": "0", "team": "15", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "76:12.48", "pit_stops": null, "points": null, "fl_point": 0}
+
+[218] season=2027 (no=2) race_index=5 track='Motorsport Arena Oschersleben' class_idx=12 action=swapped
+  original: {"position": 0, "driver": "16", "team": "Fritz Schibidi", "laps": null, "total_time": null, "avg_lap": "76:16.03", "best_lap": "1:11.16", "pit_stops": null, "points": 1, "fl_point": 0}
+  repaired: {"position": 6, "driver": "Fritz Schibidi", "team": "16", "laps": null, "total_time": null, "avg_lap": "76:16.03", "best_lap": "1:11.16", "pit_stops": null, "points": 1, "fl_point": 0}
+
+[219] season=2027 (no=2) race_index=5 track='Motorsport Arena Oschersleben' class_idx=14 action=removed
+  original: {"position": 64, "driver": "76:22.99", "team": "1:10.96", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[220] season=2027 (no=2) race_index=5 track='Motorsport Arena Oschersleben' class_idx=15 action=removed
+  original: {"position": 2, "driver": "0", "team": "20", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "77:03.36", "pit_stops": null, "points": null, "fl_point": 0}
+
+[221] season=2027 (no=2) race_index=6 track='Bodensee–Ring Konstanz (Stadtkurs)' class_idx=1 action=removed
+  original: {"position": 70, "driver": "78:43.34", "team": "1:06.59", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": 3, "points": null, "fl_point": 0}
+
+[222] season=2027 (no=2) race_index=6 track='Bodensee–Ring Konstanz (Stadtkurs)' class_idx=2 action=removed
+  original: {"position": 70, "driver": "78:49.58", "team": "1:06.91", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[223] season=2027 (no=2) race_index=6 track='Bodensee–Ring Konstanz (Stadtkurs)' class_idx=3 action=removed
+  original: {"position": 2, "driver": "12", "team": "5", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "79:07.01", "pit_stops": null, "points": null, "fl_point": 0}
+
+[224] season=2027 (no=2) race_index=6 track='Bodensee–Ring Konstanz (Stadtkurs)' class_idx=4 action=swapped
+  original: {"position": 10, "driver": "6", "team": "Fernando Rookie", "laps": null, "total_time": null, "avg_lap": "79:11.25", "best_lap": "1:07.02", "pit_stops": null, "points": 3, "fl_point": 0}
+  repaired: {"position": 2, "driver": "Fernando Rookie", "team": "6", "laps": null, "total_time": null, "avg_lap": "79:11.25", "best_lap": "1:07.02", "pit_stops": null, "points": 3, "fl_point": 0}
+
+[225] season=2027 (no=2) race_index=6 track='Bodensee–Ring Konstanz (Stadtkurs)' class_idx=6 action=removed
+  original: {"position": 70, "driver": "79:19.91", "team": "1:07.07", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[226] season=2027 (no=2) race_index=6 track='Bodensee–Ring Konstanz (Stadtkurs)' class_idx=7 action=removed
+  original: {"position": 3, "driver": "2", "team": "10", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "79:28.12", "pit_stops": null, "points": null, "fl_point": 0}
+
+[227] season=2027 (no=2) race_index=6 track='Bodensee–Ring Konstanz (Stadtkurs)' class_idx=8 action=swapped
+  original: {"position": 1, "driver": "11", "team": "Nico Hölkenberg", "laps": null, "total_time": null, "avg_lap": "79:33.41", "best_lap": "1:07.59", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 4, "driver": "Nico Hölkenberg", "team": "11", "laps": null, "total_time": null, "avg_lap": "79:33.41", "best_lap": "1:07.59", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[228] season=2027 (no=2) race_index=6 track='Bodensee–Ring Konstanz (Stadtkurs)' class_idx=10 action=removed
+  original: {"position": 70, "driver": "79:50.70", "team": "1:07.56", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[229] season=2027 (no=2) race_index=6 track='Bodensee–Ring Konstanz (Stadtkurs)' class_idx=11 action=removed
+  original: {"position": 2, "driver": "0", "team": "15", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "79:53.97", "pit_stops": null, "points": null, "fl_point": 0}
+
+[230] season=2027 (no=2) race_index=6 track='Bodensee–Ring Konstanz (Stadtkurs)' class_idx=12 action=swapped
+  original: {"position": 0, "driver": "16", "team": "Luca Jaculi", "laps": null, "total_time": null, "avg_lap": "80:01.59", "best_lap": "1:07.94", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 6, "driver": "Luca Jaculi", "team": "16", "laps": null, "total_time": null, "avg_lap": "80:01.59", "best_lap": "1:07.94", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[231] season=2027 (no=2) race_index=6 track='Bodensee–Ring Konstanz (Stadtkurs)' class_idx=14 action=removed
+  original: {"position": 70, "driver": "80:16.19", "team": "1:08.21", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[232] season=2027 (no=2) race_index=6 track='Bodensee–Ring Konstanz (Stadtkurs)' class_idx=15 action=removed
+  original: {"position": 3, "driver": "0", "team": "20", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "43:34.91", "pit_stops": null, "points": null, "fl_point": 0}
+
+[233] season=2027 (no=2) race_index=7 track='Nordküsten–Kurzstrecke Schleswig-Holstein' class_idx=2 action=removed
+  original: {"position": 74, "driver": "78:44.84", "team": "1:03.55", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[234] season=2027 (no=2) race_index=7 track='Nordküsten–Kurzstrecke Schleswig-Holstein' class_idx=3 action=removed
+  original: {"position": 1, "driver": "12", "team": "5", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "78:53.52", "pit_stops": null, "points": null, "fl_point": 0}
+
+[235] season=2027 (no=2) race_index=7 track='Nordküsten–Kurzstrecke Schleswig-Holstein' class_idx=4 action=swapped
+  original: {"position": 10, "driver": "6", "team": "Ronny Rongus", "laps": null, "total_time": null, "avg_lap": "78:58.84", "best_lap": "1:03.52", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 3, "driver": "Ronny Rongus", "team": "6", "laps": null, "total_time": null, "avg_lap": "78:58.84", "best_lap": "1:03.52", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[236] season=2027 (no=2) race_index=7 track='Nordküsten–Kurzstrecke Schleswig-Holstein' class_idx=6 action=removed
+  original: {"position": 74, "driver": "79:07.71", "team": "1:03.96", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[237] season=2027 (no=2) race_index=7 track='Nordküsten–Kurzstrecke Schleswig-Holstein' class_idx=7 action=removed
+  original: {"position": 2, "driver": "2", "team": "10", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "79:11.82", "pit_stops": null, "points": null, "fl_point": 1}
+
+[238] season=2027 (no=2) race_index=7 track='Nordküsten–Kurzstrecke Schleswig-Holstein' class_idx=8 action=swapped
+  original: {"position": 1, "driver": "11", "team": "Ralf Zumacher", "laps": null, "total_time": null, "avg_lap": "79:12.19", "best_lap": "1:03.63", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 5, "driver": "Ralf Zumacher", "team": "11", "laps": null, "total_time": null, "avg_lap": "79:12.19", "best_lap": "1:03.63", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[239] season=2027 (no=2) race_index=7 track='Nordküsten–Kurzstrecke Schleswig-Holstein' class_idx=10 action=removed
+  original: {"position": 74, "driver": "79:25.14", "team": "1:04.05", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[240] season=2027 (no=2) race_index=7 track='Nordküsten–Kurzstrecke Schleswig-Holstein' class_idx=11 action=removed
+  original: {"position": 1, "driver": "0", "team": "15", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "79:34.53", "pit_stops": null, "points": null, "fl_point": 0}
+
+[241] season=2027 (no=2) race_index=7 track='Nordküsten–Kurzstrecke Schleswig-Holstein' class_idx=12 action=swapped
+  original: {"position": 0, "driver": "16", "team": "Thomas Gobilod", "laps": null, "total_time": null, "avg_lap": "79:37.23", "best_lap": "1:03.98", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 7, "driver": "Thomas Gobilod", "team": "16", "laps": null, "total_time": null, "avg_lap": "79:37.23", "best_lap": "1:03.98", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[242] season=2027 (no=2) race_index=7 track='Nordküsten–Kurzstrecke Schleswig-Holstein' class_idx=14 action=removed
+  original: {"position": 74, "driver": "79:49.17", "team": "1:04.15", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[243] season=2027 (no=2) race_index=7 track='Nordküsten–Kurzstrecke Schleswig-Holstein' class_idx=15 action=removed
+  original: {"position": 2, "driver": "0", "team": "20", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "48:30.85", "pit_stops": null, "points": null, "fl_point": 1}
+
+[244] season=2027 (no=2) race_index=8 track='Norisring – Nürnberg (Stadtkurs)' class_idx=1 action=removed
+  original: {"position": 72, "driver": "79:44.25", "team": "1:05.49", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": 3, "points": null, "fl_point": 0}
+
+[245] season=2027 (no=2) race_index=8 track='Norisring – Nürnberg (Stadtkurs)' class_idx=2 action=removed
+  original: {"position": 72, "driver": "79:44.80", "team": "1:05.99", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[246] season=2027 (no=2) race_index=8 track='Norisring – Nürnberg (Stadtkurs)' class_idx=3 action=removed
+  original: {"position": 2, "driver": "12", "team": "5", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "79:56.49", "pit_stops": null, "points": null, "fl_point": 0}
+
+[247] season=2027 (no=2) race_index=8 track='Norisring – Nürnberg (Stadtkurs)' class_idx=4 action=swapped
+  original: {"position": 10, "driver": "6", "team": "Nico Wagler", "laps": null, "total_time": null, "avg_lap": "80:00.93", "best_lap": "1:06.14", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 2, "driver": "Nico Wagler", "team": "6", "laps": null, "total_time": null, "avg_lap": "80:00.93", "best_lap": "1:06.14", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[248] season=2027 (no=2) race_index=8 track='Norisring – Nürnberg (Stadtkurs)' class_idx=6 action=removed
+  original: {"position": 72, "driver": "80:05.50", "team": "1:06.22", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[249] season=2027 (no=2) race_index=8 track='Norisring – Nürnberg (Stadtkurs)' class_idx=7 action=removed
+  original: {"position": 2, "driver": "2", "team": "10", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "80:11.23", "pit_stops": null, "points": null, "fl_point": 0}
+
+[250] season=2027 (no=2) race_index=8 track='Norisring – Nürnberg (Stadtkurs)' class_idx=8 action=swapped
+  original: {"position": 1, "driver": "11", "team": "Charlie Löckle", "laps": null, "total_time": null, "avg_lap": "80:13.95", "best_lap": "1:06.28", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 4, "driver": "Charlie Löckle", "team": "11", "laps": null, "total_time": null, "avg_lap": "80:13.95", "best_lap": "1:06.28", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[251] season=2027 (no=2) race_index=8 track='Norisring – Nürnberg (Stadtkurs)' class_idx=10 action=removed
+  original: {"position": 72, "driver": "80:19.77", "team": "1:06.36", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[252] season=2027 (no=2) race_index=8 track='Norisring – Nürnberg (Stadtkurs)' class_idx=11 action=removed
+  original: {"position": 3, "driver": "0", "team": "15", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "80:43.63", "pit_stops": null, "points": null, "fl_point": 0}
+
+[253] season=2027 (no=2) race_index=8 track='Norisring – Nürnberg (Stadtkurs)' class_idx=12 action=swapped
+  original: {"position": 0, "driver": "16", "team": "Fritz Schibidi", "laps": null, "total_time": null, "avg_lap": "80:55.24", "best_lap": "1:06.56", "pit_stops": null, "points": 3, "fl_point": 0}
+  repaired: {"position": 6, "driver": "Fritz Schibidi", "team": "16", "laps": null, "total_time": null, "avg_lap": "80:55.24", "best_lap": "1:06.56", "pit_stops": null, "points": 3, "fl_point": 0}
+
+[254] season=2027 (no=2) race_index=8 track='Norisring – Nürnberg (Stadtkurs)' class_idx=14 action=removed
+  original: {"position": 72, "driver": "81:00.02", "team": "1:06.76", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[255] season=2027 (no=2) race_index=8 track='Norisring – Nürnberg (Stadtkurs)' class_idx=15 action=removed
+  original: {"position": 3, "driver": "0", "team": "20", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "81:17.69", "pit_stops": null, "points": null, "fl_point": 0}
+
+[256] season=2027 (no=2) race_index=9 track='Schleizer Dreieck' class_idx=1 action=removed
+  original: {"position": 55, "driver": "73:18.04", "team": "1:18.91", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[257] season=2027 (no=2) race_index=9 track='Schleizer Dreieck' class_idx=2 action=removed
+  original: {"position": 3, "driver": "15", "team": "4", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "73:25.61", "pit_stops": null, "points": null, "fl_point": 0}
+
+[258] season=2027 (no=2) race_index=9 track='Schleizer Dreieck' class_idx=4 action=swapped
+  original: {"position": 10, "driver": "6", "team": "Kai Hai", "laps": null, "total_time": null, "avg_lap": "73:31.74", "best_lap": "1:19.50", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 3, "driver": "Kai Hai", "team": "6", "laps": null, "total_time": null, "avg_lap": "73:31.74", "best_lap": "1:19.50", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[259] season=2027 (no=2) race_index=9 track='Schleizer Dreieck' class_idx=6 action=removed
+  original: {"position": 55, "driver": "73:37.34", "team": "1:19.56", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[260] season=2027 (no=2) race_index=9 track='Schleizer Dreieck' class_idx=7 action=removed
+  original: {"position": 2, "driver": "2", "team": "10", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "73:39.61", "pit_stops": null, "points": null, "fl_point": 0}
+
+[261] season=2027 (no=2) race_index=9 track='Schleizer Dreieck' class_idx=8 action=swapped
+  original: {"position": 1, "driver": "11", "team": "Fritz Schibidi", "laps": null, "total_time": null, "avg_lap": "73:40.71", "best_lap": "1:19.29", "pit_stops": null, "points": 3, "fl_point": 0}
+  repaired: {"position": 5, "driver": "Fritz Schibidi", "team": "11", "laps": null, "total_time": null, "avg_lap": "73:40.71", "best_lap": "1:19.29", "pit_stops": null, "points": 3, "fl_point": 0}
+
+[262] season=2027 (no=2) race_index=9 track='Schleizer Dreieck' class_idx=10 action=removed
+  original: {"position": 55, "driver": "73:51.59", "team": "1:19.38", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[263] season=2027 (no=2) race_index=9 track='Schleizer Dreieck' class_idx=11 action=removed
+  original: {"position": 3, "driver": "0", "team": "15", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "74:05.06", "pit_stops": null, "points": null, "fl_point": 0}
+
+[264] season=2027 (no=2) race_index=9 track='Schleizer Dreieck' class_idx=12 action=swapped
+  original: {"position": 0, "driver": "16", "team": "Marcus Webberton", "laps": null, "total_time": null, "avg_lap": "74:19.55", "best_lap": "1:20.31", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 7, "driver": "Marcus Webberton", "team": "16", "laps": null, "total_time": null, "avg_lap": "74:19.55", "best_lap": "1:20.31", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[265] season=2027 (no=2) race_index=9 track='Schleizer Dreieck' class_idx=14 action=removed
+  original: {"position": 43, "driver": "57:55.88", "team": "1:19.46", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[266] season=2027 (no=2) race_index=9 track='Schleizer Dreieck' class_idx=15 action=removed
+  original: {"position": 3, "driver": "0", "team": "20", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "42:39.76", "pit_stops": null, "points": null, "fl_point": 0}
+
+[267] season=2027 (no=2) race_index=10 track='Nürburgring (verkürzt)' class_idx=1 action=removed
+  original: {"position": 60, "driver": "72:04.80", "team": "1:11.42", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": 3, "points": null, "fl_point": 0}
+
+[268] season=2027 (no=2) race_index=10 track='Nürburgring (verkürzt)' class_idx=2 action=removed
+  original: {"position": 60, "driver": "72:38.36", "team": "1:11.95", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[269] season=2027 (no=2) race_index=10 track='Nürburgring (verkürzt)' class_idx=3 action=removed
+  original: {"position": 3, "driver": "12", "team": "5", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "72:44.35", "pit_stops": null, "points": null, "fl_point": 0}
+
+[270] season=2027 (no=2) race_index=10 track='Nürburgring (verkürzt)' class_idx=4 action=swapped
+  original: {"position": 10, "driver": "6", "team": "Kenny Kleeberg", "laps": null, "total_time": null, "avg_lap": "72:51.66", "best_lap": "1:12.16", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 2, "driver": "Kenny Kleeberg", "team": "6", "laps": null, "total_time": null, "avg_lap": "72:51.66", "best_lap": "1:12.16", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[271] season=2027 (no=2) race_index=10 track='Nürburgring (verkürzt)' class_idx=6 action=removed
+  original: {"position": 60, "driver": "73:03.97", "team": "1:12.34", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[272] season=2027 (no=2) race_index=10 track='Nürburgring (verkürzt)' class_idx=7 action=removed
+  original: {"position": 3, "driver": "2", "team": "10", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "73:08.08", "pit_stops": null, "points": null, "fl_point": 0}
+
+[273] season=2027 (no=2) race_index=10 track='Nürburgring (verkürzt)' class_idx=8 action=swapped
+  original: {"position": 1, "driver": "11", "team": "Kai Hai", "laps": null, "total_time": null, "avg_lap": "73:13.64", "best_lap": "1:12.26", "pit_stops": null, "points": 3, "fl_point": 0}
+  repaired: {"position": 4, "driver": "Kai Hai", "team": "11", "laps": null, "total_time": null, "avg_lap": "73:13.64", "best_lap": "1:12.26", "pit_stops": null, "points": 3, "fl_point": 0}
+
+[274] season=2027 (no=2) race_index=10 track='Nürburgring (verkürzt)' class_idx=10 action=removed
+  original: {"position": 60, "driver": "73:17.74", "team": "1:12.59", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[275] season=2027 (no=2) race_index=10 track='Nürburgring (verkürzt)' class_idx=11 action=removed
+  original: {"position": 3, "driver": "0", "team": "15", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "73:21.12", "pit_stops": null, "points": null, "fl_point": 0}
+
+[276] season=2027 (no=2) race_index=10 track='Nürburgring (verkürzt)' class_idx=12 action=swapped
+  original: {"position": 0, "driver": "16", "team": "Nico Hölkenberg", "laps": null, "total_time": null, "avg_lap": "73:23.75", "best_lap": "1:12.74", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 6, "driver": "Nico Hölkenberg", "team": "16", "laps": null, "total_time": null, "avg_lap": "73:23.75", "best_lap": "1:12.74", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[277] season=2027 (no=2) race_index=10 track='Nürburgring (verkürzt)' class_idx=14 action=removed
+  original: {"position": 60, "driver": "73:29.54", "team": "1:12.73", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[278] season=2027 (no=2) race_index=10 track='Nürburgring (verkürzt)' class_idx=15 action=removed
+  original: {"position": 3, "driver": "0", "team": "20", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "73:54.51", "pit_stops": null, "points": null, "fl_point": 0}
+
+[279] season=2027 (no=2) race_index=11 track='Hockenheimring (Kurzlayout)' class_idx=2 action=removed
+  original: {"position": 62, "driver": "72:10.53", "team": "1:09.11", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[280] season=2027 (no=2) race_index=11 track='Hockenheimring (Kurzlayout)' class_idx=3 action=removed
+  original: {"position": 1, "driver": "12", "team": "5", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "72:19.61", "pit_stops": null, "points": null, "fl_point": 1}
+
+[281] season=2027 (no=2) race_index=11 track='Hockenheimring (Kurzlayout)' class_idx=4 action=swapped
+  original: {"position": 10, "driver": "6", "team": "Charlie Löckle", "laps": null, "total_time": null, "avg_lap": "72:22.42", "best_lap": "1:09.50", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 3, "driver": "Charlie Löckle", "team": "6", "laps": null, "total_time": null, "avg_lap": "72:22.42", "best_lap": "1:09.50", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[282] season=2027 (no=2) race_index=11 track='Hockenheimring (Kurzlayout)' class_idx=6 action=removed
+  original: {"position": 62, "driver": "72:26.01", "team": "1:09.77", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[283] season=2027 (no=2) race_index=11 track='Hockenheimring (Kurzlayout)' class_idx=7 action=removed
+  original: {"position": 2, "driver": "2", "team": "10", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "72:41.42", "pit_stops": null, "points": null, "fl_point": 1}
+
+[284] season=2027 (no=2) race_index=11 track='Hockenheimring (Kurzlayout)' class_idx=8 action=swapped
+  original: {"position": 1, "driver": "11", "team": "Maximalian Verstoppen", "laps": null, "total_time": null, "avg_lap": "72:43.01", "best_lap": "1:10.01", "pit_stops": null, "points": 1, "fl_point": 0}
+  repaired: {"position": 5, "driver": "Maximalian Verstoppen", "team": "11", "laps": null, "total_time": null, "avg_lap": "72:43.01", "best_lap": "1:10.01", "pit_stops": null, "points": 1, "fl_point": 0}
+
+[285] season=2027 (no=2) race_index=11 track='Hockenheimring (Kurzlayout)' class_idx=10 action=removed
+  original: {"position": 62, "driver": "72:49.83", "team": "1:09.80", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[286] season=2027 (no=2) race_index=11 track='Hockenheimring (Kurzlayout)' class_idx=11 action=removed
+  original: {"position": 1, "driver": "0", "team": "15", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "72:54.16", "pit_stops": null, "points": null, "fl_point": 0}
+
+[287] season=2027 (no=2) race_index=11 track='Hockenheimring (Kurzlayout)' class_idx=12 action=swapped
+  original: {"position": 0, "driver": "16", "team": "Nico Hölkenberg", "laps": null, "total_time": null, "avg_lap": "72:57.15", "best_lap": "1:10.26", "pit_stops": null, "points": 1, "fl_point": 0}
+  repaired: {"position": 7, "driver": "Nico Hölkenberg", "team": "16", "laps": null, "total_time": null, "avg_lap": "72:57.15", "best_lap": "1:10.26", "pit_stops": null, "points": 1, "fl_point": 0}
+
+[288] season=2027 (no=2) race_index=11 track='Hockenheimring (Kurzlayout)' class_idx=14 action=removed
+  original: {"position": 62, "driver": "73:23.70", "team": "1:10.38", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[289] season=2027 (no=2) race_index=11 track='Hockenheimring (Kurzlayout)' class_idx=15 action=removed
+  original: {"position": 2, "driver": "0", "team": "20", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "37:31.47", "pit_stops": null, "points": null, "fl_point": 1}
+
+[290] season=2027 (no=2) race_index=12 track='Senftenberg–See–Rundkurs' class_idx=1 action=removed
+  original: {"position": 73, "driver": "78:57.64", "team": "1:04.69", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[291] season=2027 (no=2) race_index=12 track='Senftenberg–See–Rundkurs' class_idx=2 action=removed
+  original: {"position": 1, "driver": "15", "team": "4", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "79:11.38", "pit_stops": null, "points": null, "fl_point": 1}
+
+[292] season=2027 (no=2) race_index=12 track='Senftenberg–See–Rundkurs' class_idx=3 action=swapped
+  original: {"position": 12, "driver": "5", "team": "Charlie Löckle", "laps": null, "total_time": null, "avg_lap": "79:13.28", "best_lap": "1:04.84", "pit_stops": null, "points": 1, "fl_point": 0}
+  repaired: {"position": 2, "driver": "Charlie Löckle", "team": "5", "laps": null, "total_time": null, "avg_lap": "79:13.28", "best_lap": "1:04.84", "pit_stops": null, "points": 1, "fl_point": 0}
+
+[293] season=2027 (no=2) race_index=12 track='Senftenberg–See–Rundkurs' class_idx=5 action=removed
+  original: {"position": 73, "driver": "79:22.78", "team": "1:04.98", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[294] season=2027 (no=2) race_index=12 track='Senftenberg–See–Rundkurs' class_idx=6 action=removed
+  original: {"position": 2, "driver": "4", "team": "9", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "79:25.47", "pit_stops": null, "points": null, "fl_point": 1}
+
+[295] season=2027 (no=2) race_index=12 track='Senftenberg–See–Rundkurs' class_idx=7 action=swapped
+  original: {"position": 2, "driver": "10", "team": "Thomas Gobilod", "laps": null, "total_time": null, "avg_lap": "79:31.22", "best_lap": "1:04.84", "pit_stops": null, "points": 2, "fl_point": 1}
+  repaired: {"position": 4, "driver": "Thomas Gobilod", "team": "10", "laps": null, "total_time": null, "avg_lap": "79:31.22", "best_lap": "1:04.84", "pit_stops": null, "points": 2, "fl_point": 1}
+
+[296] season=2027 (no=2) race_index=12 track='Senftenberg–See–Rundkurs' class_idx=9 action=removed
+  original: {"position": 73, "driver": "79:39.69", "team": "1:05.14", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[297] season=2027 (no=2) race_index=12 track='Senftenberg–See–Rundkurs' class_idx=10 action=removed
+  original: {"position": 1, "driver": "0", "team": "14", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "79:52.34", "pit_stops": null, "points": null, "fl_point": 0}
+
+[298] season=2027 (no=2) race_index=12 track='Senftenberg–See–Rundkurs' class_idx=11 action=swapped
+  original: {"position": 0, "driver": "15", "team": "Kenny Kleeberg", "laps": null, "total_time": null, "avg_lap": "79:52.51", "best_lap": "1:05.15", "pit_stops": null, "points": 2, "fl_point": 0}
+  repaired: {"position": 6, "driver": "Kenny Kleeberg", "team": "15", "laps": null, "total_time": null, "avg_lap": "79:52.51", "best_lap": "1:05.15", "pit_stops": null, "points": 2, "fl_point": 0}
+
+[299] season=2027 (no=2) race_index=12 track='Senftenberg–See–Rundkurs' class_idx=13 action=removed
+  original: {"position": 73, "driver": "80:02.82", "team": "1:05.24", "laps": null, "total_time": null, "avg_lap": null, "best_lap": null, "pit_stops": null, "points": null, "fl_point": 0}
+
+[300] season=2027 (no=2) race_index=12 track='Senftenberg–See–Rundkurs' class_idx=14 action=removed
+  original: {"position": 2, "driver": "0", "team": "19", "laps": null, "total_time": null, "avg_lap": null, "best_lap": "56:38.02", "pit_stops": null, "points": null, "fl_point": 1}
+
+[301] season=2027 (no=2) race_index=12 track='Senftenberg–See–Rundkurs' class_idx=15 action=swapped
+  original: {"position": 0, "driver": "20", "team": "Ronny Rongus", "laps": null, "total_time": null, "avg_lap": "49:31.49", "best_lap": "1:04.20", "pit_stops": null, "points": 1, "fl_point": 0}
+  repaired: {"position": 8, "driver": "Ronny Rongus", "team": "20", "laps": null, "total_time": null, "avg_lap": "49:31.49", "best_lap": "1:04.20", "pit_stops": null, "points": 1, "fl_point": 0}
+
