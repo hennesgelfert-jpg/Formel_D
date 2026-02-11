@@ -95,7 +95,9 @@ async function init() {
     const placementsMap = processDataFull(DATA_FULL);
     console.groupCollapsed("data_full parsing summary");
     Object.keys(placementsMap).forEach((raw) => {
-      const years = Object.keys(placementsMap[raw]).map((y) => `${y}:${placementsMap[raw][y].length}`).join(", ");
+      const years = Object.keys(placementsMap[raw])
+        .map((y) => `${y}:${placementsMap[raw][y].length}`)
+        .join(", ");
       console.debug(`raw track: "${raw}" → ${years}`);
     });
     console.groupEnd();
@@ -110,7 +112,9 @@ async function init() {
       }
     });
     // logging unmatched raw names to help debugging
-    const unmatched = Object.keys(placementsMap).filter((r) => !DATA.tracks.some((t) => namesMatch(t.name, r)));
+    const unmatched = Object.keys(placementsMap).filter(
+      (r) => !DATA.tracks.some((t) => namesMatch(t.name, r)),
+    );
     if (unmatched.length) {
       console.groupCollapsed("Unmatched raw track names (need mapping)");
       unmatched.forEach((u) => console.warn(u));
@@ -171,7 +175,9 @@ function processDataFull(full) {
   }
   function isHeaderLine(s) {
     const low = (s || "").toLowerCase();
-    return stopWords.some((w) => low === w || low.startsWith(w + " ") || low.includes(w + " "));
+    return stopWords.some(
+      (w) => low === w || low.startsWith(w + " ") || low.includes(w + " "),
+    );
   }
   function looksLikeDriver(s) {
     if (!s) return false;
@@ -184,7 +190,10 @@ function processDataFull(full) {
     if (!s) return false;
     if (isHeaderLine(s) || isTyreLine(s)) return false;
     const low = s.toLowerCase();
-    return teamKeywords.some((k) => low.includes(k)) || /team|racing|motorsport|audi|bmw|porsche|mercedes|opel|dhl|vw/.test(low);
+    return (
+      teamKeywords.some((k) => low.includes(k)) ||
+      /team|racing|motorsport|audi|bmw|porsche|mercedes|opel|dhl|vw/.test(low)
+    );
   }
 
   for (const season of full.seasons || []) {
@@ -220,7 +229,10 @@ function processDataFull(full) {
             // ignore pure headers/tyre lines
             if (isHeaderLine(cand) || isTyreLine(cand)) continue;
             // If cand contains multiple spaces/tabs maybe it's 'Driver    Team'
-            const parts = cand.split(/\s{2,}|\t|\s–\s/).map((p) => p.trim()).filter(Boolean);
+            const parts = cand
+              .split(/\s{2,}|\t|\s–\s/)
+              .map((p) => p.trim())
+              .filter(Boolean);
             if (parts.length >= 2) {
               // try to detect which part is driver
               if (looksLikeDriver(parts[0])) {
@@ -239,7 +251,11 @@ function processDataFull(full) {
 
           // Falls Driver inline nicht gefunden, suche weiter für Team
           if (driver) {
-            for (let k = driverIdx + 1; k <= driverIdx + 4 && k < lines.length; k++) {
+            for (
+              let k = driverIdx + 1;
+              k <= driverIdx + 4 && k < lines.length;
+              k++
+            ) {
               const cand2 = lines[k];
               if (!cand2 || isHeaderLine(cand2) || isTyreLine(cand2)) continue;
               if (looksLikeTeam(cand2)) {
@@ -257,11 +273,20 @@ function processDataFull(full) {
           // Filter obvious junk
           const lowDriver = (driver || "").toLowerCase();
           const lowTeam = (team || "").toLowerCase();
-          if (!driver || stopWords.includes(lowDriver) || lowDriver === "fahrer" || lowTeam === "team") {
+          if (
+            !driver ||
+            stopWords.includes(lowDriver) ||
+            lowDriver === "fahrer" ||
+            lowTeam === "team"
+          ) {
             continue;
           }
 
-          placements.push({ pos, driver: driver.trim(), team: (team || "").trim() });
+          placements.push({
+            pos,
+            driver: driver.trim(),
+            team: (team || "").trim(),
+          });
         }
       }
 
@@ -281,5 +306,4 @@ function processDataFull(full) {
     }
   }
   return map;
-}
 }
