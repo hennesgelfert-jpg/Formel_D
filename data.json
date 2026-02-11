@@ -180,7 +180,7 @@
     {
       "id": "nordk-sten-kurzstrecke-schleswig-holstein",
       "name": "Nordküsten–Kurzstrecke Schleswig–Holstein",
-      "image": "/images/nordk-sten-kurzstrecke-schleswig-holstein.jpg",
+      "image": "/images/schleswig-holstein-küstenkurs.jpg",
       "winners_last3": [
         {
           "season": 2028,
@@ -207,7 +207,7 @@
     {
       "id": "norisring-n-rnberg-stadtkurs",
       "name": "Norisring – Nürnberg (Stadtkurs)",
-      "image": "/images/norisring-n-rnberg-stadtkurs.jpg",
+      "image": "/images/norisring-nürnberg-stadtkurs.jpg",
       "winners_last3": [
         {
           "season": 2028,
@@ -234,7 +234,7 @@
     {
       "id": "n-rburgring-verk-rzt",
       "name": "Nürburgring (verkürzt)",
-      "image": "/images/n-rburgring-verk-rzt.jpg",
+      "image": "/images/nürburgring-verkürzt.jpg",
       "winners_last3": [
         {
           "season": 2028,
@@ -261,7 +261,7 @@
     {
       "id": "sachsenring-finale",
       "name": "Sachsenring (Finale)",
-      "image": "/images/sachsenring-finale.jpg",
+      "image": "/images/Sachsenring.jpg",
       "winners_last3": [
         {
           "season": 2028,
@@ -315,7 +315,7 @@
     {
       "id": "senftenberg-see-rundkurs",
       "name": "Senftenberg–See–Rundkurs",
-      "image": "/images/senftenberg-see-rundkurs.jpg",
+      "image": "/images/senftenberg-seerundkurs.jpg",
       "winners_last3": [
         {
           "season": 2028,
@@ -342,7 +342,7 @@
     {
       "id": "tempelhofer-feld-berlin-rundkurs",
       "name": "Tempelhofer Feld – Berlin Rundkurs",
-      "image": "/images/tempelhofer-feld-berlin-rundkurs.jpg",
+      "image": "/images/tempelhofkurs-berlin.jpg",
       "winners_last3": [
         {
           "season": 2028,
