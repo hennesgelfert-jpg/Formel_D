@@ -36,10 +36,14 @@ function renderTrack(id) {
   // Platzierungen für die aktuell ausgewählte Saison anzeigen
   const year =
     selectedYear || (DATA.seasons && DATA.seasons[0] && DATA.seasons[0].year);
-  console.debug(`renderTrack: ${t.id} - available seasons: ${t.seasons ? Object.keys(t.seasons).join(",") : "<none>"} - requested year: ${year}`);
+  console.debug(
+    `renderTrack: ${t.id} - available seasons: ${t.seasons ? Object.keys(t.seasons).join(",") : "<none>"} - requested year: ${year}`,
+  );
   const seasonPlacements = (t.seasons && t.seasons[year]) || [];
   if (!(t.seasons && t.seasons[year])) {
-    console.debug(`No placements for track=${t.id} year=${year}. keys=${t.seasons ? Object.keys(t.seasons).join(",") : "<none>"}`);
+    console.debug(
+      `No placements for track=${t.id} year=${year}. keys=${t.seasons ? Object.keys(t.seasons).join(",") : "<none>"}`,
+    );
   }
   const placementsHtml = seasonPlacements.length
     ? `<table class="placements"><thead><tr><th>#</th><th>Fahrer</th><th>Team</th></tr></thead><tbody>${seasonPlacements
@@ -103,4 +107,3 @@ init().catch((err) => {
 document.getElementById("Saison").addEventListener("change", function () {
   console.log(this.value);
 });
-
