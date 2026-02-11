@@ -34,11 +34,15 @@ function renderTrack(id) {
     ? `<div class="record"><strong>Rundenrekord:</strong> ${t.lap_record.time} – ${t.lap_record.driver} (${t.lap_record.season})</div>`
     : "";
   // Platzierungen für die aktuell ausgewählte Saison anzeigen
-  const year = selectedYear || (DATA.seasons && DATA.seasons[0] && DATA.seasons[0].year);
+  const year =
+    selectedYear || (DATA.seasons && DATA.seasons[0] && DATA.seasons[0].year);
   const seasonPlacements = (t.seasons && t.seasons[year]) || [];
   const placementsHtml = seasonPlacements.length
     ? `<table class="placements"><thead><tr><th>#</th><th>Fahrer</th><th>Team</th></tr></thead><tbody>${seasonPlacements
-        .map((p) => `<tr><td>${p.pos}</td><td>${p.driver}</td><td>${p.team}</td></tr>`)
+        .map(
+          (p) =>
+            `<tr><td>${p.pos}</td><td>${p.driver}</td><td>${p.team}</td></tr>`,
+        )
         .join("")}</tbody></table>`
     : `<p>Keine Platzierungsdaten für Saison ${year} vorhanden.</p>`;
 
@@ -118,15 +122,13 @@ init().catch((err) => {
 
 // ---- Hilfsfunktionen zum Parsen von data_full.json ----
 function normalizeName(s) {
-  return (
-    (s || "")
-      .toLowerCase()
-      .replace(/[äÄ]/g, "ae")
-      .replace(/[öÖ]/g, "oe")
-      .replace(/[üÜ]/g, "ue")
-      .replace(/ß/g, "ss")
-      .replace(/[^a-z0-9]/g, "")
-  );
+  return (s || "")
+    .toLowerCase()
+    .replace(/[äÄ]/g, "ae")
+    .replace(/[öÖ]/g, "oe")
+    .replace(/[üÜ]/g, "ue")
+    .replace(/ß/g, "ss")
+    .replace(/[^a-z0-9]/g, "");
 }
 
 function namesMatch(a, b) {
@@ -143,16 +145,26 @@ function processDataFull(full) {
       const raw = race.raw || "";
       // track name: nach dem ersten ':' bis 'Datum:'
       const firstLine = raw.split("\n")[0] || "";
-      let trackName = firstLine.includes(":") ? firstLine.split(":").slice(1).join(":").trim() : firstLine.trim();
+      let trackName = firstLine.includes(":")
+        ? firstLine.split(":").slice(1).join(":").trim()
+        : firstLine.trim();
       trackName = trackName.replace(/Datum:.*/i, "").trim();
 
-      const lines = raw.split(/\r?\n/).map((l) => l.trim()).filter((l) => l !== "");
+      const lines = raw
+        .split(/\r?\n/)
+        .map((l) => l.trim())
+        .filter((l) => l !== "");
 
       // finde Start der Ergebnisliste: nach 'Pos' oder der ersten Positionszahl
       let start = lines.findIndex((l) => /^Pos$/i.test(l));
       if (start !== -1) start = start + 1;
       if (start === -1) {
-        start = lines.findIndex((l, i) => /^\d{1,2}$/.test(l) && parseInt(l, 10) <= 30 && /[A-Za-zÄÖÜäöüß]/.test(lines[i + 1] || ""));
+        start = lines.findIndex(
+          (l, i) =>
+            /^\d{1,2}$/.test(l) &&
+            parseInt(l, 10) <= 30 &&
+            /[A-Za-zÄÖÜäöüß]/.test(lines[i + 1] || ""),
+        );
       }
 
       const placements = [];

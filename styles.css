@@ -123,20 +123,20 @@ a.back:hover {
   width: 100%;
   border-collapse: collapse;
   margin-top: 12px;
-  background: linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
-  border: 1px solid rgba(255,255,255,0.03);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent);
+  border: 1px solid rgba(255, 255, 255, 0.03);
   border-radius: 10px;
   overflow: hidden;
 }
 .placements thead {
-  background: rgba(255,255,255,0.03);
+  background: rgba(255, 255, 255, 0.03);
 }
 .placements th,
 .placements td {
   padding: 10px 12px;
   text-align: left;
   font-size: 14px;
-  border-bottom: 1px solid rgba(255,255,255,0.03);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
   color: var(--fg);
 }
 .placements th {
@@ -147,7 +147,7 @@ a.back:hover {
   letter-spacing: 0.03em;
 }
 .placements tbody tr:nth-child(even) {
-  background: rgba(255,255,255,0.01);
+  background: rgba(255, 255, 255, 0.01);
 }
 .placements tbody tr:hover {
   background: rgba(45, 212, 191, 0.06);
