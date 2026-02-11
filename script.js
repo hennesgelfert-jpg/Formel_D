@@ -93,6 +93,12 @@ async function init() {
   // Verarbeite data_full und mappe Platzierungen auf die Tracks
   if (DATA_FULL) {
     const placementsMap = processDataFull(DATA_FULL);
+    console.groupCollapsed("data_full parsing summary");
+    Object.keys(placementsMap).forEach((raw) => {
+      const years = Object.keys(placementsMap[raw]).map((y) => `${y}:${placementsMap[raw][y].length}`).join(", ");
+      console.debug(`raw track: "${raw}" → ${years}`);
+    });
+    console.groupEnd();
     // mappe nach Track-Name (versuche mehrere Matching-Strategien)
     DATA.tracks.forEach((t) => {
       t.seasons = t.seasons || {};
@@ -103,6 +109,13 @@ async function init() {
         }
       }
     });
+    // logging unmatched raw names to help debugging
+    const unmatched = Object.keys(placementsMap).filter((r) => !DATA.tracks.some((t) => namesMatch(t.name, r)));
+    if (unmatched.length) {
+      console.groupCollapsed("Unmatched raw track names (need mapping)");
+      unmatched.forEach((u) => console.warn(u));
+      console.groupEnd();
+    }
   }
 
   route();
@@ -121,24 +134,59 @@ init().catch((err) => {
 });
 
 // ---- Hilfsfunktionen zum Parsen von data_full.json ----
-function normalizeName(s) {
-  return (s || "")
-    .toLowerCase()
-    .replace(/[äÄ]/g, "ae")
-    .replace(/[öÖ]/g, "oe")
-    .replace(/[üÜ]/g, "ue")
-    .replace(/ß/g, "ss")
-    .replace(/[^a-z0-9]/g, "");
-}
-
-function namesMatch(a, b) {
-  const na = normalizeName(a);
-  const nb = normalizeName(b);
-  return na.includes(nb) || nb.includes(na);
-}
-
 function processDataFull(full) {
   const map = {}; // rawTrackName -> { year: [placements] }
+
+  const tyreKeywords = [
+    "reifen",
+    "slick",
+    "soft",
+    "medium",
+    "hard",
+    "regen",
+    "inter",
+    "wet",
+    "regenreifen",
+  ];
+  const teamKeywords = [
+    "racing",
+    "motorsport",
+    "audi",
+    "bmw",
+    "dhl",
+    "porsche",
+    "mercedes",
+    "opel",
+    "liqui",
+    "adac",
+    "wd-40",
+    "sap",
+    "vw",
+  ];
+  const stopWords = ["fahrer", "team", "pos", "punkte", "schnellste", "runden"];
+
+  function isTyreLine(s) {
+    const low = (s || "").toLowerCase();
+    return tyreKeywords.some((k) => low.includes(k));
+  }
+  function isHeaderLine(s) {
+    const low = (s || "").toLowerCase();
+    return stopWords.some((w) => low === w || low.startsWith(w + " ") || low.includes(w + " "));
+  }
+  function looksLikeDriver(s) {
+    if (!s) return false;
+    if (isHeaderLine(s) || isTyreLine(s)) return false;
+    if (/\d/.test(s)) return false;
+    const cntWords = s.split(/\s+/).filter(Boolean).length;
+    return cntWords >= 2 && s.length >= 4 && /[A-Za-zÄÖÜäöüß\-]/.test(s);
+  }
+  function looksLikeTeam(s) {
+    if (!s) return false;
+    if (isHeaderLine(s) || isTyreLine(s)) return false;
+    const low = s.toLowerCase();
+    return teamKeywords.some((k) => low.includes(k)) || /team|racing|motorsport|audi|bmw|porsche|mercedes|opel|dhl|vw/.test(low);
+  }
+
   for (const season of full.seasons || []) {
     const year = season.year;
     for (const race of season.races || []) {
@@ -155,23 +203,83 @@ function processDataFull(full) {
         .map((l) => l.trim())
         .filter((l) => l !== "");
 
-      // Robustere Extraktion: finde alle Zeilen, die nur eine Positionszahl enthalten
       const placements = [];
       for (let i = 0; i < lines.length; i++) {
         const l = lines[i];
-        if (/^\d{1,2}$/.test(l)) {
+        // Position must be 1..99 (vermeide 0)
+        if (/^[1-9][0-9]?$/.test(l)) {
           const pos = parseInt(l, 10);
-          const driver = lines[i + 1] || "";
-          const team = lines[i + 2] || "";
-          if (driver && /[A-Za-zÄÖÜäöüß]/.test(driver)) {
-            placements.push({ pos, driver, team });
+
+          // Suche Driver in den nächsten 1..6 Zeilen
+          let driver = "";
+          let team = "";
+          let driverIdx = -1;
+          for (let j = i + 1; j <= i + 6 && j < lines.length; j++) {
+            const cand = lines[j];
+            if (!cand) continue;
+            // ignore pure headers/tyre lines
+            if (isHeaderLine(cand) || isTyreLine(cand)) continue;
+            // If cand contains multiple spaces/tabs maybe it's 'Driver    Team'
+            const parts = cand.split(/\s{2,}|\t|\s–\s/).map((p) => p.trim()).filter(Boolean);
+            if (parts.length >= 2) {
+              // try to detect which part is driver
+              if (looksLikeDriver(parts[0])) {
+                driver = parts[0];
+                team = parts.slice(1).join(" ");
+                driverIdx = j;
+                break;
+              }
+            }
+            if (looksLikeDriver(cand)) {
+              driver = cand;
+              driverIdx = j;
+              break;
+            }
           }
+
+          // Falls Driver inline nicht gefunden, suche weiter für Team
+          if (driver) {
+            for (let k = driverIdx + 1; k <= driverIdx + 4 && k < lines.length; k++) {
+              const cand2 = lines[k];
+              if (!cand2 || isHeaderLine(cand2) || isTyreLine(cand2)) continue;
+              if (looksLikeTeam(cand2)) {
+                team = cand2;
+                break;
+              }
+              // fallback: first non-header non-tyre line
+              if (!team) {
+                team = cand2;
+                break;
+              }
+            }
+          }
+
+          // Filter obvious junk
+          const lowDriver = (driver || "").toLowerCase();
+          const lowTeam = (team || "").toLowerCase();
+          if (!driver || stopWords.includes(lowDriver) || lowDriver === "fahrer" || lowTeam === "team") {
+            continue;
+          }
+
+          placements.push({ pos, driver: driver.trim(), team: (team || "").trim() });
+        }
+      }
+
+      // dedupe & sort
+      const uniq = [];
+      const seen = new Set();
+      for (const p of placements.sort((a, b) => a.pos - b.pos)) {
+        const key = `${p.pos}|${p.driver}|${p.team}`;
+        if (!seen.has(key)) {
+          seen.add(key);
+          uniq.push(p);
         }
       }
 
       if (!map[trackName]) map[trackName] = {};
-      map[trackName][year] = placements;
+      map[trackName][year] = uniq;
     }
   }
   return map;
+}
 }
