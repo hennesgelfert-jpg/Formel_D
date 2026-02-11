@@ -155,31 +155,16 @@ function processDataFull(full) {
         .map((l) => l.trim())
         .filter((l) => l !== "");
 
-      // finde Start der Ergebnisliste: nach 'Pos' oder der ersten Positionszahl
-      let start = lines.findIndex((l) => /^Pos$/i.test(l));
-      if (start !== -1) start = start + 1;
-      if (start === -1) {
-        start = lines.findIndex(
-          (l, i) =>
-            /^\d{1,2}$/.test(l) &&
-            parseInt(l, 10) <= 30 &&
-            /[A-Za-zÄÖÜäöüß]/.test(lines[i + 1] || ""),
-        );
-      }
-
+      // Robustere Extraktion: finde alle Zeilen, die nur eine Positionszahl enthalten
       const placements = [];
-      if (start !== -1) {
-        for (let i = start; i < lines.length; i++) {
-          const l = lines[i];
-          // Stopp, wenn die nächste Tabelle "Fahrer" beginnt
-          if (/^Fahrer$/i.test(l) && /^Team$/i.test(lines[i + 1] || "")) break;
-          if (/^\d{1,2}$/.test(l) && parseInt(l, 10) <= 30) {
-            const pos = parseInt(l, 10);
-            const driver = lines[i + 1] || "";
-            const team = lines[i + 2] || "";
-            if (driver && /[A-Za-zÄÖÜäöüß]/.test(driver)) {
-              placements.push({ pos, driver, team });
-            }
+      for (let i = 0; i < lines.length; i++) {
+        const l = lines[i];
+        if (/^\d{1,2}$/.test(l)) {
+          const pos = parseInt(l, 10);
+          const driver = lines[i + 1] || "";
+          const team = lines[i + 2] || "";
+          if (driver && /[A-Za-zÄÖÜäöüß]/.test(driver)) {
+            placements.push({ pos, driver, team });
           }
         }
       }
