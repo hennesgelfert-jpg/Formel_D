@@ -123,19 +123,24 @@ a.back:hover {
   width: 100%;
   border-collapse: collapse;
   margin-top: 12px;
-  background: linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent);
   border-radius: 10px;
   overflow: hidden;
-  box-shadow: 0 6px 18px rgba(2,6,23,0.6);
+  box-shadow: 0 6px 18px rgba(2, 6, 23, 0.6);
 }
 .placements thead {
-  background: linear-gradient(90deg, rgba(45,212,191,0.06), rgba(45,212,191,0.02));
+  background: linear-gradient(
+    90deg,
+    rgba(45, 212, 191, 0.06),
+    rgba(45, 212, 191, 0.02)
+  );
 }
-.placements th, .placements td {
+.placements th,
+.placements td {
   padding: 10px 12px;
   text-align: left;
   font-size: 14px;
-  border-bottom: 1px solid rgba(255,255,255,0.03);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
 }
 .placements th {
   color: var(--muted);
@@ -144,13 +149,28 @@ a.back:hover {
   text-transform: uppercase;
   letter-spacing: 0.05em;
 }
-.placements tbody tr:nth-child(even) { background: rgba(255,255,255,0.01); }
-.placements tbody tr:hover { background: rgba(255,255,255,0.03); }
-.placements td:first-child { width:64px; font-weight:800; color:var(--accent); }
-.placements td:nth-child(3) { color:var(--muted); }
+.placements tbody tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.01);
+}
+.placements tbody tr:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+.placements td:first-child {
+  width: 64px;
+  font-weight: 800;
+  color: var(--accent);
+}
+.placements td:nth-child(3) {
+  color: var(--muted);
+}
 
-.placements .driver { font-weight:600; }
-.placements .team { color:var(--muted); font-size:13px }
+.placements .driver {
+  font-weight: 600;
+}
+.placements .team {
+  color: var(--muted);
+  font-size: 13px;
+}
 @media (max-width: 640px) {
   .hero {
     flex-direction: column;

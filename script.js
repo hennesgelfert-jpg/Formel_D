@@ -55,7 +55,13 @@ function cleanClassification(classif) {
     }
 
     // If both driver and team are numeric-only or time-like, skip as noise
-    if ((driverIsNumeric || driverIsTime) && (teamIsNumeric || teamIsTime) && !driverHasLetters && !teamHasLetters) continue;
+    if (
+      (driverIsNumeric || driverIsTime) &&
+      (teamIsNumeric || teamIsTime) &&
+      !driverHasLetters &&
+      !teamHasLetters
+    )
+      continue;
 
     // If driver still doesn't contain letters and is not a numeric id, skip
     if (!driverHasLetters && !driverIsNumeric) continue;
@@ -63,26 +69,44 @@ function cleanClassification(classif) {
     // Strip clearly time-like values from team column
     // capture time-like values and remove them from driver/team for display
     let duration = entry.duration || entry.gesamtzeit || entry.total_time || "";
-    let fastest = entry.fastest || entry.fastest_lap || entry.schnellste_runde || entry.best_lap || "";
+    let fastest =
+      entry.fastest ||
+      entry.fastest_lap ||
+      entry.schnellste_runde ||
+      entry.best_lap ||
+      "";
     if (driverIsTime) {
       const v = driver;
       driver = "";
       const t = parseTimeToSeconds(v);
-      if (t != null && t >= 600) duration = duration || v; else fastest = fastest || v;
+      if (t != null && t >= 600) duration = duration || v;
+      else fastest = fastest || v;
     }
     if (teamIsTime) {
       const v = team;
       team = "";
       const t = parseTimeToSeconds(v);
-      if (t != null && t >= 600) duration = duration || v; else fastest = fastest || v;
+      if (t != null && t >= 600) duration = duration || v;
+      else fastest = fastest || v;
     }
 
     // Final sanity: driver must have at least one letter or be a numeric id > 0
     if (!/[A-Za-zÄÖÜäöüß]/.test(driver) && !/^\d+$/.test(driver)) continue;
 
-    rows.push({ driver: driver, team: team, duration: duration, fastest: fastest });
+    rows.push({
+      driver: driver,
+      team: team,
+      duration: duration,
+      fastest: fastest,
+    });
   }
-  return rows.map((r, i) => ({ pos: i + 1, driver: r.driver, team: r.team, duration: r.duration || "", fastest: r.fastest || "" }));
+  return rows.map((r, i) => ({
+    pos: i + 1,
+    driver: r.driver,
+    team: r.team,
+    duration: r.duration || "",
+    fastest: r.fastest || "",
+  }));
 }
 
 function findTrackMatch(rawName) {
@@ -98,8 +122,12 @@ function findTrackMatch(rawName) {
 
   // compute token-based Jaccard similarity
   function tokens(s) {
-    return (s || "").toString().toLowerCase()
-      .replace(/[äöüß]/g, (m) => (m === 'ä' ? 'ae' : m === 'ö' ? 'oe' : m === 'ü' ? 'ue' : 'ss'))
+    return (s || "")
+      .toString()
+      .toLowerCase()
+      .replace(/[äöüß]/g, (m) =>
+        m === "ä" ? "ae" : m === "ö" ? "oe" : m === "ü" ? "ue" : "ss",
+      )
       .replace(/[^a-z0-9\s]/g, " ")
       .split(/\s+/)
       .filter(Boolean)
@@ -124,14 +152,18 @@ function findTrackMatch(rawName) {
 
   // final fallback: substring containment
   found = DATA.tracks.find(
-    (t) => normalizeName(t.name).includes(nRaw) || nRaw.includes(normalizeName(t.name)),
+    (t) =>
+      normalizeName(t.name).includes(nRaw) ||
+      nRaw.includes(normalizeName(t.name)),
   );
   if (found) return found;
 
   // explicit hardcoded mapping for problematic names
   const hardmaps = {
-    'nordkuesten kurzstrecke schleswig holstein': 'nordküsten-kurzstrecke-schleswig-holstein',
-    'nordkuesten schleswig holstein': 'nordküsten-kurzstrecke-schleswig-holstein',
+    "nordkuesten kurzstrecke schleswig holstein":
+      "nordküsten-kurzstrecke-schleswig-holstein",
+    "nordkuesten schleswig holstein":
+      "nordküsten-kurzstrecke-schleswig-holstein",
   };
   if (hardmaps[nRaw]) {
     return DATA.tracks.find((t) => t.id === hardmaps[nRaw]);
@@ -157,9 +189,15 @@ function applyFullDataToTracks(full) {
       }
       // If still too small and we have an original backup, try parsing the original raw block
       if ((cleaned.length || 0) < 10 && DATA_FULL_ORIG) {
-        const origSeason = (DATA_FULL_ORIG.seasons || []).find((s) => s.year === season.year);
+        const origSeason = (DATA_FULL_ORIG.seasons || []).find(
+          (s) => s.year === season.year,
+        );
         if (origSeason) {
-          const origRace = (origSeason.races || []).find((rr) => rr.round === race.round || normalizeName(rr.track) === normalizeName(race.track));
+          const origRace = (origSeason.races || []).find(
+            (rr) =>
+              rr.round === race.round ||
+              normalizeName(rr.track) === normalizeName(race.track),
+          );
           if (origRace && origRace.raw) {
             const parsed2 = parseRawClassification(origRace.raw || "");
             if (parsed2.length > cleaned.length) cleaned = parsed2;
@@ -170,8 +208,13 @@ function applyFullDataToTracks(full) {
       const matched = findTrackMatch(rawTrack);
       if (matched) {
         matched.seasons[year] = cleaned;
-        if (normalizeName(rawTrack).includes('schleswig') || normalizeName(rawTrack).includes('nordkuesten')) {
-          console.info(`[placements] Matched Schleswig/Nordküsten: ${rawTrack} -> ${matched.id}`);
+        if (
+          normalizeName(rawTrack).includes("schleswig") ||
+          normalizeName(rawTrack).includes("nordkuesten")
+        ) {
+          console.info(
+            `[placements] Matched Schleswig/Nordküsten: ${rawTrack} -> ${matched.id}`,
+          );
         }
       } else {
         console.warn("[placements] Unmatched track from data_full:", rawTrack);
@@ -182,7 +225,10 @@ function applyFullDataToTracks(full) {
 
 function parseRawClassification(raw) {
   if (!raw) return [];
-  const lines = raw.split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+  const lines = raw
+    .split(/\r?\n/)
+    .map((l) => l.trim())
+    .filter(Boolean);
   const placements = [];
   for (let i = 0; i < lines.length; i++) {
     const l = lines[i];
@@ -193,10 +239,17 @@ function parseRawClassification(raw) {
       if (looksLikeDriverName(driver) || /\d+/.test(driver)) {
         const entryObj = { driver: driver.trim(), team: team.trim() };
         // consider next line as time field if present
-        const possibleTime = (lines[i + 3] || '').trim();
-        if (/^\d+:\d{2}(?:\.\d+)?$/.test(possibleTime)) entryObj.time = possibleTime;
+        const possibleTime = (lines[i + 3] || "").trim();
+        if (/^\d+:\d{2}(?:\.\d+)?$/.test(possibleTime))
+          entryObj.time = possibleTime;
         const times = extractTimesFromEntry(entryObj);
-        placements.push({ pos: parseInt(l, 10), driver: entryObj.driver, team: entryObj.team, duration: times.duration || "", fastest: times.fastest || "" });
+        placements.push({
+          pos: parseInt(l, 10),
+          driver: entryObj.driver,
+          team: entryObj.team,
+          duration: times.duration || "",
+          fastest: times.fastest || "",
+        });
       }
       continue;
     }
@@ -209,16 +262,20 @@ function parseRawClassification(raw) {
       // try common separators
       let driver = rest;
       let team = "";
-      if (rest.includes(" - ")) [driver, team] = rest.split(" - ", 2).map((s) => s.trim());
-      else if (rest.includes(" – ")) [driver, team] = rest.split(" – ", 2).map((s) => s.trim());
-      else if (rest.includes("—")) [driver, team] = rest.split("—", 2).map((s) => s.trim());
-      else if (rest.includes("|") ) [driver, team] = rest.split("|", 2).map((s) => s.trim());
+      if (rest.includes(" - "))
+        [driver, team] = rest.split(" - ", 2).map((s) => s.trim());
+      else if (rest.includes(" – "))
+        [driver, team] = rest.split(" – ", 2).map((s) => s.trim());
+      else if (rest.includes("—"))
+        [driver, team] = rest.split("—", 2).map((s) => s.trim());
+      else if (rest.includes("|"))
+        [driver, team] = rest.split("|", 2).map((s) => s.trim());
       else {
         // heuristics: if last token looks like a team (contains a capitalized word AND not a single number), treat it as team
         const parts = rest.split(/\s{2,}|\s-\s|\s\|\s/).filter(Boolean);
         if (parts.length >= 2) {
           driver = parts[0];
-          team = parts.slice(1).join(' ');
+          team = parts.slice(1).join(" ");
         }
       }
 
@@ -231,17 +288,32 @@ function parseRawClassification(raw) {
         const entryObj = { driver: driver.trim(), team: team.trim() };
         // also try to parse time directly from the rest string
         const times = extractTimesFromEntry(entryObj);
-        placements.push({ pos, driver: entryObj.driver, team: entryObj.team, duration: times.duration || "", fastest: times.fastest || "" });
+        placements.push({
+          pos,
+          driver: entryObj.driver,
+          team: entryObj.team,
+          duration: times.duration || "",
+          fastest: times.fastest || "",
+        });
       }
     }
   }
   // reindex sequentially to avoid duplicates
-  return placements.map((p, idx) => ({ pos: idx + 1, driver: p.driver, team: p.team, duration: p.duration || "", fastest: p.fastest || "" }));
+  return placements.map((p, idx) => ({
+    pos: idx + 1,
+    driver: p.driver,
+    team: p.team,
+    duration: p.duration || "",
+    fastest: p.fastest || "",
+  }));
 }
 
 function parseTimeToSeconds(s) {
   if (!s) return null;
-  const m = s.toString().trim().match(/^(\d+):(\d{2}(?:\.\d+)?)$/);
+  const m = s
+    .toString()
+    .trim()
+    .match(/^(\d+):(\d{2}(?:\.\d+)?)$/);
   if (!m) return null;
   const minutes = parseInt(m[1], 10);
   const seconds = parseFloat(m[2]);
@@ -252,20 +324,31 @@ function extractTimesFromEntry(entry) {
   // look for time-like substrings in all fields and return {duration, fastest}
   const times = [];
   const fields = [
-    entry.driver, entry.team, entry.time, entry.duration, entry.fastest,
-    entry.gesamtzeit, entry.rundendauer, entry.schnellste_runde,
-    entry.pos_time, entry.lap_time, entry.race_time, entry.total_time,
-    entry.fastest_lap, entry.best_lap
+    entry.driver,
+    entry.team,
+    entry.time,
+    entry.duration,
+    entry.fastest,
+    entry.gesamtzeit,
+    entry.rundendauer,
+    entry.schnellste_runde,
+    entry.pos_time,
+    entry.lap_time,
+    entry.race_time,
+    entry.total_time,
+    entry.fastest_lap,
+    entry.best_lap,
   ];
   for (const f of fields) {
     if (!f) continue;
     const str = f.toString().trim();
     // match times like "1:02.35" or "72:44.83"
     const found = str.match(/(\d+:\d{2}(?:\.\d+)?)/g);
-    if (found) for (const t of found) {
-      const secs = parseTimeToSeconds(t);
-      if (secs != null) times.push({ raw: t, secs });
-    }
+    if (found)
+      for (const t of found) {
+        const secs = parseTimeToSeconds(t);
+        if (secs != null) times.push({ raw: t, secs });
+      }
   }
   // if we have pre-set duration/fastest, use them
   if ((entry.duration || entry.fastest) && !times.length) {
@@ -279,7 +362,8 @@ function extractTimesFromEntry(entry) {
   // heuristic: if only one time and minutes>=10 treat as duration
   if (times.length === 1) {
     const m = times[0].raw.match(/^(\d+):/);
-    if (m && parseInt(m[1], 10) >= 10) return { duration: times[0].raw, fastest: "" };
+    if (m && parseInt(m[1], 10) >= 10)
+      return { duration: times[0].raw, fastest: "" };
     return { duration: "", fastest: times[0].raw };
   }
   return { duration, fastest };
@@ -307,14 +391,20 @@ function renderTrack(id) {
   document.getElementById("title").textContent = t.name;
   const winners =
     (t.winners_last3 || [])
-      .map((w) => `<li><strong>${w.season}:</strong> ${w.driver}${w.team ? ` <em>${w.team}</em>` : ""}</li>`)
+      .map(
+        (w) =>
+          `<li><strong>${w.season}:</strong> ${w.driver}${w.team ? ` <em>${w.team}</em>` : ""}</li>`,
+      )
       .join("") || "<li>Keine Daten</li>";
   const record = t.lap_record
     ? `<div class="record"><strong>Rundenrekord:</strong> ${t.lap_record.time} – ${t.lap_record.driver} (${t.lap_record.season})</div>`
     : "";
 
-  const year = selectedYear || (DATA.seasons && DATA.seasons[0] && DATA.seasons[0].year);
-  console.debug(`renderTrack: ${t.id} - available seasons: ${t.seasons ? Object.keys(t.seasons).join(",") : "<none>"} - requested year: ${year}`);
+  const year =
+    selectedYear || (DATA.seasons && DATA.seasons[0] && DATA.seasons[0].year);
+  console.debug(
+    `renderTrack: ${t.id} - available seasons: ${t.seasons ? Object.keys(t.seasons).join(",") : "<none>"} - requested year: ${year}`,
+  );
 
   const seasonPlacements = (t.seasons && t.seasons[year]) || [];
 
@@ -330,17 +420,31 @@ function renderTrack(id) {
         [driver, team] = [team, driver];
       }
 
-      const times = extractTimesFromEntry({ driver, team, time: p.time || p.duration, duration: p.duration, fastest: p.fastest });
-      const driverLooksLikeName = looksLikeDriverName(driver) || /[A-Za-zÄÖÜäöüß]/.test(driver);
+      const times = extractTimesFromEntry({
+        driver,
+        team,
+        time: p.time || p.duration,
+        duration: p.duration,
+        fastest: p.fastest,
+      });
+      const driverLooksLikeName =
+        looksLikeDriverName(driver) || /[A-Za-zÄÖÜäöüß]/.test(driver);
       const driverIsTime = parseTimeToSeconds(driver) !== null;
       const teamIsTime = parseTimeToSeconds(team) !== null;
       const driverIsNumeric = /^\d+$/.test(driver);
-      const isPureNumericNoise = driverIsNumeric && !teamHasLetters && !driverIsTime;
+      const isPureNumericNoise =
+        driverIsNumeric && !teamHasLetters && !driverIsTime;
 
       if (isPureNumericNoise) continue;
 
       // If this entry contains only times (and not a driver name), attach to previous row
-      if ((driverIsTime || teamIsTime || (times && (times.duration || times.fastest))) && !driverLooksLikeName && out.length) {
+      if (
+        (driverIsTime ||
+          teamIsTime ||
+          (times && (times.duration || times.fastest))) &&
+        !driverLooksLikeName &&
+        out.length
+      ) {
         const last = out[out.length - 1];
         if (times.duration) last.duration = last.duration || times.duration;
         if (times.fastest) last.fastest = last.fastest || times.fastest;
@@ -349,7 +453,7 @@ function renderTrack(id) {
 
       // fallback: treat as driver row
       // remove meaningless numeric-only team values
-      if (/^\d+$/.test((team || '').trim())) team = "";
+      if (/^\d+$/.test((team || "").trim())) team = "";
 
       // deduplicate consecutive identical driver rows: merge into previous
       if (out.length && out[out.length - 1].driver === driver) {
@@ -364,16 +468,25 @@ function renderTrack(id) {
         continue;
       }
 
-      out.push({ pos: p.pos, driver: driver, team: team, duration: times.duration || p.duration || "", fastest: times.fastest || p.fastest || "" });
+      out.push({
+        pos: p.pos,
+        driver: driver,
+        team: team,
+        duration: times.duration || p.duration || "",
+        fastest: times.fastest || p.fastest || "",
+      });
     }
     return out.map((r, i) => ({ pos: i + 1, ...r }));
   }
 
   const displayRows = buildDisplayPlacements(seasonPlacements || []);
-  console.debug('displayRows sample', displayRows.slice(0,10));
+  console.debug("displayRows sample", displayRows.slice(0, 10));
   const placementsHtml = displayRows.length
     ? `<table class="placements"><thead><tr><th>#</th><th>Fahrer</th><th>Team</th><th>Renndauer</th><th>Schnellste Runde</th></tr></thead><tbody>${displayRows
-        .map((p, idx) => `<tr><td>${idx+1}</td><td class="driver">${p.driver}</td><td class="team">${p.team}</td><td class="duration">${p.duration || ''}</td><td class="fastest">${p.fastest || ''}</td></tr>`)
+        .map(
+          (p, idx) =>
+            `<tr><td>${idx + 1}</td><td class="driver">${p.driver}</td><td class="team">${p.team}</td><td class="duration">${p.duration || ""}</td><td class="fastest">${p.fastest || ""}</td></tr>`,
+        )
         .join("")}</tbody></table>`
     : `<p>Keine Platzierungsdaten für Saison ${year} vorhanden.</p>`;
 
@@ -436,11 +549,11 @@ async function init() {
     DATA_FULL_ORIG = null;
   }
   // populate season select with real years from DATA
-  const sel = document.getElementById('Saison');
+  const sel = document.getElementById("Saison");
   if (sel && DATA.seasons && DATA.seasons.length) {
-    sel.innerHTML = '';
+    sel.innerHTML = "";
     for (const s of DATA.seasons) {
-      const opt = document.createElement('option');
+      const opt = document.createElement("option");
       opt.value = s.year;
       opt.textContent = s.season_name || `Saison ${s.season_no || s.year}`;
       sel.appendChild(opt);
@@ -448,7 +561,7 @@ async function init() {
     // default selected year
     selectedYear = DATA.seasons[0].year;
     sel.value = selectedYear;
-    sel.addEventListener('change', function () {
+    sel.addEventListener("change", function () {
       selectedYear = parseInt(this.value, 10);
       route();
     });
