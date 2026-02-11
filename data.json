@@ -1,0 +1,370 @@
+{
+  "league": "Formel D – Continental Sprint Liga",
+  "seasons": [
+    {
+      "id": "s1",
+      "year": 2026
+    },
+    {
+      "id": "s2",
+      "year": 2027
+    },
+    {
+      "id": "s3",
+      "year": 2028
+    }
+  ],
+  "tracks": [
+    {
+      "id": "bilster-berg",
+      "name": "Bilster Berg",
+      "image": "images/bilster-berg.jpg",
+      "winners_last3": [
+        {
+          "season": 2028,
+          "driver": "Pierre Gäsly",
+          "team": "Audi Redline Racing"
+        },
+        {
+          "season": 2027,
+          "driver": "Nico Wagler",
+          "team": "Opel Performance Motorsport"
+        },
+        {
+          "season": 2026,
+          "driver": "Pierre Gäsly",
+          "team": "Audi Redline Racing"
+        }
+      ],
+      "lap_record": {
+        "time": "1:13.95",
+        "driver": "Pierre Gäsly",
+        "season": 2026
+      }
+    },
+    {
+      "id": "bodensee-ring-konstanz-stadtkurs",
+      "name": "Bodensee–Ring Konstanz (Stadtkurs)",
+      "image": "images/bodensee-ring-konstanz-stadtkurs.jpg",
+      "winners_last3": [
+        {
+          "season": 2028,
+          "driver": "Nico Wagler",
+          "team": "Opel Performance Motorsport"
+        },
+        {
+          "season": 2027,
+          "driver": "Ronny Rongus",
+          "team": "ADAC Racing Team"
+        },
+        {
+          "season": 2026,
+          "driver": "Pierre Gäsly",
+          "team": "Audi Redline Racing"
+        }
+      ],
+      "lap_record": {
+        "time": "1:04.57",
+        "driver": "Ronny Rongus",
+        "season": 2026
+      }
+    },
+    {
+      "id": "breisgau-sprintkurs-freiburg",
+      "name": "Breisgau–Sprintkurs Freiburg",
+      "image": "images/breisgau-sprintkurs-freiburg.jpg",
+      "winners_last3": [
+        {
+          "season": 2028,
+          "driver": "Ronny Rongus",
+          "team": "ADAC Racing Team"
+        },
+        {
+          "season": 2027,
+          "driver": "Pierre Gäsly",
+          "team": "Audi Redline Racing"
+        },
+        {
+          "season": 2026,
+          "driver": "Charlie Löckle",
+          "team": "Liqui Moly Motorsport"
+        }
+      ],
+      "lap_record": {
+        "time": "1:10.74",
+        "driver": "Ronny Rongus",
+        "season": 2026
+      }
+    },
+    {
+      "id": "hockenheimring-kurzlayout",
+      "name": "Hockenheimring (Kurzlayout)",
+      "image": "images/hockenheimring-kurzlayout.jpg",
+      "winners_last3": [
+        {
+          "season": 2028,
+          "driver": "Hennes Gelfert",
+          "team": "Liqui Moly Motorsport"
+        },
+        {
+          "season": 2027,
+          "driver": "Ronny Rongus",
+          "team": "ADAC Racing Team"
+        },
+        {
+          "season": 2026,
+          "driver": "Pierre Gäsly",
+          "team": "Audi Redline Racing"
+        }
+      ],
+      "lap_record": {
+        "time": "1:07.33",
+        "driver": "Pierre Gäsly",
+        "season": 2026
+      }
+    },
+    {
+      "id": "lausitzring",
+      "name": "Lausitzring",
+      "image": "images/lausitzring.jpg",
+      "winners_last3": [
+        {
+          "season": 2028,
+          "driver": "Nico Wagler",
+          "team": "Opel Performance Motorsport"
+        },
+        {
+          "season": 2027,
+          "driver": "Pierre Gäsly",
+          "team": "Audi Redline Racing"
+        },
+        {
+          "season": 2026,
+          "driver": "Fernando Rookie",
+          "team": "DHL Racing"
+        }
+      ],
+      "lap_record": {
+        "time": "1:11.51",
+        "driver": "Hennes Gelfert",
+        "season": 2026
+      }
+    },
+    {
+      "id": "motorsport-arena-oschersleben",
+      "name": "Motorsport Arena Oschersleben",
+      "image": "images/motorsport-arena-oschersleben.jpg",
+      "winners_last3": [
+        {
+          "season": 2028,
+          "driver": "Pierre Gäsly",
+          "team": "Audi Redline Racing"
+        },
+        {
+          "season": 2027,
+          "driver": "Ronny Rongus",
+          "team": "ADAC Racing Team"
+        },
+        {
+          "season": 2026,
+          "driver": "Ronny Rongus",
+          "team": "ADAC Racing Team"
+        }
+      ],
+      "lap_record": {
+        "time": "1:07.99",
+        "driver": "Ronny Rongus",
+        "season": 2026
+      }
+    },
+    {
+      "id": "nordk-sten-kurzstrecke-schleswig-holstein",
+      "name": "Nordküsten–Kurzstrecke Schleswig–Holstein",
+      "image": "images/nordk-sten-kurzstrecke-schleswig-holstein.jpg",
+      "winners_last3": [
+        {
+          "season": 2028,
+          "driver": "Pierre Gäsly",
+          "team": "Audi Redline Racing"
+        },
+        {
+          "season": 2027,
+          "driver": "Pierre Gäsly",
+          "team": "Audi Redline Racing"
+        },
+        {
+          "season": 2026,
+          "driver": "Pierre Gäsly",
+          "team": "Audi Redline Racing"
+        }
+      ],
+      "lap_record": {
+        "time": "1:01.04",
+        "driver": "Nico Wagler",
+        "season": 2026
+      }
+    },
+    {
+      "id": "norisring-n-rnberg-stadtkurs",
+      "name": "Norisring – Nürnberg (Stadtkurs)",
+      "image": "images/norisring-n-rnberg-stadtkurs.jpg",
+      "winners_last3": [
+        {
+          "season": 2028,
+          "driver": "Pierre Gäsly",
+          "team": "Audi Redline Racing"
+        },
+        {
+          "season": 2027,
+          "driver": "Ronny Rongus",
+          "team": "ADAC Racing Team"
+        },
+        {
+          "season": 2026,
+          "driver": "Nico Wagler",
+          "team": "Opel Performance Motorsport"
+        }
+      ],
+      "lap_record": {
+        "time": "1:03.37",
+        "driver": "Charlie Löckle",
+        "season": 2028
+      }
+    },
+    {
+      "id": "n-rburgring-verk-rzt",
+      "name": "Nürburgring (verkürzt)",
+      "image": "images/n-rburgring-verk-rzt.jpg",
+      "winners_last3": [
+        {
+          "season": 2028,
+          "driver": "Ronny Rongus",
+          "team": "ADAC Racing Team"
+        },
+        {
+          "season": 2027,
+          "driver": "Pierre Gäsly",
+          "team": "Audi Redline Racing"
+        },
+        {
+          "season": 2026,
+          "driver": "Thomas Gobilod",
+          "team": "Audi WD-40 Racing"
+        }
+      ],
+      "lap_record": {
+        "time": "1:09.64",
+        "driver": "Pierre Gäsly",
+        "season": 2026
+      }
+    },
+    {
+      "id": "sachsenring-finale",
+      "name": "Sachsenring (Finale)",
+      "image": "images/sachsenring-finale.jpg",
+      "winners_last3": [
+        {
+          "season": 2028,
+          "driver": "Pierre Gäsly",
+          "team": "Audi Redline Racing"
+        },
+        {
+          "season": 2027,
+          "driver": "Charlie Löckle",
+          "team": "Liqui Moly Motorsport"
+        },
+        {
+          "season": 2026,
+          "driver": "Pierre Gäsly",
+          "team": "Audi Redline Racing"
+        }
+      ],
+      "lap_record": {
+        "time": "1:12.87",
+        "driver": "Ronny Rongus",
+        "season": 2026
+      }
+    },
+    {
+      "id": "schleizer-dreieck",
+      "name": "Schleizer Dreieck",
+      "image": "images/schleizer-dreieck.jpg",
+      "winners_last3": [
+        {
+          "season": 2028,
+          "driver": "Nico Wagler",
+          "team": "Opel Performance Motorsport"
+        },
+        {
+          "season": 2027,
+          "driver": "Max Mustermann",
+          "team": "Opel Performance Motorsport"
+        },
+        {
+          "season": 2026,
+          "driver": "Pierre Gäsly",
+          "team": "Audi Redline Racing"
+        }
+      ],
+      "lap_record": {
+        "time": "1:16.61",
+        "driver": "Nico Wagler",
+        "season": 2026
+      }
+    },
+    {
+      "id": "senftenberg-see-rundkurs",
+      "name": "Senftenberg–See–Rundkurs",
+      "image": "images/senftenberg-see-rundkurs.jpg",
+      "winners_last3": [
+        {
+          "season": 2028,
+          "driver": "Fernando Rookie",
+          "team": "DHL Racing"
+        },
+        {
+          "season": 2027,
+          "driver": "Fernando Rookie",
+          "team": "DHL Racing"
+        },
+        {
+          "season": 2026,
+          "driver": "Hennes Gelfert",
+          "team": "Liqui Moly Motorsport"
+        }
+      ],
+      "lap_record": {
+        "time": "1:01.87",
+        "driver": "Pierre Gäsly",
+        "season": 2027
+      }
+    },
+    {
+      "id": "tempelhofer-feld-berlin-rundkurs",
+      "name": "Tempelhofer Feld – Berlin Rundkurs",
+      "image": "images/tempelhofer-feld-berlin-rundkurs.jpg",
+      "winners_last3": [
+        {
+          "season": 2028,
+          "driver": "Ronny Rongus",
+          "team": "ADAC Racing Team"
+        },
+        {
+          "season": 2027,
+          "driver": "Pierre Gäsly",
+          "team": "Audi Redline Racing"
+        },
+        {
+          "season": 2026,
+          "driver": "Pierre Gäsly",
+          "team": "Audi Redline Racing"
+        }
+      ],
+      "lap_record": {
+        "time": "1:05.56",
+        "driver": "Pierre Gäsly",
+        "season": 2026
+      }
+    }
+  ]
+}
