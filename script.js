@@ -66,3 +66,6 @@ init().catch((err) => {
   console.error(err);
   app.innerHTML = '<p style="padding:18px">Fehler beim Laden der Daten.</p>';
 });
+document.getElementById("Saison").addEventListener("change", function () {
+  console.log(this.value);
+});
