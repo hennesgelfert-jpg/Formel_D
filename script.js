@@ -36,7 +36,11 @@ function renderTrack(id) {
   // Platzierungen für die aktuell ausgewählte Saison anzeigen
   const year =
     selectedYear || (DATA.seasons && DATA.seasons[0] && DATA.seasons[0].year);
+  console.debug(`renderTrack: ${t.id} - available seasons: ${t.seasons ? Object.keys(t.seasons).join(",") : "<none>"} - requested year: ${year}`);
   const seasonPlacements = (t.seasons && t.seasons[year]) || [];
+  if (!(t.seasons && t.seasons[year])) {
+    console.debug(`No placements for track=${t.id} year=${year}. keys=${t.seasons ? Object.keys(t.seasons).join(",") : "<none>"}`);
+  }
   const placementsHtml = seasonPlacements.length
     ? `<table class="placements"><thead><tr><th>#</th><th>Fahrer</th><th>Team</th></tr></thead><tbody>${seasonPlacements
         .map(
@@ -45,6 +49,15 @@ function renderTrack(id) {
         )
         .join("")}</tbody></table>`
     : `<p>Keine Platzierungsdaten für Saison ${year} vorhanden.</p>`;
+
+  const debugMode = location.search.includes("debug=1");
+  const debugHtml = debugMode
+    ? `<section class="section"><h4>DEBUG: mapped seasons</h4><pre style="white-space:pre-wrap;color:var(--muted);max-height:300px;overflow:auto">${JSON.stringify(
+        t.seasons,
+        null,
+        2,
+      )}</pre></section>`
+    : "";
 
   app.innerHTML = `
     <a class="back" href="#">← Zurück</a>
@@ -64,6 +77,8 @@ function renderTrack(id) {
       ${placementsHtml}
     </section>
   `;
+
+  // routing and init
 }
 
 function route() {
@@ -75,235 +90,17 @@ function route() {
 }
 
 async function init() {
-  // Lade die minimalen Daten und die vollständigen Renn-Daten
   const res = await fetch("data.json");
   DATA = await res.json();
-  try {
-    const res2 = await fetch("data_full.json");
-    DATA_FULL = await res2.json();
-  } catch (err) {
-    console.warn("data_full.json konnte nicht geladen werden:", err);
-    DATA_FULL = null;
-  }
-
-  // Default-Jahr aus Auswahl oder aus DATA
-  const sel = document.getElementById("Saison");
-  selectedYear = sel && parseInt(sel.value, 10);
-
-  // Verarbeite data_full und mappe Platzierungen auf die Tracks
-  if (DATA_FULL) {
-    const placementsMap = processDataFull(DATA_FULL);
-    console.groupCollapsed("data_full parsing summary");
-    Object.keys(placementsMap).forEach((raw) => {
-      const years = Object.keys(placementsMap[raw])
-        .map((y) => `${y}:${placementsMap[raw][y].length}`)
-        .join(", ");
-      console.debug(`raw track: "${raw}" → ${years}`);
-    });
-    console.groupEnd();
-    // mappe nach Track-Name (versuche mehrere Matching-Strategien)
-    DATA.tracks.forEach((t) => {
-      t.seasons = t.seasons || {};
-      for (const rawName of Object.keys(placementsMap)) {
-        if (namesMatch(t.name, rawName)) {
-          // merge
-          Object.assign(t.seasons, placementsMap[rawName]);
-        }
-      }
-    });
-    // logging unmatched raw names to help debugging
-    const unmatched = Object.keys(placementsMap).filter(
-      (r) => !DATA.tracks.some((t) => namesMatch(t.name, r)),
-    );
-    if (unmatched.length) {
-      console.groupCollapsed("Unmatched raw track names (need mapping)");
-      unmatched.forEach((u) => console.warn(u));
-      console.groupEnd();
-    }
-  }
-
   route();
   window.addEventListener("hashchange", route);
-
-  // Saison-Wechsel
-  document.getElementById("Saison").addEventListener("change", function () {
-    selectedYear = parseInt(this.value, 10);
-    route();
-  });
 }
 
 init().catch((err) => {
   console.error(err);
   app.innerHTML = '<p style="padding:18px">Fehler beim Laden der Daten.</p>';
 });
+document.getElementById("Saison").addEventListener("change", function () {
+  console.log(this.value);
+});
 
-// ---- Hilfsfunktionen zum Parsen von data_full.json ----
-function processDataFull(full) {
-  const map = {}; // rawTrackName -> { year: [placements] }
-
-  const tyreKeywords = [
-    "reifen",
-    "slick",
-    "soft",
-    "medium",
-    "hard",
-    "regen",
-    "inter",
-    "wet",
-    "regenreifen",
-  ];
-  const teamKeywords = [
-    "racing",
-    "motorsport",
-    "audi",
-    "bmw",
-    "dhl",
-    "porsche",
-    "mercedes",
-    "opel",
-    "liqui",
-    "adac",
-    "wd-40",
-    "sap",
-    "vw",
-  ];
-  const stopWords = ["fahrer", "team", "pos", "punkte", "schnellste", "runden"];
-
-  function isTyreLine(s) {
-    const low = (s || "").toLowerCase();
-    return tyreKeywords.some((k) => low.includes(k));
-  }
-  function isHeaderLine(s) {
-    const low = (s || "").toLowerCase();
-    return stopWords.some(
-      (w) => low === w || low.startsWith(w + " ") || low.includes(w + " "),
-    );
-  }
-  function looksLikeDriver(s) {
-    if (!s) return false;
-    if (isHeaderLine(s) || isTyreLine(s)) return false;
-    if (/\d/.test(s)) return false;
-    const cntWords = s.split(/\s+/).filter(Boolean).length;
-    return cntWords >= 2 && s.length >= 4 && /[A-Za-zÄÖÜäöüß\-]/.test(s);
-  }
-  function looksLikeTeam(s) {
-    if (!s) return false;
-    if (isHeaderLine(s) || isTyreLine(s)) return false;
-    const low = s.toLowerCase();
-    return (
-      teamKeywords.some((k) => low.includes(k)) ||
-      /team|racing|motorsport|audi|bmw|porsche|mercedes|opel|dhl|vw/.test(low)
-    );
-  }
-
-  for (const season of full.seasons || []) {
-    const year = season.year;
-    for (const race of season.races || []) {
-      const raw = race.raw || "";
-      // track name: nach dem ersten ':' bis 'Datum:'
-      const firstLine = raw.split("\n")[0] || "";
-      let trackName = firstLine.includes(":")
-        ? firstLine.split(":").slice(1).join(":").trim()
-        : firstLine.trim();
-      trackName = trackName.replace(/Datum:.*/i, "").trim();
-
-      const lines = raw
-        .split(/\r?\n/)
-        .map((l) => l.trim())
-        .filter((l) => l !== "");
-
-      const placements = [];
-      for (let i = 0; i < lines.length; i++) {
-        const l = lines[i];
-        // Position must be 1..99 (vermeide 0)
-        if (/^[1-9][0-9]?$/.test(l)) {
-          const pos = parseInt(l, 10);
-
-          // Suche Driver in den nächsten 1..6 Zeilen
-          let driver = "";
-          let team = "";
-          let driverIdx = -1;
-          for (let j = i + 1; j <= i + 6 && j < lines.length; j++) {
-            const cand = lines[j];
-            if (!cand) continue;
-            // ignore pure headers/tyre lines
-            if (isHeaderLine(cand) || isTyreLine(cand)) continue;
-            // If cand contains multiple spaces/tabs maybe it's 'Driver    Team'
-            const parts = cand
-              .split(/\s{2,}|\t|\s–\s/)
-              .map((p) => p.trim())
-              .filter(Boolean);
-            if (parts.length >= 2) {
-              // try to detect which part is driver
-              if (looksLikeDriver(parts[0])) {
-                driver = parts[0];
-                team = parts.slice(1).join(" ");
-                driverIdx = j;
-                break;
-              }
-            }
-            if (looksLikeDriver(cand)) {
-              driver = cand;
-              driverIdx = j;
-              break;
-            }
-          }
-
-          // Falls Driver inline nicht gefunden, suche weiter für Team
-          if (driver) {
-            for (
-              let k = driverIdx + 1;
-              k <= driverIdx + 4 && k < lines.length;
-              k++
-            ) {
-              const cand2 = lines[k];
-              if (!cand2 || isHeaderLine(cand2) || isTyreLine(cand2)) continue;
-              if (looksLikeTeam(cand2)) {
-                team = cand2;
-                break;
-              }
-              // fallback: first non-header non-tyre line
-              if (!team) {
-                team = cand2;
-                break;
-              }
-            }
-          }
-
-          // Filter obvious junk
-          const lowDriver = (driver || "").toLowerCase();
-          const lowTeam = (team || "").toLowerCase();
-          if (
-            !driver ||
-            stopWords.includes(lowDriver) ||
-            lowDriver === "fahrer" ||
-            lowTeam === "team"
-          ) {
-            continue;
-          }
-
-          placements.push({
-            pos,
-            driver: driver.trim(),
-            team: (team || "").trim(),
-          });
-        }
-      }
-
-      // dedupe & sort
-      const uniq = [];
-      const seen = new Set();
-      for (const p of placements.sort((a, b) => a.pos - b.pos)) {
-        const key = `${p.pos}|${p.driver}|${p.team}`;
-        if (!seen.has(key)) {
-          seen.add(key);
-          uniq.push(p);
-        }
-      }
-
-      if (!map[trackName]) map[trackName] = {};
-      map[trackName][year] = uniq;
-    }
-  }
-  return map;
-}
