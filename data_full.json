@@ -8817,9 +8817,7 @@
             "distance_laps": 57,
             "base_lap_time_hint": "1:16.00",
             "weather": "Sonnig, 22–28°C",
-            "tyres": [
-              "Soft"
-            ],
+            "tyres": ["Soft"],
             "fastest_overall": {
               "driver": "Max Mustermann",
               "time": "1:14.05"
@@ -9179,9 +9177,7 @@
             "distance_laps": 64,
             "base_lap_time_hint": "1:11.00",
             "weather": "Heiß, 30–35°C",
-            "tyres": [
-              "Soft"
-            ],
+            "tyres": ["Soft"],
             "fastest_overall": {
               "driver": "Pierre Gäsly",
               "time": "1:08.79"
@@ -9541,10 +9537,7 @@
             "distance_laps": 70,
             "base_lap_time_hint": "1:07.00",
             "weather": "Leichter Regen, 11–16°C",
-            "tyres": [
-              "Intermediates",
-              "Wet"
-            ],
+            "tyres": ["Intermediates", "Wet"],
             "fastest_overall": {
               "driver": "Pierre Gäsly",
               "time": "1:06.76"
@@ -9904,9 +9897,7 @@
             "distance_laps": 72,
             "base_lap_time_hint": "1:06.00",
             "weather": "Sonnig, 22–28°C",
-            "tyres": [
-              "Soft"
-            ],
+            "tyres": ["Soft"],
             "fastest_overall": {
               "driver": "Charlie Löckle",
               "time": "1:03.37"
@@ -10266,10 +10257,7 @@
             "distance_laps": 60,
             "base_lap_time_hint": "1:12.00",
             "weather": "Leichter Regen, 11–16°C",
-            "tyres": [
-              "Intermediates",
-              "Wet"
-            ],
+            "tyres": ["Intermediates", "Wet"],
             "fastest_overall": {
               "driver": "Nico Wagler",
               "time": "1:11.79"
@@ -10629,9 +10617,7 @@
             "distance_laps": 56,
             "base_lap_time_hint": "1:15.00",
             "weather": "Starker Regen, 9–13°C",
-            "tyres": [
-              "Wet"
-            ],
+            "tyres": ["Wet"],
             "fastest_overall": {
               "driver": "Pierre Gäsly",
               "time": "1:16.41"
@@ -10991,10 +10977,7 @@
             "distance_laps": 73,
             "base_lap_time_hint": "1:05.00",
             "weather": "Leichter Regen, 11–16°C",
-            "tyres": [
-              "Intermediates",
-              "Wet"
-            ],
+            "tyres": ["Intermediates", "Wet"],
             "fastest_overall": {
               "driver": "Fernando Rookie",
               "time": "1:05.22"
@@ -11354,9 +11337,7 @@
             "distance_laps": 59,
             "base_lap_time_hint": "1:13.00",
             "weather": "Starker Regen, 9–13°C",
-            "tyres": [
-              "Wet"
-            ],
+            "tyres": ["Wet"],
             "fastest_overall": {
               "driver": "Max Mustermann",
               "time": "1:14.69"
@@ -12075,9 +12056,7 @@
             "distance_laps": 70,
             "base_lap_time_hint": "1:08.00",
             "weather": "Sonnig, 22–28°C",
-            "tyres": [
-              "Soft"
-            ],
+            "tyres": ["Soft"],
             "fastest_overall": {
               "driver": "Nico Wagler",
               "time": "1:05.78"
@@ -12437,9 +12416,7 @@
             "distance_laps": 74,
             "base_lap_time_hint": "1:04.00",
             "weather": "Sonnig, 22–28°C",
-            "tyres": [
-              "Soft"
-            ],
+            "tyres": ["Soft"],
             "fastest_overall": {
               "driver": "Ronny Rongus",
               "time": "1:02.20"
@@ -12799,9 +12776,7 @@
             "distance_laps": 62,
             "base_lap_time_hint": "1:10.00",
             "weather": "Bewölkt, 14–20°C",
-            "tyres": [
-              "Soft"
-            ],
+            "tyres": ["Soft"],
             "fastest_overall": {
               "driver": "Pierre Gäsly",
               "time": "1:08.20"
