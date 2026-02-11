@@ -44,7 +44,7 @@
     },
     {
       "id": "bodensee-ring-konstanz-stadtkurs",
-      "name": "Bodensee–Ring Konstanz (Stadtkurs)",
+      "name": "Stadtkurs Konstanz",
       "image": "/images/stadtkurs-konstanz.jpg",
       "winners_last3": [
         {
@@ -70,7 +70,7 @@
       }
     },
     {
-      "id": "breisgau-sprintkurs-freiburg",
+      "id": "Breisgau Sprint",
       "name": "Breisgau–Sprintkurs Freiburg",
       "image": "/images/breisgau-sprint.jpg",
       "winners_last3": [
@@ -179,7 +179,7 @@
     },
     {
       "id": "nordk-sten-kurzstrecke-schleswig-holstein",
-      "name": "Nordküsten–Kurzstrecke Schleswig–Holstein",
+      "name": "Schleswig Holstein Küstenkurs",
       "image": "/images/schleswig-holstein-küstenkurs.jpg",
       "winners_last3": [
         {
@@ -260,7 +260,7 @@
     },
     {
       "id": "sachsenring-finale",
-      "name": "Sachsenring (Finale)",
+      "name": "Sachsenring",
       "image": "/images/Sachsenring.jpg",
       "winners_last3": [
         {
@@ -314,7 +314,7 @@
     },
     {
       "id": "senftenberg-see-rundkurs",
-      "name": "Senftenberg–See–Rundkurs",
+      "name": "Senftenberg Seerundkurs",
       "image": "/images/senftenberg-seerundkurs.jpg",
       "winners_last3": [
         {
@@ -341,7 +341,7 @@
     },
     {
       "id": "tempelhofer-feld-berlin-rundkurs",
-      "name": "Tempelhofer Feld – Berlin Rundkurs",
+      "name": "Tempelhofkurs Berlin",
       "image": "/images/tempelhofkurs-berlin.jpg",
       "winners_last3": [
         {
