@@ -18,7 +18,7 @@
     {
       "id": "bilster-berg",
       "name": "Bilster Berg",
-      "image": "images/bilster-berg.jpg",
+      "image": "/images/bilster-berg.jpg",
       "winners_last3": [
         {
           "season": 2028,
