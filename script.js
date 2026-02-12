@@ -187,9 +187,7 @@ function findTrackMatch(rawName) {
       }
     }
     if (allMatch && rawSet.size > 0) {
-      console.info(
-        `[findTrackMatch] Fuzzy token match: '${nRaw}' -> ${t.id}`,
-      );
+      console.info(`[findTrackMatch] Fuzzy token match: '${nRaw}' -> ${t.id}`);
       return t;
     }
   }
@@ -201,8 +199,10 @@ function applyFullDataToTracks(full) {
   if (!full || !full.seasons) return;
   // initialize seasons containers
   for (const t of DATA.tracks) t.seasons = t.seasons || {};
-  
-  console.info(`[applyFullDataToTracks] Starting to apply data for ${full.seasons.length} seasons`);
+
+  console.info(
+    `[applyFullDataToTracks] Starting to apply data for ${full.seasons.length} seasons`,
+  );
 
   for (const season of full.seasons) {
     const year = season.year;
@@ -248,13 +248,18 @@ function applyFullDataToTracks(full) {
       }
     }
   }
-  
-  // Debug: show which tracks have seasons populated
-  const tracksWithSeasons = DATA.tracks.filter(t => Object.keys(t.seasons || {}).length > 0);
-  console.info(`[applyFullDataToTracks] Complete. ${tracksWithSeasons.length}/${DATA.tracks.length} tracks have seasons:`, 
-    tracksWithSeasons.map(t => `${t.id} (${Object.keys(t.seasons).join(', ')})`));
-}
 
+  // Debug: show which tracks have seasons populated
+  const tracksWithSeasons = DATA.tracks.filter(
+    (t) => Object.keys(t.seasons || {}).length > 0,
+  );
+  console.info(
+    `[applyFullDataToTracks] Complete. ${tracksWithSeasons.length}/${DATA.tracks.length} tracks have seasons:`,
+    tracksWithSeasons.map(
+      (t) => `${t.id} (${Object.keys(t.seasons).join(", ")})`,
+    ),
+  );
+}
 
 function parseRawClassification(raw) {
   if (!raw) return [];
@@ -417,15 +422,29 @@ function renderGallery() {
 
 function renderTrack(id) {
   console.info(`[renderTrack] Requested track ID: '${id}'`);
-  console.info(`[renderTrack] Available track IDs:`, DATA.tracks.map((t) => t.id).slice(0, 5), "... and", DATA.tracks.length, "total");
+  console.info(
+    `[renderTrack] Available track IDs:`,
+    DATA.tracks.map((t) => t.id).slice(0, 5),
+    "... and",
+    DATA.tracks.length,
+    "total",
+  );
   const t = DATA.tracks.find((x) => x.id === id);
   if (!t) {
     console.error(`[renderTrack] Track not found with ID '${id}'`);
-    console.error(`[renderTrack] All available IDs:`, DATA.tracks.map((x) => x.id));
+    console.error(
+      `[renderTrack] All available IDs:`,
+      DATA.tracks.map((x) => x.id),
+    );
     app.innerHTML = '<p style="padding:18px">Strecke nicht gefunden.</p>';
     return;
   }
-  console.info(`[renderTrack] Found track:`, t.name, `with seasons:`, Object.keys(t.seasons || {}));
+  console.info(
+    `[renderTrack] Found track:`,
+    t.name,
+    `with seasons:`,
+    Object.keys(t.seasons || {}),
+  );
 
   try {
     document.getElementById("title").textContent = t.name;
@@ -594,8 +613,10 @@ ${JSON.stringify(t.seasons, null, 2)}
 
       ${debugHtml}
     `;
-    
-    console.info(`[renderTrack] Successfully rendered track page for '${t.name}'`);
+
+    console.info(
+      `[renderTrack] Successfully rendered track page for '${t.name}'`,
+    );
   } catch (err) {
     console.error(`[renderTrack] Error rendering track:`, err);
     app.innerHTML = `<p style="padding:18px">Fehler beim Anzeigen der Strecke: ${err.message}</p>`;
