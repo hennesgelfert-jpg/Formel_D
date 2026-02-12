@@ -330,8 +330,8 @@
       "name": "Schleizer Dreieck",
       "image": "/images/schleizer-dreieck.jpg",
 
-      "map_id": null,
-      "map_image": null,
+      "map_id": "schleizer-dreieck",
+      "map_image": "schleizer-dreieck",
 
       "winners_last3": [
         {
