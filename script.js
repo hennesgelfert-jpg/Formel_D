@@ -573,11 +573,11 @@ function renderTrack(id) {
       : t.map_id
         ? `maps/${t.map_id}.png`
         : null;
+    // NEU: Mini‑Map (ohne Caption). map_image > map_id
+    const mapSrc = t.map_image ? t.map_image : (t.map_id ? `maps/${t.map_id}.png` : null);
     const mapHTML = mapSrc
-      ? ` <img class="track-map" src="${mapSrc}" alt="Streckenkarte 
-  ${t.name}" onerror="this.style.display='none'">
-          <div class="map-caption">Mini‑Map</div>`
-      : "";
+      ? `${mapSrc}`
+      : "";      
 
     const debugMode = location.search.includes("debug=1");
     const debugHtml = debugMode
