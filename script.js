@@ -512,8 +512,9 @@ function renderTrack(id) {
   // 🔥 NEU: Mini‑Map (map_image > map_id)
   const mapSrc = t.map_image ? t.map_image : (t.map_id ? `maps/${t.map_id}.png` : null);
   const mapHTML = mapSrc
-    ? `${mapSrc}
-       <div class="map-caption">Mini‑Map</div>`
+    ? ` <img class="track-map" src="${mapSrc}" alt="Streckenkarte 
+  ${t.name}" onerror="this.style.display='none'">
+        <div class="map-caption">Mini‑Map</div>`
     : "";
 
   const debugMode = location.search.includes("debug=1");
