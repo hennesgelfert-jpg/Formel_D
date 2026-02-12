@@ -20,7 +20,6 @@
       "name": "Bilster Berg",
       "image": "/images/bilster-berg.jpg",
 
-      
       "map_id": "bilster-berg",
       "map_image": "maps/bister-berg.png",
 
@@ -52,7 +51,6 @@
       "name": "Stadtkurs Konstanz",
       "image": "/images/stadtkurs-konstanz.jpg",
 
-      
       "map_id": "konstanz",
       "map_image": "maps/konstanz.png",
 
@@ -84,7 +82,6 @@
       "name": "Breisgrau Sprintkurs",
       "image": "/images/breisgau-sprintkurs.jpg",
 
-      
       "map_id": "breisgau-sprint",
       "map_image": "maps/breisgau-sprint.png",
 
@@ -116,7 +113,6 @@
       "name": "Hockenheimring (Kurzlayout)",
       "image": "/images/hockenheimring-kurzlayout.jpg",
 
-      
       "map_id": "hockenheim-kurz",
       "map_image": "maps/hockenheim-kurz.png",
 
@@ -398,7 +394,7 @@
 
       "map_id": "tempelhofer-feld-berlin",
       "map_image": "maps/tempelhofer-feld-berlin.png",
-      
+
       "winners_last3": [
         {
           "season": 2028,

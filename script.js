@@ -166,7 +166,32 @@ function findTrackMatch(rawName) {
       "nordküsten-kurzstrecke-schleswig-holstein",
   };
   if (hardmaps[nRaw]) {
-    return DATA.tracks.find((t) => t.id === hardmaps[nRaw]);
+    const track = DATA.tracks.find((t) => t.id === hardmaps[nRaw]);
+    if (track) {
+      console.info(
+        `[findTrackMatch] Hardcoded map matched: '${nRaw}' -> ${track.id}`,
+      );
+      return track;
+    }
+  }
+
+  // fuzzy token-based fallback: if ALL tokens from raw are in a track's name, match it
+  for (const t of DATA.tracks) {
+    const tTokens = tokens(t.name);
+    const setT = new Set(tTokens);
+    let allMatch = true;
+    for (const tok of rawSet) {
+      if (!setT.has(tok)) {
+        allMatch = false;
+        break;
+      }
+    }
+    if (allMatch && rawSet.size > 0) {
+      console.info(
+        `[findTrackMatch] Fuzzy token match: '${nRaw}' -> ${t.id}`,
+      );
+      return t;
+    }
   }
 
   return null;
@@ -176,6 +201,8 @@ function applyFullDataToTracks(full) {
   if (!full || !full.seasons) return;
   // initialize seasons containers
   for (const t of DATA.tracks) t.seasons = t.seasons || {};
+  
+  console.info(`[applyFullDataToTracks] Starting to apply data for ${full.seasons.length} seasons`);
 
   for (const season of full.seasons) {
     const year = season.year;
@@ -221,7 +248,13 @@ function applyFullDataToTracks(full) {
       }
     }
   }
+  
+  // Debug: show which tracks have seasons populated
+  const tracksWithSeasons = DATA.tracks.filter(t => Object.keys(t.seasons || {}).length > 0);
+  console.info(`[applyFullDataToTracks] Complete. ${tracksWithSeasons.length}/${DATA.tracks.length} tracks have seasons:`, 
+    tracksWithSeasons.map(t => `${t.id} (${Object.keys(t.seasons).join(', ')})`));
 }
+
 
 function parseRawClassification(raw) {
   if (!raw) return [];
@@ -383,184 +416,198 @@ function renderGallery() {
 }
 
 function renderTrack(id) {
+  console.info(`[renderTrack] Requested track ID: '${id}'`);
+  console.info(`[renderTrack] Available track IDs:`, DATA.tracks.map((t) => t.id).slice(0, 5), "... and", DATA.tracks.length, "total");
   const t = DATA.tracks.find((x) => x.id === id);
   if (!t) {
+    console.error(`[renderTrack] Track not found with ID '${id}'`);
+    console.error(`[renderTrack] All available IDs:`, DATA.tracks.map((x) => x.id));
     app.innerHTML = '<p style="padding:18px">Strecke nicht gefunden.</p>';
     return;
   }
+  console.info(`[renderTrack] Found track:`, t.name, `with seasons:`, Object.keys(t.seasons || {}));
 
-  document.getElementById("title").textContent = t.name;
+  try {
+    document.getElementById("title").textContent = t.name;
 
-  // Siegerliste (wie gehabt)
-  const winners =
-    (t.winners_last3 || [])
-      .map(
-        (w) =>
-          `<li><strong>${w.season}:</strong> ${w.driver}${w.team ? ` <em>${w.team}</em>` : ""}</li>`,
-      )
-      .join("") || "<li>Keine Daten</li>";
+    // Siegerliste (wie gehabt)
+    const winners =
+      (t.winners_last3 || [])
+        .map(
+          (w) =>
+            `<li><strong>${w.season}:</strong> ${w.driver}${w.team ? ` <em>${w.team}</em>` : ""}</li>`,
+        )
+        .join("") || "<li>Keine Daten</li>";
 
-  // Rundenrekord (wie gehabt)
-  const record = t.lap_record
-    ? `<div class="record"><strong>Rundenrekord:</strong> ${t.lap_record.time} – ${t.lap_record.driver} (${t.lap_record.season})</div>`
-    : "";
+    // Rundenrekord (wie gehabt)
+    const record = t.lap_record
+      ? `<div class="record"><strong>Rundenrekord:</strong> ${t.lap_record.time} – ${t.lap_record.driver} (${t.lap_record.season})</div>`
+      : "";
 
-  // Jahr für Platzierungen (wie gehabt)
-  const year =
-    selectedYear || (DATA.seasons && DATA.seasons[0] && DATA.seasons[0].year);
+    // Jahr für Platzierungen (wie gehabt)
+    const year =
+      selectedYear || (DATA.seasons && DATA.seasons[0] && DATA.seasons[0].year);
 
-  console.debug(
-    `renderTrack: ${t.id} - available seasons: ${t.seasons ? Object.keys(t.seasons).join(",") : "<none>"} - requested year: ${year}`,
-  );
+    console.debug(
+      `renderTrack: ${t.id} - available seasons: ${t.seasons ? Object.keys(t.seasons).join(",") : "<none>"} - requested year: ${year}`,
+    );
 
-  const seasonPlacements = (t.seasons && t.seasons[year]) || [];
+    const seasonPlacements = (t.seasons && t.seasons[year]) || [];
 
-  // Deine vorhandene Bereinigungs-/Mappinglogik (unverändert)
-  function buildDisplayPlacements(placements) {
-    const out = [];
-    for (const p of placements) {
-      let driver = (p.driver || "").toString().trim();
-      let team = (p.team || "").toString().trim();
+    // Deine vorhandene Bereinigungs-/Mappinglogik (unverändert)
+    function buildDisplayPlacements(placements) {
+      const out = [];
+      for (const p of placements) {
+        let driver = (p.driver || "").toString().trim();
+        let team = (p.team || "").toString().trim();
 
-      const driverHasLetters = /[A-Za-zÄÖÜäöüß]/.test(driver);
-      const teamHasLetters = /[A-Za-zÄÖÜäöüß]/.test(team);
-      if (!driverHasLetters && teamHasLetters) {
-        [driver, team] = [team, driver];
+        const driverHasLetters = /[A-Za-zÄÖÜäöüß]/.test(driver);
+        const teamHasLetters = /[A-Za-zÄÖÜäöüß]/.test(team);
+        if (!driverHasLetters && teamHasLetters) {
+          [driver, team] = [team, driver];
+        }
+
+        const times = extractTimesFromEntry({
+          driver,
+          team,
+          time: p.time || p.duration,
+          duration: p.duration,
+          fastest: p.fastest,
+        });
+
+        const driverLooksLikeName =
+          looksLikeDriverName(driver) || /[A-Za-zÄÖÜäöüß]/.test(driver);
+        const driverIsTime = parseTimeToSeconds(driver) !== null;
+        const teamIsTime = parseTimeToSeconds(team) !== null;
+        const driverIsNumeric = /^\d+$/.test(driver);
+        const isPureNumericNoise =
+          driverIsNumeric && !teamHasLetters && !driverIsTime;
+
+        if (isPureNumericNoise) continue;
+
+        if (
+          (driverIsTime ||
+            teamIsTime ||
+            (times && (times.duration || times.fastest))) &&
+          !driverLooksLikeName &&
+          out.length
+        ) {
+          const last = out[out.length - 1];
+          if (times.duration) last.duration = last.duration || times.duration;
+          if (times.fastest) last.fastest = last.fastest || times.fastest;
+          continue;
+        }
+
+        if (/^\d+$/.test((team || "").trim())) team = "";
+
+        if (out.length && out[out.length - 1].driver === driver) {
+          const last = out[out.length - 1];
+          last.team = last.team || team;
+          if (times.duration) last.duration = last.duration || times.duration;
+          if (times.fastest) last.fastest = last.fastest || times.fastest;
+          if (p.duration) last.duration = last.duration || p.duration;
+          if (p.fastest) last.fastest = last.fastest || p.fastest;
+          continue;
+        }
+
+        out.push({
+          pos: p.pos,
+          driver: driver,
+          team: team,
+          duration: times.duration || p.duration || "",
+          fastest: times.fastest || p.fastest || "",
+        });
       }
-
-      const times = extractTimesFromEntry({
-        driver,
-        team,
-        time: p.time || p.duration,
-        duration: p.duration,
-        fastest: p.fastest,
-      });
-
-      const driverLooksLikeName =
-        looksLikeDriverName(driver) || /[A-Za-zÄÖÜäöüß]/.test(driver);
-      const driverIsTime = parseTimeToSeconds(driver) !== null;
-      const teamIsTime = parseTimeToSeconds(team) !== null;
-      const driverIsNumeric = /^\d+$/.test(driver);
-      const isPureNumericNoise =
-        driverIsNumeric && !teamHasLetters && !driverIsTime;
-
-      if (isPureNumericNoise) continue;
-
-      if (
-        (driverIsTime ||
-          teamIsTime ||
-          (times && (times.duration || times.fastest))) &&
-        !driverLooksLikeName &&
-        out.length
-      ) {
-        const last = out[out.length - 1];
-        if (times.duration) last.duration = last.duration || times.duration;
-        if (times.fastest) last.fastest = last.fastest || times.fastest;
-        continue;
-      }
-
-      if (/^\d+$/.test((team || "").trim())) team = "";
-
-      if (out.length && out[out.length - 1].driver === driver) {
-        const last = out[out.length - 1];
-        last.team = last.team || team;
-        if (times.duration) last.duration = last.duration || times.duration;
-        if (times.fastest) last.fastest = last.fastest || times.fastest;
-        if (p.duration) last.duration = last.duration || p.duration;
-        if (p.fastest) last.fastest = last.fastest || p.fastest;
-        continue;
-      }
-
-      out.push({
-        pos: p.pos,
-        driver: driver,
-        team: team,
-        duration: times.duration || p.duration || "",
-        fastest: times.fastest || p.fastest || "",
-      });
+      return out.map((r, i) => ({ pos: i + 1, ...r }));
     }
-    return out.map((r, i) => ({ pos: i + 1, ...r }));
-  }
 
-  const displayRows = buildDisplayPlacements(seasonPlacements || []);
-  console.debug("displayRows sample", displayRows.slice(0, 10));
+    const displayRows = buildDisplayPlacements(seasonPlacements || []);
+    console.debug("displayRows sample", displayRows.slice(0, 10));
 
-  const placementsHtml = displayRows.length
-    ? `<table class="placements">
-         <thead>
-           <tr>
-             <th>#</th><th>Fahrer</th><th>Team</th><th>Renndauer</th><th>Schnellste Runde</th>
-           </tr>
-         </thead>
-         <tbody>
-           ${displayRows
-             .map(
-               (p, idx) =>
-                 `<tr>
-                    <td>${idx + 1}</td>
-                    <td class="driver">${p.driver}</td>
-                    <td class="team">${p.team}</td>
-                    <td class="duration">${p.duration || ""}</td>
-                    <td class="fastest">${p.fastest || ""}</td>
-                  </tr>`,
-             )
-             .join("")}
-         </tbody>
-       </table>`
-    : `<p>Keine Platzierungsdaten für Saison ${year} vorhanden.</p>`;
+    const placementsHtml = displayRows.length
+      ? `<table class="placements">
+           <thead>
+             <tr>
+               <th>#</th><th>Fahrer</th><th>Team</th><th>Renndauer</th><th>Schnellste Runde</th>
+             </tr>
+           </thead>
+           <tbody>
+             ${displayRows
+               .map(
+                 (p, idx) =>
+                   `<tr>
+                      <td>${idx + 1}</td>
+                      <td class="driver">${p.driver}</td>
+                      <td class="team">${p.team}</td>
+                      <td class="duration">${p.duration || ""}</td>
+                      <td class="fastest">${p.fastest || ""}</td>
+                    </tr>`,
+               )
+               .join("")}
+           </tbody>
+         </table>`
+      : `<p>Keine Platzierungsdaten für Saison ${year} vorhanden.</p>`;
 
-  // Mini‑Map (map_image > map_id)
-  const mapSrc = t.map_image
-    ? t.map_image
-    : t.map_id
-      ? `maps/${t.map_id}.png`
-      : null;
-  const mapHTML = mapSrc
-    ? ` <img class="track-map" src="${mapSrc}" alt="Streckenkarte 
+    // Mini‑Map (map_image > map_id)
+    const mapSrc = t.map_image
+      ? t.map_image
+      : t.map_id
+        ? `maps/${t.map_id}.png`
+        : null;
+    const mapHTML = mapSrc
+      ? ` <img class="track-map" src="${mapSrc}" alt="Streckenkarte 
   ${t.name}" onerror="this.style.display='none'">
-        <div class="map-caption">Mini‑Map</div>`
-    : "";
+          <div class="map-caption">Mini‑Map</div>`
+      : "";
 
-  const debugMode = location.search.includes("debug=1");
-  const debugHtml = debugMode
-    ? `<section class="section">
-         <h4>DEBUG: mapped seasons</h4>
-         <pre style="white-space:pre-wrap;color:var(--muted);max-height:300px;overflow:auto">
+    const debugMode = location.search.includes("debug=1");
+    const debugHtml = debugMode
+      ? `<section class="section">
+           <h4>DEBUG: mapped seasons</h4>
+           <pre style="white-space:pre-wrap;color:var(--muted);max-height:300px;overflow:auto">
 ${JSON.stringify(t.seasons, null, 2)}
-         </pre>
-       </section>`
-    : "";
+           </pre>
+         </section>`
+      : "";
 
-  // Markup: links großes Bild, rechts Titel + Rekord + Mini‑Map
-  app.innerHTML = `
-    <a class="back" href="#/">← Zurück</a>
-    <section class="hero">
-      <img src="${t.image}" alt="${t.name}" onerror="this.src='https://picsum.photos/seed/${t.id}/800/450'">
-      <div class="track-side">
-        <h2 style="margin:0">${t.name}</h2>
-        ${record}
-        ${mapHTML}
-      </div>
-    </section>
+    // Markup: links großes Bild, rechts Titel + Rekord + Mini‑Map
+    app.innerHTML = `
+      <a class="back" href="#/">← Zurück</a>
+      <section class="hero">
+        <img src="${t.image}" alt="${t.name}" onerror="this.src='https://picsum.photos/seed/${t.id}/800/450'">
+        <div class="track-side">
+          <h2 style="margin:0">${t.name}</h2>
+          ${record}
+          ${mapHTML}
+        </div>
+      </section>
 
-    <section class="section">
-      <h3>Grand‑Prix‑Sieger der letzten 3 Saisons</h3>
-      <ul class="winners">${winners}</ul>
-    </section>
+      <section class="section">
+        <h3>Grand‑Prix‑Sieger der letzten 3 Saisons</h3>
+        <ul class="winners">${winners}</ul>
+      </section>
 
-    <section class="section">
-      <h3>Platzierungen — Saison ${year}</h3>
-      ${placementsHtml}
-    </section>
+      <section class="section">
+        <h3>Platzierungen — Saison ${year}</h3>
+        ${placementsHtml}
+      </section>
 
-    ${debugHtml}
-  `;
+      ${debugHtml}
+    `;
+    
+    console.info(`[renderTrack] Successfully rendered track page for '${t.name}'`);
+  } catch (err) {
+    console.error(`[renderTrack] Error rendering track:`, err);
+    app.innerHTML = `<p style="padding:18px">Fehler beim Anzeigen der Strecke: ${err.message}</p>`;
+  }
 }
 
 function route() {
   const hash = location.hash.slice(1);
   if (hash.startsWith("track/")) {
-    return renderTrack(hash.split("/")[1]);
+    const trackId = decodeURIComponent(hash.split("/")[1]);
+    console.info(`[route] Decoded track ID from hash: '${trackId}'`);
+    return renderTrack(trackId);
   }
   renderGallery();
 }
