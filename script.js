@@ -447,7 +447,7 @@ function renderTrack(id) {
   );
 
   try {
-    document.getElementById("title").textContent = t.name;
+    // keep global title unchanged on track detail to avoid repeating track name
 
     // Siegerliste (wie gehabt)
     const winners =
@@ -583,18 +583,37 @@ ${JSON.stringify(t.seasons, null, 2)}
          </section>`
       : "";
 
-    // Markup: links großes Bild, rechts Titel + Rekord + Mini‑Map
+    // Markup: links großes Bild, rechts Titel + Rekord + Mini‑Map + Beschreibung
+    const fictionalIds = [
+      "senftenberg-see-rundkurs",
+      "bodensee-ring-konstanz-stadtkurs",
+      "breisgau-sprintkurs-freiburg",
+      "nordküsten-kurzstrecke-schleswig-holstein",
+    ];
+
     app.innerHTML = `
       <a class="back" href="#/">← Zurück</a>
       <section class="hero">
-        <img src="${t.image}"alt="${t.name}" onerror="this.src='https://picsum.photos/seed/${t.id}/800/450'">
+        <img src="${t.image}" alt="${t.name}" onerror="this.src='https://picsum.photos/seed/${t.id}/800/450'">
         <div class="track-side">
+          <div class="track-info">
+            <p class="description">${t.description || ""}</p>
+          </div>
+          ${
+            !t.description && fictionalIds.includes(t.id)
+              ? `
+            <div class="desc-editor">
+              <textarea id="desc-input" placeholder="Beschreibung hier einfügen..." rows="6" style="width:100%"></textarea>
+              <div style="margin-top:8px"><button id="desc-save">Speichern</button> <button id="desc-export">Export</button></div>
+            </div>
+            `
+              : ``
+          }
         </div>
       </section>
 
       <section class="section track-bottom">
         <div class="col-left">
-          ${record}
           <h3>Grand‑Prix‑Sieger der letzten 3 Saisons</h3>
           <ul class="winners">${winners}</ul>
          </div>
@@ -610,6 +629,40 @@ ${JSON.stringify(t.seasons, null, 2)}
 
       ${debugHtml}
     `;
+
+    // attach editor handlers (if present)
+    const descTextarea = document.getElementById("desc-input");
+    if (descTextarea) {
+      const saveBtn = document.getElementById("desc-save");
+      const exportBtn = document.getElementById("desc-export");
+      saveBtn.addEventListener("click", () => {
+        const v = descTextarea.value.trim();
+        try {
+          localStorage.setItem(`track_desc_${t.id}`, v);
+        } catch (e) {
+          console.warn("Could not save description:", e);
+        }
+        t.description = v;
+        const descEl = document.querySelector(".description");
+        if (descEl) descEl.textContent = v;
+        const editor = document.querySelector(".desc-editor");
+        if (editor) editor.remove();
+      });
+      exportBtn.addEventListener("click", () => {
+        const payload = { id: t.id, description: descTextarea.value.trim() };
+        const blob = new Blob([JSON.stringify(payload, null, 2)], {
+          type: "application/json",
+        });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = `description-${t.id}.json`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+      });
+    }
 
     console.info(
       `[renderTrack] Successfully rendered track page for '${t.name}'`,
@@ -633,6 +686,15 @@ function route() {
 async function init() {
   const res = await fetch("data.json");
   DATA = await res.json();
+  // restore any locally saved track descriptions (user edits)
+  try {
+    for (const t of DATA.tracks || []) {
+      const saved = localStorage.getItem(`track_desc_${t.id}`);
+      if (saved) t.description = saved;
+    }
+  } catch (e) {
+    console.warn("Could not restore saved descriptions:", e);
+  }
   // try to load full race data and merge placements
   try {
     const r2 = await fetch("data_full.json");

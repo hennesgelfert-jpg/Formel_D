@@ -19,6 +19,7 @@
       "id": "bilster-berg",
       "name": "Bilster Berg",
       "image": "/images/bilster-berg.jpg",
+      "description": "Der Bilster Berg ist eine anspruchsvolle Rennstrecke, die in der malerischen Landschaft des Weserberglands liegt. Mit einer Länge von etwa 4,2 Kilometern bietet der Kurs eine abwechslungsreiche Mischung aus schnellen Geraden, technischen Kurven und spektakulären Höhenunterschieden. Die Strecke ist bekannt für ihre anspruchsvollen Passagen, die den Fahrern höchste Konzentration und Präzision abverlangen. Der Bilster Berg ist ein Highlight der Formel D – Continental Sprint Liga und zieht jedes Jahr zahlreiche Motorsportfans an.",
 
       "map_id": "bister-berg",
       "map_image": null,
@@ -50,6 +51,7 @@
       "id": "bodensee-ring-konstanz-stadtkurs",
       "name": "Stadtkurs Konstanz",
       "image": "/images/stadtkurs-konstanz.jpg",
+      "description": "Der Stadtkurs Konstanz am Bodensee ist eine einzigartige Rennstrecke, die durch die malerische Altstadt von Konstanz führt. Mit einer Länge von etwa 2,8 Kilometern bietet der Kurs eine spannende Mischung aus engen Kurven, schnellen Geraden und spektakulären Passagen entlang des Bodensees. Die Strecke ist bekannt für ihre anspruchsvollen Kurvenkombinationen und die atemberaubende Kulisse, die den Fahrern ein unvergessliches Rennerlebnis bietet. Der Stadtkurs Konstanz ist ein Highlight der Formel D – Continental Sprint Liga und zieht jedes Jahr zahlreiche Motorsportfans an.",
 
       "map_id": null,
       "map_image": null,
@@ -81,6 +83,7 @@
       "id": "breisgau-sprintkurs-freiburg",
       "name": "Breisgrau Sprintkurs",
       "image": "/images/breisgau-sprintkurs.jpg",
+      "description": "Der Breisgau Sprintkurs in Freiburg ist eine anspruchsvolle Strecke, die durch die malerische Landschaft des Schwarzwalds führt. Mit einer Mischung aus schnellen Geraden und technischen Kurven bietet der Kurs den Fahrern eine echte Herausforderung. Die engen Passagen erfordern präzises Handling, während die langen Geraden hohe Geschwindigkeiten ermöglichen. Der Kurs ist bekannt für seine abwechslungsreiche Topografie und die spektakulären Aussichten auf die umliegenden Weinberge und Wälder.",
 
       "map_id": "freiburg-sk",
       "map_image": "freibeurg-sk.png",
@@ -112,6 +115,7 @@
       "id": "hockenheimring-kurzlayout",
       "name": "Hockenheimring (Kurzlayout)",
       "image": "/images/hockenheimring-kurzlayout.jpg",
+      "description": "Der Hockenheimring im Kurzlayout ist eine verkürzte Version der berühmten Rennstrecke, die speziell für die Formel D – Continental Sprint Liga angepasst wurde. Mit einer Länge von etwa 2,5 Kilometern bietet das Kurzlayout eine spannende Mischung aus schnellen Geraden und anspruchsvollen Kurven. Die Strecke führt durch die legendären Parabolika und bietet den Fahrern die Möglichkeit, ihre Fähigkeiten in engen Passagen und bei hohen Geschwindigkeiten zu testen. Das Kurzlayout des Hockenheimrings ist bekannt für seine spektakulären Überholmöglichkeiten und die atemberaubende Atmosphäre, die es zu einem Highlight der Rennsaison macht.",
 
       "map_id": "hockenheim-kurz",
       "map_image": "/maps/hockenheim-kurz.png",
@@ -146,6 +150,7 @@
 
       "map_id": "lausitzring",
       "map_image": "/maps/lausitzring.png",
+      "description": "Der Lausitzring ist eine vielseitige Rennstrecke, die sowohl für Hochgeschwindigkeitsrennen als auch für technische Herausforderungen bekannt ist. Mit einer Länge von etwa 3,4 Kilometern bietet der Kurs eine abwechslungsreiche Mischung aus schnellen Geraden und anspruchsvollen Kurven. Die Strecke führt durch die malerische Landschaft der Lausitz und bietet den Fahrern die Möglichkeit, ihre Fähigkeiten in verschiedenen Abschnitten zu testen. Der Lausitzring ist berühmt für seine spektakulären Überholmöglichkeiten und die aufregende Atmosphäre, die es zu einem beliebten Austragungsort für Motorsportveranstaltungen macht.",
 
       "winners_last3": [
         {
@@ -174,6 +179,7 @@
       "id": "motorsport-arena-oschersleben",
       "name": "Motorsport Arena Oschersleben",
       "image": "/images/motorsport-arena-oschersleben.jpg",
+      "description": "Die Motorsport Arena Oschersleben ist eine moderne Rennstrecke, die in der Nähe der Stadt Oschersleben liegt. Mit einer Länge von etwa 3,7 Kilometern bietet der Kurs eine abwechslungsreiche Mischung aus schnellen Geraden und technischen Kurven. Die Strecke ist bekannt für ihre anspruchsvollen Passagen, die den Fahrern höchste Konzentration und Präzision abverlangen. Die Motorsport Arena Oschersleben ist ein Highlight der Formel D – Continental Sprint Liga und zieht jedes Jahr zahlreiche Motorsportfans an.",
 
       "map_id": "oschersleben",
       "map_image": "/maps/oschersleben.png",
@@ -205,6 +211,7 @@
       "id": "nordküsten-kurzstrecke-schleswig-holstein",
       "name": "Schleswig Holstein Küstenkurs",
       "image": "/images/schleswig-holstein-küstenkurs.jpg",
+      "description": "Der Schleswig Holstein Küstenkurs ist eine einzigartige Rennstrecke, die entlang der malerischen Küste von Schleswig-Holstein verläuft. Mit einer Länge von etwa 3,2 Kilometern bietet der Kurs eine spannende Mischung aus schnellen Geraden und technischen Kurven. Die Strecke ist bekannt für ihre atemberaubende Kulisse, die den Fahrern ein unvergessliches Rennerlebnis bietet. Der Schleswig Holstein Küstenkurs ist ein Highlight der Formel D – Continental Sprint Liga und zieht jedes Jahr zahlreiche Motorsportfans an.",
 
       "map_id": "schleswig-holstein-kk",
       "map_image": "schlswig-holstein-kk.png",
@@ -236,6 +243,7 @@
       "id": "norisring-n-rnberg-stadtkurs",
       "name": "Norisring – Nürnberg (Stadtkurs)",
       "image": "/images/norisring-nürnberg-stadtkurs.jpg",
+      "description": "Der Norisring in Nürnberg ist eine legendäre Rennstrecke, die durch die Straßen der Stadt führt. Mit einer Länge von etwa 2,3 Kilometern bietet der Kurs eine spannende Mischung aus schnellen Geraden und technischen Kurven. Die Strecke ist bekannt für ihre atemberaubende Kulisse, die den Fahrern ein unvergessliches Rennerlebnis bietet. Der Norisring ist ein Highlight der Formel D – Continental Sprint Liga und zieht jedes Jahr zahlreiche Motorsportfans an.",
 
       "map_id": "norisring-nuernberg",
       "map_image": "/maps/norisring-nuernberg.png",
@@ -267,6 +275,7 @@
       "id": "n-rburgring-verk-rzt",
       "name": "Nürburgring (verkürzt)",
       "image": "/images/nürburgring-verkürzt.jpg",
+      "description": "Der verkürzte Nürburgring ist eine angepasste Version der berühmten Rennstrecke, die speziell für die Formel D – Continental Sprint Liga entwickelt wurde. Mit einer Länge von etwa 3,1 Kilometern bietet der Kurs eine spannende Mischung aus schnellen Geraden und technischen Kurven. Die Strecke führt durch die malerische Landschaft der Eifel und bietet den Fahrern die Möglichkeit, ihre Fähigkeiten in verschiedenen Abschnitten zu testen. Der verkürzte Nürburgring ist bekannt für seine spektakulären Überholmöglichkeiten und die aufregende Atmosphäre, die es zu einem beliebten Austragungsort für Motorsportveranstaltungen macht.",
 
       "map_id": "nuerburgring-verkuerzt",
       "map_image": "/maps/nuerburgring-verkuerzt.png",
@@ -301,6 +310,7 @@
 
       "map_id": "sachsenring",
       "map_image": "/maps/sachsenring.png",
+      "description": "Der Sachsenring ist eine anspruchsvolle Rennstrecke, die in der Nähe der Stadt Chemnitz liegt. Mit einer Länge von etwa 3,7 Kilometern bietet der Kurs eine abwechslungsreiche Mischung aus schnellen Geraden und technischen Kurven. Die Strecke ist bekannt für ihre anspruchsvollen Passagen, die den Fahrern höchste Konzentration und Präzision abverlangen. Der Sachsenring ist ein Highlight der Formel D – Continental Sprint Liga und zieht jedes Jahr zahlreiche Motorsportfans an.",
 
       "winners_last3": [
         {
@@ -329,6 +339,7 @@
       "id": "schleizer-dreieck",
       "name": "Schleizer Dreieck",
       "image": "/images/schleizer-dreieck.jpg",
+      "description": "Das Schleizer Dreieck ist eine historische Rennstrecke, die in der Nähe der Stadt Schleiz liegt. Mit einer Länge von etwa 3,8 Kilometern bietet der Kurs eine abwechslungsreiche Mischung aus schnellen Geraden und technischen Kurven. Die Strecke ist bekannt für ihre anspruchsvollen Passagen, die den Fahrern höchste Konzentration und Präzision abverlangen. Das Schleizer Dreieck ist ein Highlight der Formel D – Continental Sprint Liga und zieht jedes Jahr zahlreiche Motorsportfans an.",
 
       "map_id": "schleizer-dreieck",
       "map_image": "schleizer-dreieck",
@@ -360,6 +371,7 @@
       "id": "senftenberg-see-rundkurs",
       "name": "Senftenberg Seerundkurs",
       "image": "/images/senftenberg-seerundkurs.jpg",
+      "description": "Der Senftenberg Seerundkurs ist eine einzigartige Rennstrecke, die entlang des malerischen Senftenberger Sees verläuft. Mit einer Länge von etwa 3,5 Kilometern bietet der Kurs eine spannende Mischung aus schnellen Geraden und technischen Kurven. Die Strecke ist bekannt für ihre atemberaubende Kulisse, die den Fahrern ein unvergessliches Rennerlebnis bietet. Der Senftenberg Seerundkurs ist ein Highlight der Formel D – Continental Sprint Liga und zieht jedes Jahr zahlreiche Motorsportfans an.",
 
       "map_id": "senftenberg",
       "map_image": "senftenberg.png",
@@ -391,6 +403,7 @@
       "id": "tempelhofer-feld-berlin-rundkurs",
       "name": "Tempelhofkurs Berlin",
       "image": "/images/tempelhofkurs-berlin.jpg",
+      "description": "Der Tempelhofkurs in Berlin ist eine einzigartige Rennstrecke, die auf dem Gelände des ehemaligen Flughafens Tempelhof verläuft. Mit einer Länge von etwa 3,0 Kilometern bietet der Kurs eine spannende Mischung aus schnellen Geraden und technischen Kurven. Die Strecke ist bekannt für ihre atemberaubende Kulisse, die den Fahrern ein unvergessliches Rennerlebnis bietet. Der Tempelhofkurs Berlin ist ein Highlight der Formel D – Continental Sprint Liga und zieht jedes Jahr zahlreiche Motorsportfans an.",
 
       "map_id": "tempelhofer-feld-berlin",
       "map_image": "/maps/tempelhofer-feld-berlin.png",
