@@ -388,32 +388,40 @@ function renderTrack(id) {
     app.innerHTML = '<p style="padding:18px">Strecke nicht gefunden.</p>';
     return;
   }
+
   document.getElementById("title").textContent = t.name;
+
+  // Siegerliste (wie gehabt)
   const winners =
     (t.winners_last3 || [])
       .map(
         (w) =>
-          `<li><strong>${w.season}:</strong> ${w.driver}${w.team ? ` <em>${w.team}</em>` : ""}</li>`,
+          `<li><strong>${w.season}:</strong> ${w.driver}${w.team ? ` <em>${w.team}</em>` : ""}</li>`
       )
       .join("") || "<li>Keine Daten</li>";
+
+  // Rundenrekord (wie gehabt)
   const record = t.lap_record
     ? `<div class="record"><strong>Rundenrekord:</strong> ${t.lap_record.time} – ${t.lap_record.driver} (${t.lap_record.season})</div>`
     : "";
 
+  // Jahr für Platzierungen (wie gehabt)
   const year =
     selectedYear || (DATA.seasons && DATA.seasons[0] && DATA.seasons[0].year);
+
   console.debug(
-    `renderTrack: ${t.id} - available seasons: ${t.seasons ? Object.keys(t.seasons).join(",") : "<none>"} - requested year: ${year}`,
+    `renderTrack: ${t.id} - available seasons: ${t.seasons ? Object.keys(t.seasons).join(",") : "<none>"} - requested year: ${year}`
   );
 
   const seasonPlacements = (t.seasons && t.seasons[year]) || [];
 
+  // Deine vorhandene Bereinigungs-/Mappinglogik (unverändert)
   function buildDisplayPlacements(placements) {
     const out = [];
     for (const p of placements) {
-      // normalize possible swapped rows: if driver lacks letters but team looks like a name, swap them
       let driver = (p.driver || "").toString().trim();
       let team = (p.team || "").toString().trim();
+
       const driverHasLetters = /[A-Za-zÄÖÜäöüß]/.test(driver);
       const teamHasLetters = /[A-Za-zÄÖÜäöüß]/.test(team);
       if (!driverHasLetters && teamHasLetters) {
@@ -427,6 +435,7 @@ function renderTrack(id) {
         duration: p.duration,
         fastest: p.fastest,
       });
+
       const driverLooksLikeName =
         looksLikeDriverName(driver) || /[A-Za-zÄÖÜäöüß]/.test(driver);
       const driverIsTime = parseTimeToSeconds(driver) !== null;
@@ -437,7 +446,6 @@ function renderTrack(id) {
 
       if (isPureNumericNoise) continue;
 
-      // If this entry contains only times (and not a driver name), attach to previous row
       if (
         (driverIsTime ||
           teamIsTime ||
@@ -451,18 +459,13 @@ function renderTrack(id) {
         continue;
       }
 
-      // fallback: treat as driver row
-      // remove meaningless numeric-only team values
       if (/^\d+$/.test((team || "").trim())) team = "";
 
-      // deduplicate consecutive identical driver rows: merge into previous
       if (out.length && out[out.length - 1].driver === driver) {
         const last = out[out.length - 1];
         last.team = last.team || team;
-        // merge times, preferring non-empty ones
         if (times.duration) last.duration = last.duration || times.duration;
         if (times.fastest) last.fastest = last.fastest || times.fastest;
-        // also preserve any pre-existing times from placement p
         if (p.duration) last.duration = last.duration || p.duration;
         if (p.fastest) last.fastest = last.fastest || p.fastest;
         continue;
@@ -472,8 +475,8 @@ function renderTrack(id) {
         pos: p.pos,
         driver: driver,
         team: team,
-        duration: times.duration || p.duration || "",
-        fastest: times.fastest || p.fastest || "",
+        duration: (times.duration || p.duration || ""),
+        fastest: (times.fastest || p.fastest || ""),
       });
     }
     return out.map((r, i) => ({ pos: i + 1, ...r }));
@@ -481,41 +484,70 @@ function renderTrack(id) {
 
   const displayRows = buildDisplayPlacements(seasonPlacements || []);
   console.debug("displayRows sample", displayRows.slice(0, 10));
+
   const placementsHtml = displayRows.length
-    ? `<table class="placements"><thead><tr><th>#</th><th>Fahrer</th><th>Team</th><th>Renndauer</th><th>Schnellste Runde</th></tr></thead><tbody>${displayRows
-        .map(
-          (p, idx) =>
-            `<tr><td>${idx + 1}</td><td class="driver">${p.driver}</td><td class="team">${p.team}</td><td class="duration">${p.duration || ""}</td><td class="fastest">${p.fastest || ""}</td></tr>`,
-        )
-        .join("")}</tbody></table>`
+    ? `<table class="placements">
+         <thead>
+           <tr>
+             <th>#</th><th>Fahrer</th><th>Team</th><th>Renndauer</th><th>Schnellste Runde</th>
+           </tr>
+         </thead>
+         <tbody>
+           ${displayRows
+             .map(
+               (p, idx) =>
+                 `<tr>
+                    <td>${idx + 1}</td>
+                    <td class="driver">${p.driver}</td>
+                    <td class="team">${p.team}</td>
+                    <td class="duration">${p.duration || ""}</td>
+                    <td class="fastest">${p.fastest || ""}</td>
+                  </tr>`
+             )
+             .join("")}
+         </tbody>
+       </table>`
     : `<p>Keine Platzierungsdaten für Saison ${year} vorhanden.</p>`;
+
+  // 🔥 NEU: Mini‑Map (map_image > map_id)
+  const mapSrc = t.map_image ? t.map_image : (t.map_id ? `maps/${t.map_id}.png` : null);
+  const mapHTML = mapSrc
+    ? `${mapSrc}
+       <div class="map-caption">Mini‑Map</div>`
+    : "";
 
   const debugMode = location.search.includes("debug=1");
   const debugHtml = debugMode
-    ? `<section class="section"><h4>DEBUG: mapped seasons</h4><pre style="white-space:pre-wrap;color:var(--muted);max-height:300px;overflow:auto">${JSON.stringify(
-        t.seasons,
-        null,
-        2,
-      )}</pre></section>`
+    ? `<section class="section">
+         <h4>DEBUG: mapped seasons</h4>
+         <pre style="white-space:pre-wrap;color:var(--muted);max-height:300px;overflow:auto">
+${JSON.stringify(t.seasons, null, 2)}
+         </pre>
+       </section>`
     : "";
 
+  // Markup: links großes Bild, rechts Titel + Rekord + Mini‑Map
   app.innerHTML = `
-    <a class="back" href="#">← Zurück</a>
+    #← Zurück</a>
     <section class="hero">
-      <img src="${t.image}" alt="${t.name}" onerror="this.src='https://picsum.photos/seed/${t.id}/800/450'" />
-      <div>
+      ${t.image}
+      <div class="track-side">
         <h2 style="margin:0">${t.name}</h2>
         ${record}
+        ${mapHTML}
       </div>
     </section>
+
     <section class="section">
       <h3>Grand‑Prix‑Sieger der letzten 3 Saisons</h3>
       <ul class="winners">${winners}</ul>
     </section>
+
     <section class="section">
       <h3>Platzierungen — Saison ${year}</h3>
       ${placementsHtml}
     </section>
+
     ${debugHtml}
   `;
 }
