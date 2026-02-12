@@ -567,11 +567,11 @@ function renderTrack(id) {
          </table>`
       : `<p>Keine Platzierungsdaten für Saison ${year} vorhanden.</p>`;
 
-    // NEU: Mini‑Map (ohne Caption). map_image > map_id
-    const mapSrc = t.map_image ? t.map_image : (t.map_id ? `maps/${t.map_id}.png` : null);
+    // NEU: Mini‑Map. map_id > map_image (image is ignored, use map_id only)
+    const mapSrc = t.map_id ? `maps/${t.map_id}.png` : null;
     const mapHTML = mapSrc
-      ? `${mapSrc}`
-      : "";  ;
+      ? `<img class="track-map" src="${mapSrc}" alt="Streckenkarte ${t.name}" onerror="console.warn('Map image failed to load: ' + this.src)">`
+      : "";
         
 
     const debugMode = location.search.includes("debug=1");

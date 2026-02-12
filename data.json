@@ -20,8 +20,8 @@
       "name": "Bilster Berg",
       "image": "/images/bilster-berg.jpg",
 
-      "map_id": "bilster-berg",
-      "map_image": "/maps/bilster-berg.png",
+      "map_id": "bister-berg",
+      "map_image": null,
 
       "winners_last3": [
         {
@@ -51,8 +51,8 @@
       "name": "Stadtkurs Konstanz",
       "image": "/images/stadtkurs-konstanz.jpg",
 
-      "map_id": "konstanz",
-      "map_image": "/maps/konstanz.png",
+      "map_id": null,
+      "map_image": null,
 
       "winners_last3": [
         {
@@ -82,8 +82,8 @@
       "name": "Breisgrau Sprintkurs",
       "image": "/images/breisgau-sprintkurs.jpg",
 
-      "map_id": "breisgau-sprint",
-      "map_image": "/maps/breisgau-sprint.png",
+      "map_id": null,
+      "map_image": null,
 
       "winners_last3": [
         {
@@ -206,8 +206,8 @@
       "name": "Schleswig Holstein Küstenkurs",
       "image": "/images/schleswig-holstein-küstenkurs.jpg",
 
-      "map_id": "nordkuesten-kurz",
-      "map_image": "/maps/nordkuesten-kurz.png",
+      "map_id": null,
+      "map_image": null,
 
       "winners_last3": [
         {
@@ -330,8 +330,8 @@
       "name": "Schleizer Dreieck",
       "image": "/images/schleizer-dreieck.jpg",
 
-      "map_id": "schleizer-dreieck",
-      "map_image": "/maps/schleizer-dreieck.png",
+      "map_id": null,
+      "map_image": null,
 
       "winners_last3": [
         {
@@ -361,8 +361,8 @@
       "name": "Senftenberg Seerundkurs",
       "image": "/images/senftenberg-seerundkurs.jpg",
 
-      "map_id": "senftenberg-see",
-      "map_image": "/maps/senftenberg-see.png",
+      "map_id": null,
+      "map_image": null,
 
       "winners_last3": [
         {
