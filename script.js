@@ -567,17 +567,12 @@ function renderTrack(id) {
          </table>`
       : `<p>Keine Platzierungsdaten für Saison ${year} vorhanden.</p>`;
 
-    // Mini‑Map (map_image > map_id)
-    const mapSrc = t.map_image
-      ? t.map_image
-      : t.map_id
-        ? `maps/${t.map_id}.png`
-        : null;
     // NEU: Mini‑Map (ohne Caption). map_image > map_id
     const mapSrc = t.map_image ? t.map_image : (t.map_id ? `maps/${t.map_id}.png` : null);
     const mapHTML = mapSrc
       ? `${mapSrc}`
-      : "";      
+      : "";  ;
+        
 
     const debugMode = location.search.includes("debug=1");
     const debugHtml = debugMode
