@@ -439,18 +439,22 @@ a.back:hover {
   font-size: 12px;
 }
 
-/* Zweispalter unter dem Hero: links Sieger, rechts Mini‑Map */
+/* Zweispalter: links Sieger, MITTE = Mini‑Map, rechts „Luft“ */
 .track-bottom {
   display: grid;
-  grid-template-columns: 1fr 380px;  /* rechter Spaltenplatz für die Map */
+  grid-template-columns: 1fr auto 1fr;  /* Mitte ist die Map */
   gap: 18px;
   align-items: start;
 }
 
-/* Rechte Spalte (Mini‑Map) */
+/* Links bleibt links … */
+.track-bottom .col-left { grid-column: 1; }
+
+/* … und wir setzen die Map in die MITTLERE Spur */
 .track-bottom .col-right {
+  grid-column: 2;              /* mitte */
   display: flex;
-  justify-content: flex-end;
+  justify-content: center;     /* in der Mittel-Spalte zentrieren */
 }
 
 /* Das Mini‑Map-Bild selbst (falls du die Klasse schon hast, kannst du sie nutzen) */
