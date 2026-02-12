@@ -438,3 +438,42 @@ a.back:hover {
   color: var(--muted);
   font-size: 12px;
 }
+
+/* Zweispalter unter dem Hero: links Sieger, rechts Mini‑Map */
+.track-bottom {
+  display: grid;
+  grid-template-columns: 1fr 380px;  /* rechter Spaltenplatz für die Map */
+  gap: 18px;
+  align-items: start;
+}
+
+/* Rechte Spalte (Mini‑Map) */
+.track-bottom .col-right {
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* Das Mini‑Map-Bild selbst (falls du die Klasse schon hast, kannst du sie nutzen) */
+.track-map {
+  width: 360px;
+  max-width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  background:
+    linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,0)),
+    repeating-conic-gradient(from 45deg, rgba(255,255,255,.05) 0 25%, transparent 0 50%);
+  background-size: auto, 12px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 10px; /* etwas Luft für SVGs ohne Rand */
+}
+
+/* Responsiv: auf schmalen Screens Map unter die Siegerliste schieben */
+@media (max-width: 900px) {
+  .track-bottom {
+    grid-template-columns: 1fr;
+  }
+  .track-bottom .col-right {
+    justify-content: flex-start;
+  }
+}

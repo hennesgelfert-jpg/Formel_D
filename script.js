@@ -592,10 +592,15 @@ ${JSON.stringify(t.seasons, null, 2)}
         </div>
       </section>
 
-      <section class="section">
-        ${record}
-        <h3>Grand‑Prix‑Sieger der letzten 3 Saisons</h3>
-        <ul class="winners">${winners}</ul>
+      <section class="section track-bottom">
+        <div class="col-left">
+          ${record}
+          <h3>Grand‑Prix‑Sieger der letzten 3 Saisons</h3>
+          <ul class="winners">${winners}</ul>
+         </div>
+        <aside class="col-right">
+          ${mapHTML}
+        </aside>
       </section>
 
       <section class="section">
