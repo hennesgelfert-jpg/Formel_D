@@ -86,7 +86,7 @@
       "description": "Der Breisgau Sprintkurs in Freiburg ist eine anspruchsvolle Strecke, die durch die malerische Landschaft des Schwarzwalds führt. Mit einer Mischung aus schnellen Geraden und technischen Kurven bietet der Kurs den Fahrern eine echte Herausforderung. Die engen Passagen erfordern präzises Handling, während die langen Geraden hohe Geschwindigkeiten ermöglichen. Der Kurs ist bekannt für seine abwechslungsreiche Topografie und die spektakulären Aussichten auf die umliegenden Weinberge und Wälder.",
 
       "map_id": "breisgau-sprintkurs-freiberg",
-      "map_image": "breisgau-sprintkurs.png",
+      "map_image": "/maps/breisgau-sprintkurs.png",
 
       "winners_last3": [
         {
@@ -214,7 +214,7 @@
       "description": "Der Schleswig Holstein Küstenkurs ist eine einzigartige Rennstrecke, die entlang der malerischen Küste von Schleswig-Holstein verläuft. Mit einer Länge von etwa 3,2 Kilometern bietet der Kurs eine spannende Mischung aus schnellen Geraden und technischen Kurven. Die Strecke ist bekannt für ihre atemberaubende Kulisse, die den Fahrern ein unvergessliches Rennerlebnis bietet. Der Schleswig Holstein Küstenkurs ist ein Highlight der Formel D – Continental Sprint Liga und zieht jedes Jahr zahlreiche Motorsportfans an.",
 
       "map_id": "nordküsten-kurzstrecke-schleswig-holstein",
-      "map_image": "schleswig-holstein-küstenkurs.png",
+      "map_image": "/maps/schleswig-holstein-küstenkurs.png",
 
       "winners_last3": [
         {
@@ -374,7 +374,7 @@
       "description": "Der Senftenberg Seerundkurs ist eine einzigartige Rennstrecke, die entlang des malerischen Senftenberger Sees verläuft. Mit einer Länge von etwa 3,5 Kilometern bietet der Kurs eine spannende Mischung aus schnellen Geraden und technischen Kurven. Die Strecke ist bekannt für ihre atemberaubende Kulisse, die den Fahrern ein unvergessliches Rennerlebnis bietet. Der Senftenberg Seerundkurs ist ein Highlight der Formel D – Continental Sprint Liga und zieht jedes Jahr zahlreiche Motorsportfans an.",
 
       "map_id": "senftenberg",
-      "map_image": "senftenberg.png",
+      "map_image": "/maps/senftenberg.png",
 
       "winners_last3": [
         {
