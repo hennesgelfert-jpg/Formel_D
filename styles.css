@@ -177,3 +177,29 @@ a.back:hover {
     align-items: center;
   }
 }
+
+/* —— Mini‑Map neben den Track‑Details —— */
+.track-side {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.track-map {
+  width: 360px;           /* passt zur Breite der rechten Spalte im Hero */
+  max-width: 100%;
+  aspect-ratio: 16 / 10;  /* etwas höher als Thumbnail */
+  object-fit: contain;
+  background:
+    linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,0)) ,
+    repeating-conic-gradient(from 45deg, rgba(255,255,255,.05) 0 25%, transparent 0 50%);
+  background-size: auto, 12px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 10px;          /* kleiner Innenabstand für SVGs ohne Rand */
+}
+
+.map-caption {
+  color: var(--muted);
+  font-size: 12px;
+}
