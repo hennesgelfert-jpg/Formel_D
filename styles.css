@@ -7,10 +7,10 @@
   --border: #2a2a30;
   --radius: 12px;
   --racing-green: #004225;
-  --castrol-green: #1B4E2E;
-  --shell-red: #E61E25;
-  --shell-yellow: #FFD100;
-  --marlboro-red: #D32F2F;
+  --castrol-green: #1b4e2e;
+  --shell-red: #e61e25;
+  --shell-yellow: #ffd100;
+  --marlboro-red: #d32f2f;
 }
 
 * {
@@ -21,16 +21,15 @@ html,
 body {
   margin: 0;
   padding: 0;
-  background: 
-    linear-gradient(
-      135deg,
-      #004225 0%,
-      #004225 30%,
-      rgba(0, 66, 37, 0.95) 50%,
-      rgba(0, 66, 37, 0.85) 75%,
-      rgba(255, 139, 61, 0.15) 95%,
-      rgba(255, 139, 61, 0.08) 100%
-    );
+  background: linear-gradient(
+    135deg,
+    #004225 0%,
+    #004225 30%,
+    rgba(0, 66, 37, 0.95) 50%,
+    rgba(0, 66, 37, 0.85) 75%,
+    rgba(255, 139, 61, 0.15) 95%,
+    rgba(255, 139, 61, 0.08) 100%
+  );
   background-attachment: fixed;
   min-height: 100vh;
   color: var(--fg);
@@ -74,7 +73,9 @@ h1 {
   width: 40px;
   height: 40px;
   filter: drop-shadow(0 2px 6px rgba(0, 66, 37, 0.2));
-  transition: transform 0.2s ease, filter 0.2s ease;
+  transition:
+    transform 0.2s ease,
+    filter 0.2s ease;
 }
 
 .sponsor-logo:hover {
@@ -107,7 +108,9 @@ select {
 
 select:hover {
   border-color: var(--accent);
-  box-shadow: 0 0 12px rgba(213, 31, 38, 0.15), 0 0 8px rgba(0, 66, 37, 0.1);
+  box-shadow:
+    0 0 12px rgba(213, 31, 38, 0.15),
+    0 0 8px rgba(0, 66, 37, 0.1);
 }
 
 select:focus {
@@ -143,7 +146,9 @@ select option {
 
 .card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35), 0 0 12px rgba(0, 66, 37, 0.15);
+  box-shadow:
+    0 10px 24px rgba(0, 0, 0, 0.35),
+    0 0 12px rgba(0, 66, 37, 0.15);
   border-color: var(--racing-green);
 }
 
