@@ -459,7 +459,7 @@ a.back:hover {
 
 /* Das Mini‑Map-Bild selbst (falls du die Klasse schon hast, kannst du sie nutzen) */
 .track-map {
-  width: 360px;
+  width: 420px;
   max-width: 100%;
   aspect-ratio: 16 / 10;
   object-fit: contain;
