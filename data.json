@@ -85,8 +85,8 @@
       "image": "/images/breisgau-sprintkurs.jpg",
       "description": "Der Breisgau Sprintkurs in Freiburg ist eine anspruchsvolle Strecke, die durch die malerische Landschaft des Schwarzwalds führt. Mit einer Mischung aus schnellen Geraden und technischen Kurven bietet der Kurs den Fahrern eine echte Herausforderung. Die engen Passagen erfordern präzises Handling, während die langen Geraden hohe Geschwindigkeiten ermöglichen. Der Kurs ist bekannt für seine abwechslungsreiche Topografie und die spektakulären Aussichten auf die umliegenden Weinberge und Wälder.",
 
-      "map_id": "freiburg-sk",
-      "map_image": "freibeurg-sk.png",
+      "map_id": "breisgau-sprintkurs-freiberg",
+      "map_image": "breisgau-sprintkurs.png",
 
       "winners_last3": [
         {
@@ -213,8 +213,8 @@
       "image": "/images/schleswig-holstein-küstenkurs.jpg",
       "description": "Der Schleswig Holstein Küstenkurs ist eine einzigartige Rennstrecke, die entlang der malerischen Küste von Schleswig-Holstein verläuft. Mit einer Länge von etwa 3,2 Kilometern bietet der Kurs eine spannende Mischung aus schnellen Geraden und technischen Kurven. Die Strecke ist bekannt für ihre atemberaubende Kulisse, die den Fahrern ein unvergessliches Rennerlebnis bietet. Der Schleswig Holstein Küstenkurs ist ein Highlight der Formel D – Continental Sprint Liga und zieht jedes Jahr zahlreiche Motorsportfans an.",
 
-      "map_id": "schleswig-holstein-kk",
-      "map_image": "schlswig-holstein-kk.png",
+      "map_id": "nordküsten-kurzstrecke-schleswig-holstein",
+      "map_image": "schleswig-holstein-küstenkurs.png",
 
       "winners_last3": [
         {
