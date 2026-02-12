@@ -529,7 +529,7 @@ ${JSON.stringify(t.seasons, null, 2)}
 
   // Markup: links großes Bild, rechts Titel + Rekord + Mini‑Map
   app.innerHTML = `
-    #← Zurück</a>
+    <a class="back" href="#/">← Zurück</a>
     <section class="hero">
       ${t.image}
       <div class="track-side">
