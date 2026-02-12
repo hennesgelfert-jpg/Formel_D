@@ -588,15 +588,13 @@ ${JSON.stringify(t.seasons, null, 2)}
     app.innerHTML = `
       <a class="back" href="#/">← Zurück</a>
       <section class="hero">
-        <img src="${t.image}" alt="${t.name}" onerror="this.src='https://picsum.photos/seed/${t.id}/800/450'">
+        <img src="${t.image}"alt="${t.name}" onerror="this.src='https://picsum.photos/seed/${t.id}/800/450'">
         <div class="track-side">
-          <h2 style="margin:0">${t.name}</h2>
-          ${record}
-          ${mapHTML}
         </div>
       </section>
 
       <section class="section">
+        ${record}
         <h3>Grand‑Prix‑Sieger der letzten 3 Saisons</h3>
         <ul class="winners">${winners}</ul>
       </section>
