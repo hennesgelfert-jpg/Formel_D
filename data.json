@@ -82,8 +82,8 @@
       "name": "Breisgrau Sprintkurs",
       "image": "/images/breisgau-sprintkurs.jpg",
 
-      "map_id": null,
-      "map_image": null,
+      "map_id": "freiburg-sk",
+      "map_image": "freibeurg-sk.png",
 
       "winners_last3": [
         {
@@ -206,8 +206,8 @@
       "name": "Schleswig Holstein Küstenkurs",
       "image": "/images/schleswig-holstein-küstenkurs.jpg",
 
-      "map_id": null,
-      "map_image": null,
+      "map_id": "schleswig-holstein-kk",
+      "map_image": "schlswig-holstein-kk.png",
 
       "winners_last3": [
         {
@@ -361,8 +361,8 @@
       "name": "Senftenberg Seerundkurs",
       "image": "/images/senftenberg-seerundkurs.jpg",
 
-      "map_id": null,
-      "map_image": null,
+      "map_id": "senftenberg",
+      "map_image": "senftenberg.png",
 
       "winners_last3": [
         {
