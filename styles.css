@@ -29,13 +29,242 @@ body {
   border-bottom: 1px solid var(--border);
   position: sticky;
   top: 0;
-  background: rgba(15, 17, 21, 0.9);
-  backdrop-filter: blur(6px);
+  background: rgba(15, 17, 21, 0.95);
+  backdrop-filter: blur(8px);
   z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
 }
 h1 {
   margin: 0;
   font-weight: 650;
+  flex: 1;
+}
+
+/* Select/Dropdown Styling */
+select {
+  appearance: none;
+  background: linear-gradient(
+    135deg,
+    rgba(45, 212, 191, 0.08),
+    rgba(45, 212, 191, 0.02)
+  );
+  border: 1px solid var(--border);
+  color: var(--fg);
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 180px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%232dd4bf' d='M1 4l5 4 5-4'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  padding-right: 36px;
+}
+
+select:hover {
+  border-color: var(--accent);
+  box-shadow: 0 0 12px rgba(45, 212, 191, 0.15);
+}
+
+select:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 16px rgba(45, 212, 191, 0.25);
+}
+
+select option {
+  background: var(--card);
+  color: var(--fg);
+  padding: 8px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 14px;
+  padding: 18px;
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  cursor: pointer;
+  transition:
+    transform 0.12s ease,
+    box-shadow 0.12s ease,
+    border-color 0.12s ease;
+}
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+  border-color: var(--accent);
+}
+.thumb {
+  aspect-ratio: 16/9;
+  background: #0b0d12;
+  display: block;
+  width: 100%;
+  object-fit: cover;
+}
+.card-body {
+  padding: 12px;
+}
+.card h2 {
+  margin: 0 0 6px;
+  font-size: 18px;
+}
+.card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+.small {
+  color: var(--muted);
+  font-size: 12px;
+}
+.breadcrumb {
+  padding: 18px;
+}
+.hero {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  padding: 0 18px 18px;
+}
+.hero img {
+  width: 360px;
+  max-width: 100%;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+.section {
+  padding: 0 18px 24px;
+}
+ul {
+  margin: 8px 0 0 18px;
+}
+a.back {
+  display: inline-block;
+  margin: 12px 18px;
+  color: var(--fg);
+  text-decoration: none;
+  border: 1px solid var(--border);
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+a.back:hover {
+  background: rgba(45, 212, 191, 0.1);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.record {
+  margin-top: 6px;
+  color: var(--muted);
+}
+
+/* Placements table styling */
+.placements {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(2, 6, 23, 0.6);
+}
+.placements thead {
+  background: linear-gradient(
+    90deg,
+    rgba(45, 212, 191, 0.06),
+    rgba(45, 212, 191, 0.02)
+  );
+}
+.placements th,
+.placements td {
+  padding: 10px 12px;
+  text-align: left;
+  font-size: 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+.placements th {
+  color: var(--muted);
+  font-weight: 700;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.placements tbody tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.01);
+}
+.placements tbody tr:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+.placements td:first-child {
+  width: 64px;
+  font-weight: 800;
+  color: var(--accent);
+}
+.placements td:nth-child(3) {
+  color: var(--muted);
+}
+
+.placements .driver {
+  font-weight: 600;
+}
+.placements .team {
+  color: var(--muted);
+  font-size: 13px;
+}
+@media (max-width: 640px) {
+  .hero {
+    flex-direction: column;
+    align-items: center;
+  }
+  .top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* —— Mini‑Map neben den Track‑Details —— */
+.track-side {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.track-map {
+  width: 360px; /* passt zur Breite der rechten Spalte im Hero */
+  max-width: 100%;
+  aspect-ratio: 16 / 10; /* etwas höher als Thumbnail */
+  object-fit: contain;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0)),
+    repeating-conic-gradient(
+      from 45deg,
+      rgba(255, 255, 255, 0.05) 0 25%,
+      transparent 0 50%
+    );
+  background-size:
+    auto,
+    12px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 10px; /* kleiner Innenabstand für SVGs ohne Rand */
+}
+
+.map-caption {
+  color: var(--muted);
+  font-size: 12px;
 }
 .grid {
   display: grid;
@@ -186,17 +415,23 @@ a.back:hover {
 }
 
 .track-map {
-  width: 360px;           /* passt zur Breite der rechten Spalte im Hero */
+  width: 360px; /* passt zur Breite der rechten Spalte im Hero */
   max-width: 100%;
-  aspect-ratio: 16 / 10;  /* etwas höher als Thumbnail */
+  aspect-ratio: 16 / 10; /* etwas höher als Thumbnail */
   object-fit: contain;
   background:
-    linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,0)) ,
-    repeating-conic-gradient(from 45deg, rgba(255,255,255,.05) 0 25%, transparent 0 50%);
-  background-size: auto, 12px 12px;
+    linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0)),
+    repeating-conic-gradient(
+      from 45deg,
+      rgba(255, 255, 255, 0.05) 0 25%,
+      transparent 0 50%
+    );
+  background-size:
+    auto,
+    12px 12px;
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 10px;          /* kleiner Innenabstand für SVGs ohne Rand */
+  padding: 10px; /* kleiner Innenabstand für SVGs ohne Rand */
 }
 
 .map-caption {
