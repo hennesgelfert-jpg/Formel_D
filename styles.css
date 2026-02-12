@@ -266,6 +266,31 @@ a.back:hover {
   color: var(--muted);
   font-size: 12px;
 }
+
+/* Track description/editor */
+.track-side .description {
+  color: var(--fg);
+  margin-top: 10px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.desc-editor textarea {
+  background: var(--card);
+  border: 1px solid var(--border);
+  color: var(--fg);
+  padding: 10px;
+  border-radius: 8px;
+}
+.desc-editor button {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--fg);
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.desc-editor button:hover { background: rgba(45,212,191,0.06); border-color: var(--accent); }
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
