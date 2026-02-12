@@ -531,7 +531,7 @@ ${JSON.stringify(t.seasons, null, 2)}
   app.innerHTML = `
     <a class="back" href="#/">← Zurück</a>
     <section class="hero">
-      ${t.image}
+      <img src="${t.image}" alt="${t.name}" onerror="this.src='https://picsum.photos/seed/${t.id}/800/450'">
       <div class="track-side">
         <h2 style="margin:0">${t.name}</h2>
         ${record}
