@@ -1,20 +1,38 @@
 :root {
-  --bg: #0f1115;
-  --fg: #e6e6e6;
-  --muted: #a8b3c2;
-  --accent: #2dd4bf;
-  --card: #171a22;
-  --border: #232938;
+  --bg: #0a0a0c;
+  --fg: #f0f0f2;
+  --muted: #9a9aa5;
+  --accent: #d51f26;
+  --card: #14141a;
+  --border: #2a2a30;
   --radius: 12px;
+  --racing-green: #004225;
+  --castrol-green: #1B4E2E;
+  --shell-red: #E61E25;
+  --shell-yellow: #FFD100;
+  --marlboro-red: #D32F2F;
 }
+
 * {
   box-sizing: border-box;
 }
+
 html,
 body {
   margin: 0;
   padding: 0;
-  background: var(--bg);
+  background: 
+    linear-gradient(
+      135deg,
+      #004225 0%,
+      #004225 30%,
+      rgba(0, 66, 37, 0.95) 50%,
+      rgba(0, 66, 37, 0.85) 75%,
+      rgba(255, 139, 61, 0.15) 95%,
+      rgba(255, 139, 61, 0.08) 100%
+    );
+  background-attachment: fixed;
+  min-height: 100vh;
   color: var(--fg);
   font-family:
     system-ui,
@@ -24,23 +42,44 @@ body {
     Arial,
     sans-serif;
 }
+
 .top {
   padding: 20px;
   border-bottom: 1px solid var(--border);
   position: sticky;
   top: 0;
-  background: rgba(15, 17, 21, 0.95);
+  background: rgba(10, 10, 12, 0.95);
   backdrop-filter: blur(8px);
   z-index: 10;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 24px;
+  box-shadow: 0 4px 16px rgba(0, 66, 37, 0.1);
 }
+
 h1 {
   margin: 0;
   font-weight: 650;
   flex: 1;
+}
+
+.sponsors {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.sponsor-logo {
+  width: 40px;
+  height: 40px;
+  filter: drop-shadow(0 2px 6px rgba(0, 66, 37, 0.2));
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.sponsor-logo:hover {
+  transform: scale(1.15) rotate(5deg);
+  filter: drop-shadow(0 4px 12px rgba(255, 139, 61, 0.4));
 }
 
 /* Select/Dropdown Styling */
@@ -48,8 +87,8 @@ select {
   appearance: none;
   background: linear-gradient(
     135deg,
-    rgba(45, 212, 191, 0.08),
-    rgba(45, 212, 191, 0.02)
+    rgba(213, 31, 38, 0.08),
+    rgba(213, 31, 38, 0.02)
   );
   border: 1px solid var(--border);
   color: var(--fg);
@@ -60,7 +99,7 @@ select {
   cursor: pointer;
   transition: all 0.2s ease;
   min-width: 180px;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%232dd4bf' d='M1 4l5 4 5-4'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23d51f26' d='M1 4l5 4 5-4'/%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-position: right 10px center;
   padding-right: 36px;
@@ -68,13 +107,13 @@ select {
 
 select:hover {
   border-color: var(--accent);
-  box-shadow: 0 0 12px rgba(45, 212, 191, 0.15);
+  box-shadow: 0 0 12px rgba(213, 31, 38, 0.15), 0 0 8px rgba(0, 66, 37, 0.1);
 }
 
 select:focus {
   outline: none;
   border-color: var(--accent);
-  box-shadow: 0 0 16px rgba(45, 212, 191, 0.25);
+  box-shadow: 0 0 16px rgba(213, 31, 38, 0.25);
 }
 
 select option {
@@ -89,6 +128,7 @@ select option {
   gap: 14px;
   padding: 18px;
 }
+
 .card {
   background: var(--card);
   border: 1px solid var(--border);
@@ -100,11 +140,13 @@ select option {
     box-shadow 0.12s ease,
     border-color 0.12s ease;
 }
+
 .card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
-  border-color: var(--accent);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35), 0 0 12px rgba(0, 66, 37, 0.15);
+  border-color: var(--racing-green);
 }
+
 .thumb {
   aspect-ratio: 16/9;
   background: #0b0d12;
@@ -112,43 +154,54 @@ select option {
   width: 100%;
   object-fit: cover;
 }
+
 .card-body {
   padding: 12px;
 }
+
 .card h2 {
   margin: 0 0 6px;
   font-size: 18px;
 }
+
 .card p {
   margin: 0;
   color: var(--muted);
   font-size: 13px;
 }
+
 .small {
   color: var(--muted);
   font-size: 12px;
 }
+
 .breadcrumb {
   padding: 18px;
 }
+
 .hero {
   display: flex;
   gap: 18px;
   align-items: flex-start;
   padding: 0 18px 18px;
 }
+
 .hero img {
   width: 360px;
   max-width: 100%;
   border-radius: var(--radius);
   border: 1px solid var(--border);
+  box-shadow: 0 8px 24px rgba(0, 66, 37, 0.15);
 }
+
 .section {
   padding: 0 18px 24px;
 }
+
 ul {
   margin: 8px 0 0 18px;
 }
+
 a.back {
   display: inline-block;
   margin: 12px 18px;
@@ -161,11 +214,13 @@ a.back {
   font-weight: 500;
   transition: all 0.2s ease;
 }
+
 a.back:hover {
-  background: rgba(45, 212, 191, 0.1);
-  border-color: var(--accent);
-  color: var(--accent);
+  background: rgba(0, 66, 37, 0.12);
+  border-color: var(--racing-green);
+  color: var(--racing-green);
 }
+
 .record {
   margin-top: 6px;
   color: var(--muted);
@@ -181,13 +236,16 @@ a.back:hover {
   overflow: hidden;
   box-shadow: 0 6px 18px rgba(2, 6, 23, 0.6);
 }
+
 .placements thead {
   background: linear-gradient(
     90deg,
-    rgba(45, 212, 191, 0.06),
-    rgba(45, 212, 191, 0.02)
+    rgba(0, 66, 37, 0.08),
+    rgba(27, 78, 46, 0.05)
   );
+  border-top: 2px solid rgba(0, 66, 37, 0.4);
 }
+
 .placements th,
 .placements td {
   padding: 10px 12px;
@@ -195,6 +253,7 @@ a.back:hover {
   font-size: 14px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.03);
 }
+
 .placements th {
   color: var(--muted);
   font-weight: 700;
@@ -202,17 +261,21 @@ a.back:hover {
   text-transform: uppercase;
   letter-spacing: 0.05em;
 }
+
 .placements tbody tr:nth-child(even) {
   background: rgba(255, 255, 255, 0.01);
 }
+
 .placements tbody tr:hover {
-  background: rgba(255, 255, 255, 0.03);
+  background: rgba(0, 66, 37, 0.08);
 }
+
 .placements td:first-child {
   width: 64px;
   font-weight: 800;
   color: var(--accent);
 }
+
 .placements td:nth-child(3) {
   color: var(--muted);
 }
@@ -220,10 +283,12 @@ a.back:hover {
 .placements .driver {
   font-weight: 600;
 }
+
 .placements .team {
   color: var(--muted);
   font-size: 13px;
 }
+
 @media (max-width: 640px) {
   .hero {
     flex-direction: column;
@@ -235,7 +300,7 @@ a.back:hover {
   }
 }
 
-/* —— Mini‑Map neben den Track‑Details —— */
+/* Mini-Map neben den Track-Details */
 .track-side {
   display: flex;
   flex-direction: column;
@@ -243,23 +308,24 @@ a.back:hover {
 }
 
 .track-map {
-  width: 360px; /* passt zur Breite der rechten Spalte im Hero */
+  width: 420px;
   max-width: 100%;
-  aspect-ratio: 16 / 10; /* etwas höher als Thumbnail */
+  aspect-ratio: 16 / 10;
   object-fit: contain;
   background:
     linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0)),
     repeating-conic-gradient(
       from 45deg,
-      rgba(255, 255, 255, 0.05) 0 25%,
+      rgba(0, 66, 37, 0.08) 0 25%,
       transparent 0 50%
     );
   background-size:
     auto,
     12px 12px;
-  border: 1px solid var(--border);
+  border: 2px solid var(--racing-green);
   border-radius: var(--radius);
-  padding: 10px; /* kleiner Innenabstand für SVGs ohne Rand */
+  padding: 10px;
+  box-shadow: 0 0 16px rgba(0, 66, 37, 0.12);
 }
 
 .map-caption {
@@ -274,6 +340,7 @@ a.back:hover {
   line-height: 1.5;
   color: var(--muted);
 }
+
 .desc-editor textarea {
   background: var(--card);
   border: 1px solid var(--border);
@@ -281,6 +348,7 @@ a.back:hover {
   padding: 10px;
   border-radius: 8px;
 }
+
 .desc-editor button {
   background: transparent;
   border: 1px solid var(--border);
@@ -289,226 +357,33 @@ a.back:hover {
   border-radius: 8px;
   cursor: pointer;
   margin-right: 6px;
+  transition: all 0.2s ease;
 }
+
 .desc-editor button:hover {
-  background: rgba(45, 212, 191, 0.06);
-  border-color: var(--accent);
-}
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  gap: 14px;
-  padding: 18px;
-}
-.card {
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  overflow: hidden;
-  cursor: pointer;
-  transition:
-    transform 0.12s ease,
-    box-shadow 0.12s ease;
-}
-.card:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
-}
-.thumb {
-  aspect-ratio: 16/9;
-  background: #0b0d12;
-  display: block;
-  width: 100%;
-  object-fit: cover;
-}
-.card-body {
-  padding: 12px;
-}
-.card h2 {
-  margin: 0 0 6px;
-  font-size: 18px;
-}
-.card p {
-  margin: 0;
-  color: var(--muted);
-  font-size: 13px;
-}
-.small {
-  color: var(--muted);
-  font-size: 12px;
-}
-.breadcrumb {
-  padding: 18px;
-}
-.hero {
-  display: flex;
-  gap: 18px;
-  align-items: flex-start;
-  padding: 0 18px 18px;
-}
-.hero img {
-  width: 360px;
-  max-width: 100%;
-  border-radius: var(--radius);
-  border: 1px solid var(--border);
-}
-.section {
-  padding: 0 18px 24px;
-}
-ul {
-  margin: 8px 0 0 18px;
-}
-a.back {
-  display: inline-block;
-  margin: 12px 18px;
-  color: var(--fg);
-  text-decoration: none;
-  border: 1px solid var(--border);
-  padding: 6px 10px;
-  border-radius: 8px;
-}
-a.back:hover {
-  background: rgba(96, 165, 250, 0.08);
-}
-.record {
-  margin-top: 6px;
-  color: var(--muted);
+  background: rgba(0, 66, 37, 0.1);
+  border-color: var(--racing-green);
+  color: var(--racing-green);
 }
 
-/* Placements table styling */
-.placements {
-  width: 100%;
-  border-collapse: collapse;
-  margin-top: 12px;
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent);
-  border-radius: 10px;
-  overflow: hidden;
-  box-shadow: 0 6px 18px rgba(2, 6, 23, 0.6);
-}
-.placements thead {
-  background: linear-gradient(
-    90deg,
-    rgba(45, 212, 191, 0.06),
-    rgba(45, 212, 191, 0.02)
-  );
-}
-.placements th,
-.placements td {
-  padding: 10px 12px;
-  text-align: left;
-  font-size: 14px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
-}
-.placements th {
-  color: var(--muted);
-  font-weight: 700;
-  font-size: 12px;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-}
-.placements tbody tr:nth-child(even) {
-  background: rgba(255, 255, 255, 0.01);
-}
-.placements tbody tr:hover {
-  background: rgba(255, 255, 255, 0.03);
-}
-.placements td:first-child {
-  width: 64px;
-  font-weight: 800;
-  color: var(--accent);
-}
-.placements td:nth-child(3) {
-  color: var(--muted);
-}
-
-.placements .driver {
-  font-weight: 600;
-}
-.placements .team {
-  color: var(--muted);
-  font-size: 13px;
-}
-@media (max-width: 640px) {
-  .hero {
-    flex-direction: column;
-    align-items: center;
-  }
-}
-
-/* —— Mini‑Map neben den Track‑Details —— */
-.track-side {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.track-map {
-  width: 360px; /* passt zur Breite der rechten Spalte im Hero */
-  max-width: 100%;
-  aspect-ratio: 16 / 10; /* etwas höher als Thumbnail */
-  object-fit: contain;
-  background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0)),
-    repeating-conic-gradient(
-      from 45deg,
-      rgba(255, 255, 255, 0.05) 0 25%,
-      transparent 0 50%
-    );
-  background-size:
-    auto,
-    12px 12px;
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 10px; /* kleiner Innenabstand für SVGs ohne Rand */
-}
-
-.map-caption {
-  color: var(--muted);
-  font-size: 12px;
-}
-
-/* Zweispalter: links Sieger, MITTE = Mini‑Map, rechts „Luft“ */
+/* Zweispalter: links Sieger, Mitte = Mini-Map */
 .track-bottom {
   display: grid;
-  grid-template-columns: 1fr auto 1fr; /* Mitte ist die Map */
+  grid-template-columns: 1fr auto 1fr;
   gap: 18px;
   align-items: start;
 }
 
-/* Links bleibt links … */
 .track-bottom .col-left {
   grid-column: 1;
 }
 
-/* … und wir setzen die Map in die MITTLERE Spur */
 .track-bottom .col-right {
-  grid-column: 2; /* mitte */
+  grid-column: 2;
   display: flex;
-  justify-content: center; /* in der Mittel-Spalte zentrieren */
+  justify-content: center;
 }
 
-/* Das Mini‑Map-Bild selbst (falls du die Klasse schon hast, kannst du sie nutzen) */
-.track-map {
-  width: 420px;
-  max-width: 100%;
-  aspect-ratio: 16 / 10;
-  object-fit: contain;
-  background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0)),
-    repeating-conic-gradient(
-      from 45deg,
-      rgba(255, 255, 255, 0.05) 0 25%,
-      transparent 0 50%
-    );
-  background-size:
-    auto,
-    12px 12px;
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 10px; /* etwas Luft für SVGs ohne Rand */
-}
-
-/* Responsiv: auf schmalen Screens Map unter die Siegerliste schieben */
 @media (max-width: 900px) {
   .track-bottom {
     grid-template-columns: 1fr;
