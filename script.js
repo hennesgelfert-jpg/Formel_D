@@ -599,14 +599,16 @@ ${JSON.stringify(t.seasons, null, 2)}
           <div class="track-info">
             <p class="description">${t.description || ""}</p>
           </div>
-          ${!t.description && fictionalIds.includes(t.id)
-            ? `
+          ${
+            !t.description && fictionalIds.includes(t.id)
+              ? `
             <div class="desc-editor">
               <textarea id="desc-input" placeholder="Beschreibung hier einfügen..." rows="6" style="width:100%"></textarea>
               <div style="margin-top:8px"><button id="desc-save">Speichern</button> <button id="desc-export">Export</button></div>
             </div>
             `
-            : ``}
+              : ``
+          }
         </div>
       </section>
 
@@ -648,7 +650,9 @@ ${JSON.stringify(t.seasons, null, 2)}
       });
       exportBtn.addEventListener("click", () => {
         const payload = { id: t.id, description: descTextarea.value.trim() };
-        const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+        const blob = new Blob([JSON.stringify(payload, null, 2)], {
+          type: "application/json",
+        });
         const url = URL.createObjectURL(blob);
         const a = document.createElement("a");
         a.href = url;
