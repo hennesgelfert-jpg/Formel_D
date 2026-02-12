@@ -21,7 +21,7 @@
       "image": "/images/bilster-berg.jpg",
 
       "map_id": "bilster-berg",
-      "map_image": "maps/bister-berg.png",
+      "map_image": "/maps/bilster-berg.png",
 
       "winners_last3": [
         {
@@ -52,7 +52,7 @@
       "image": "/images/stadtkurs-konstanz.jpg",
 
       "map_id": "konstanz",
-      "map_image": "maps/konstanz.png",
+      "map_image": "/maps/konstanz.png",
 
       "winners_last3": [
         {
@@ -83,7 +83,7 @@
       "image": "/images/breisgau-sprintkurs.jpg",
 
       "map_id": "breisgau-sprint",
-      "map_image": "maps/breisgau-sprint.png",
+      "map_image": "/maps/breisgau-sprint.png",
 
       "winners_last3": [
         {
@@ -114,7 +114,7 @@
       "image": "/images/hockenheimring-kurzlayout.jpg",
 
       "map_id": "hockenheim-kurz",
-      "map_image": "maps/hockenheim-kurz.png",
+      "map_image": "/maps/hockenheim-kurz.png",
 
       "winners_last3": [
         {
@@ -145,7 +145,7 @@
       "image": "/images/lausitzring.jpg",
 
       "map_id": "lausitzring",
-      "map_image": "maps/lausitzring.png",
+      "map_image": "/maps/lausitzring.png",
 
       "winners_last3": [
         {
@@ -176,7 +176,7 @@
       "image": "/images/motorsport-arena-oschersleben.jpg",
 
       "map_id": "oschersleben",
-      "map_image": "maps/oschersleben.png",
+      "map_image": "/maps/oschersleben.png",
 
       "winners_last3": [
         {
@@ -207,7 +207,7 @@
       "image": "/images/schleswig-holstein-küstenkurs.jpg",
 
       "map_id": "nordkuesten-kurz",
-      "map_image": "maps/nordkuesten-kurz.png",
+      "map_image": "/maps/nordkuesten-kurz.png",
 
       "winners_last3": [
         {
@@ -238,7 +238,7 @@
       "image": "/images/norisring-nürnberg-stadtkurs.jpg",
 
       "map_id": "norisring-nuernberg",
-      "map_image": "maps/norisring-nuernberg.png",
+      "map_image": "/maps/norisring-nuernberg.png",
 
       "winners_last3": [
         {
@@ -269,7 +269,7 @@
       "image": "/images/nürburgring-verkürzt.jpg",
 
       "map_id": "nuerburgring-verkuerzt",
-      "map_image": "maps/nuerburgring-verkuerzt.png",
+      "map_image": "/maps/nuerburgring-verkuerzt.png",
 
       "winners_last3": [
         {
@@ -300,7 +300,7 @@
       "image": "/images/Sachsenring.jpg",
 
       "map_id": "sachsenring",
-      "map_image": "maps/sachsenring.png",
+      "map_image": "/maps/sachsenring.png",
 
       "winners_last3": [
         {
@@ -331,7 +331,7 @@
       "image": "/images/schleizer-dreieck.jpg",
 
       "map_id": "schleizer-dreieck",
-      "map_image": "maps/schleizer-dreieck.png",
+      "map_image": "/maps/schleizer-dreieck.png",
 
       "winners_last3": [
         {
@@ -362,7 +362,7 @@
       "image": "/images/senftenberg-seerundkurs.jpg",
 
       "map_id": "senftenberg-see",
-      "map_image": "maps/senftenberg-see.png",
+      "map_image": "/maps/senftenberg-see.png",
 
       "winners_last3": [
         {
@@ -393,7 +393,7 @@
       "image": "/images/tempelhofkurs-berlin.jpg",
 
       "map_id": "tempelhofer-feld-berlin",
-      "map_image": "maps/tempelhofer-feld-berlin.png",
+      "map_image": "/maps/tempelhofer-feld-berlin.png",
 
       "winners_last3": [
         {
