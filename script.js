@@ -396,7 +396,7 @@ function renderTrack(id) {
     (t.winners_last3 || [])
       .map(
         (w) =>
-          `<li><strong>${w.season}:</strong> ${w.driver}${w.team ? ` <em>${w.team}</em>` : ""}</li>`
+          `<li><strong>${w.season}:</strong> ${w.driver}${w.team ? ` <em>${w.team}</em>` : ""}</li>`,
       )
       .join("") || "<li>Keine Daten</li>";
 
@@ -410,7 +410,7 @@ function renderTrack(id) {
     selectedYear || (DATA.seasons && DATA.seasons[0] && DATA.seasons[0].year);
 
   console.debug(
-    `renderTrack: ${t.id} - available seasons: ${t.seasons ? Object.keys(t.seasons).join(",") : "<none>"} - requested year: ${year}`
+    `renderTrack: ${t.id} - available seasons: ${t.seasons ? Object.keys(t.seasons).join(",") : "<none>"} - requested year: ${year}`,
   );
 
   const seasonPlacements = (t.seasons && t.seasons[year]) || [];
@@ -475,8 +475,8 @@ function renderTrack(id) {
         pos: p.pos,
         driver: driver,
         team: team,
-        duration: (times.duration || p.duration || ""),
-        fastest: (times.fastest || p.fastest || ""),
+        duration: times.duration || p.duration || "",
+        fastest: times.fastest || p.fastest || "",
       });
     }
     return out.map((r, i) => ({ pos: i + 1, ...r }));
@@ -502,15 +502,19 @@ function renderTrack(id) {
                     <td class="team">${p.team}</td>
                     <td class="duration">${p.duration || ""}</td>
                     <td class="fastest">${p.fastest || ""}</td>
-                  </tr>`
+                  </tr>`,
              )
              .join("")}
          </tbody>
        </table>`
     : `<p>Keine Platzierungsdaten für Saison ${year} vorhanden.</p>`;
 
-  // 🔥 NEU: Mini‑Map (map_image > map_id)
-  const mapSrc = t.map_image ? t.map_image : (t.map_id ? `maps/${t.map_id}.png` : null);
+  // Mini‑Map (map_image > map_id)
+  const mapSrc = t.map_image
+    ? t.map_image
+    : t.map_id
+      ? `maps/${t.map_id}.png`
+      : null;
   const mapHTML = mapSrc
     ? ` <img class="track-map" src="${mapSrc}" alt="Streckenkarte 
   ${t.name}" onerror="this.style.display='none'">
