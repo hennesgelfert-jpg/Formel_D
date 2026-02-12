@@ -572,7 +572,6 @@ function renderTrack(id) {
     const mapHTML = mapSrc
       ? `<img class="track-map" src="${mapSrc}" alt="Streckenkarte ${t.name}" onerror="console.warn('Map image failed to load: ' + this.src)">`
       : "";
-        
 
     const debugMode = location.search.includes("debug=1");
     const debugHtml = debugMode
