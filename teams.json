@@ -9,7 +9,6 @@
     { "id": "porsche-motorsport",        "name": "Porsche Motorsport",         "logo": "logos/porsche-motorsport.png" },
     { "id": "liqui-moly-motorsport",     "name": "Liqui Moly Motorsport",      "logo": "logos/liqui-moly-motorsport.png" },
     { "id": "dhl-racing",                "name": "DHL Racing",                  "logo": "logos/dhl-racing.png" },
-    { "id": "sap-vw-motorsport",         "name": "SAP VW Motorsport",          "logo": "logos/sap-vw-motorsport.png" },
     { "id": "aral-mini-racing",          "name": "Aral-Mini Racing",           "logo": "logos/aral-mini-racing.png" }
   ]
 }
