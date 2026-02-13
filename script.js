@@ -408,16 +408,16 @@ function extractTimesFromEntry(entry) {
 }
 
 // === Teams Loader (3.1) — direkt unterhalb von extractTimesFromEntry(...) einfügen ===
-const TEAMS_URL = 'teams.json';
+const TEAMS_URL = "teams.json";
 let TEAMS = null;
 async function getTeams() {
   if (TEAMS) return TEAMS;
   const res = await fetch(TEAMS_URL);
-  if (!res.ok) throw new Error('Konnte teams.json nicht laden');
+  if (!res.ok) throw new Error("Konnte teams.json nicht laden");
   TEAMS = await res.json();
   return TEAMS;
 }
-``
+``;
 
 function trackCard(t) {
   const last = t.winners_last3?.[0];
@@ -434,9 +434,11 @@ function renderGallery() {
 
 async function renderTeams() {
   const data = await getTeams();
-  document.getElementById('title').textContent = 'Teams';
+  document.getElementById("title").textContent = "Teams";
 
-  const cards = (data.teams || []).map(t => `
+  const cards = (data.teams || [])
+    .map(
+      (t) => `
     <article class="card team-card">
       <div class="team-card-body">
         <img class="team-logo"
@@ -446,7 +448,9 @@ async function renderTeams() {
         <h2>${t.name}</h2>
       </div>
     </article>
-  `).join('');
+  `,
+    )
+    .join("");
 
   app.innerHTML = `<section class="grid">${cards}</section>`;
 }
@@ -712,8 +716,9 @@ function route() {
     return renderTrack(trackId);
   }
 
-  if (hash === '/teams') { renderTeams(); return;
-
+  if (hash === "/teams") {
+    renderTeams();
+    return;
   }
   renderGallery();
 }
@@ -776,4 +781,16 @@ init().catch((err) => {
 });
 document.getElementById("Saison").addEventListener("change", function () {
   console.log(this.value);
+});
+const tabs = document.querySelectorAll(".tabs > a");
+console.log("Found tabs: ", tabs);
+var currentTab = tabs[0];
+tabs.forEach((tab) => {
+  tab.addEventListener("click", (e) => {
+    e.preventDefault();
+    console.log("Tab clicked:", e.target.textContent);
+    currentTab?.classList.remove("active");
+    currentTab = e.target;
+    currentTab.classList.add("active");
+  });
 });

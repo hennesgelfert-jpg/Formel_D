@@ -1,4 +1,4 @@
-<!doctype html>
+<!-- <!doctype html>
 <html lang="de">
   <head>
     <meta charset="utf-8" />
@@ -22,14 +22,14 @@
       </header>
 
         <div class="sponsors">
-          <!-- Shell Logo -->
+          
           <svg viewBox="0 0 140 120" class="sponsor-logo" title="Shell">
-            <!-- Red base pentagon -->
+            
             <polygon
               points="70,15 120,45 110,105 30,105 20,45"
               fill="#C41E3A"
             />
-            <!-- Yellow shell shape with lines -->
+            
             <g fill="#FFD100">
               <path d="M 70 35 L 85 45 L 85 90 L 70 100 L 55 90 L 55 45 Z" />
               <line
@@ -67,12 +67,12 @@
             </g>
           </svg>
 
-          <!-- Marlboro Logo -->
+          
           <svg viewBox="0 0 160 100" class="sponsor-logo" title="Marlboro">
             <rect x="10" y="15" width="140" height="70" rx="4" fill="#C41E3A" />
-            <!-- White roof/house shape -->
+            
             <polygon points="10,50 80,20 150,50" fill="white" />
-            <!-- Black text -->
+            
             <text
               x="80"
               y="72"
@@ -86,9 +86,9 @@
             </text>
           </svg>
 
-          <!-- TAG Heuer Logo -->
+          
           <svg viewBox="0 0 160 120" class="sponsor-logo" title="TAG Heuer">
-            <!-- Green top rectangle -->
+            
             <rect x="15" y="15" width="130" height="45" rx="3" fill="#008040" />
             <text
               x="80"
@@ -101,7 +101,7 @@
             >
               TAG
             </text>
-            <!-- Red shield bottom -->
+            
             <path
               d="M 20 65 L 140 65 L 140 80 Q 80 105 80 105 Q 80 105 20 80 Z"
               fill="#C41E3A"
@@ -119,11 +119,11 @@
             </text>
           </svg>
 
-          <!-- Castrol Logo -->
+          
           <svg viewBox="0 0 160 100" class="sponsor-logo" title="Castrol">
-            <!-- Green circle -->
+            
             <circle cx="45" cy="50" r="35" fill="#008040" />
-            <!-- Red wave/arc inside -->
+           
             <path
               d="M 30 50 Q 45 35 60 50"
               fill="none"
@@ -138,7 +138,7 @@
               stroke-width="4"
               stroke-linecap="round"
             />
-            <!-- Red text -->
+            
             <text
               x="100"
               y="62"
@@ -153,6 +153,254 @@
         </div>
       </div>
       <nav class="tabs" style="margin-top: 8px"></nav>
+    </header>
+
+    <main id="app"></main>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html> -->
+
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Formel D – Strecken</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="top">
+      <select name="" id="Saison">
+        <option value="season1">Saison 1</option>
+        <option value="season2">Saison 2</option>
+        <option value="season3">Saison 3</option>
+      </select>
+
+      <div class="title-and-tabs">
+        <h1 id="title">Strecken</h1>
+        <nav class="tabs">
+          <a href="#/" class="tab active">Strecken</a>
+          <a href="#/teams" class="tab">Teams</a>
+        </nav>
+      </div>
+
+      <div class="sponsors">
+        <!-- Shell Logo - Improved authentic version -->
+        <svg viewBox="0 0 100 100" class="sponsor-logo" title="Shell">
+          <defs>
+            <radialGradient id="shellGradient" cx="50%" cy="30%">
+              <stop offset="0%" style="stop-color: #ffe500; stop-opacity: 1" />
+              <stop
+                offset="100%"
+                style="stop-color: #fccd00; stop-opacity: 1"
+              />
+            </radialGradient>
+          </defs>
+          <!-- Outer red shell shape -->
+          <path
+            d="M50 10 L85 30 L85 70 Q85 85 70 90 L30 90 Q15 85 15 70 L15 30 Z"
+            fill="#DD1D21"
+          />
+          <!-- Inner yellow pecten shell -->
+          <g fill="url(#shellGradient)">
+            <path
+              d="M50 25 L70 35 L70 75 Q70 80 65 82 L35 82 Q30 80 30 75 L30 35 Z"
+            />
+            <!-- Shell ridges -->
+            <line
+              x1="38"
+              y1="40"
+              x2="38"
+              y2="78"
+              stroke="#DD1D21"
+              stroke-width="2.5"
+            />
+            <line
+              x1="44"
+              y1="38"
+              x2="44"
+              y2="79"
+              stroke="#DD1D21"
+              stroke-width="2.5"
+            />
+            <line
+              x1="50"
+              y1="36"
+              x2="50"
+              y2="80"
+              stroke="#DD1D21"
+              stroke-width="2.5"
+            />
+            <line
+              x1="56"
+              y1="38"
+              x2="56"
+              y2="79"
+              stroke="#DD1D21"
+              stroke-width="2.5"
+            />
+            <line
+              x1="62"
+              y1="40"
+              x2="62"
+              y2="78"
+              stroke="#DD1D21"
+              stroke-width="2.5"
+            />
+          </g>
+        </svg>
+
+        <!-- Marlboro Logo - Improved authentic version -->
+        <svg viewBox="0 0 140 100" class="sponsor-logo" title="Marlboro">
+          <defs>
+            <linearGradient id="marlboroRed" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" style="stop-color: #c8102e; stop-opacity: 1" />
+              <stop
+                offset="100%"
+                style="stop-color: #9d0a27; stop-opacity: 1"
+              />
+            </linearGradient>
+          </defs>
+          <!-- Red background -->
+          <rect
+            x="5"
+            y="15"
+            width="130"
+            height="70"
+            rx="3"
+            fill="url(#marlboroRed)"
+          />
+          <!-- White chevron/roof -->
+          <path d="M5 52 L70 22 L135 52 L135 45 L70 15 L5 45 Z" fill="white" />
+          <!-- Brand text -->
+          <text
+            x="70"
+            y="72"
+            font-family="'Arial Black', Arial, sans-serif"
+            font-size="26"
+            font-weight="900"
+            text-anchor="middle"
+            fill="white"
+            letter-spacing="1"
+          >
+            Marlboro
+          </text>
+        </svg>
+
+        <!-- TAG Heuer Logo - Improved authentic version -->
+        <svg viewBox="0 0 140 100" class="sponsor-logo" title="TAG Heuer">
+          <defs>
+            <linearGradient id="tagGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" style="stop-color: #005a31; stop-opacity: 1" />
+              <stop
+                offset="100%"
+                style="stop-color: #007540; stop-opacity: 1"
+              />
+            </linearGradient>
+            <linearGradient id="tagRed" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" style="stop-color: #c8102e; stop-opacity: 1" />
+              <stop
+                offset="100%"
+                style="stop-color: #9d0a27; stop-opacity: 1"
+              />
+            </linearGradient>
+          </defs>
+          <!-- Green top bar -->
+          <rect
+            x="10"
+            y="15"
+            width="120"
+            height="35"
+            rx="2"
+            fill="url(#tagGreen)"
+          />
+          <text
+            x="70"
+            y="42"
+            font-family="'Arial Black', Arial, sans-serif"
+            font-size="22"
+            font-weight="900"
+            text-anchor="middle"
+            fill="white"
+            letter-spacing="2"
+          >
+            TAG
+          </text>
+          <!-- Red shield -->
+          <path
+            d="M15 55 L125 55 L125 72 Q70 92 70 92 Q15 72 15 72 Z"
+            fill="url(#tagRed)"
+          />
+          <text
+            x="70"
+            y="77"
+            font-family="'Arial', sans-serif"
+            font-size="18"
+            font-weight="700"
+            text-anchor="middle"
+            fill="white"
+            letter-spacing="3"
+          >
+            HEUER
+          </text>
+        </svg>
+
+        <!-- Castrol Logo - Improved authentic version -->
+        <svg
+          viewBox="0 0 200 100"
+          class="sponsor-logo sponsor-logo-wide"
+          title="Castrol"
+        >
+          <defs>
+            <radialGradient id="castrolGreen" cx="40%" cy="40%">
+              <stop offset="0%" style="stop-color: #00a651; stop-opacity: 1" />
+              <stop
+                offset="100%"
+                style="stop-color: #007a3d; stop-opacity: 1"
+              />
+            </radialGradient>
+            <linearGradient id="castrolWave" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" style="stop-color: #e31e24; stop-opacity: 1" />
+              <stop offset="50%" style="stop-color: #c8102e; stop-opacity: 1" />
+              <stop
+                offset="100%"
+                style="stop-color: #e31e24; stop-opacity: 1"
+              />
+            </linearGradient>
+          </defs>
+          <!-- Green circle -->
+          <circle cx="50" cy="50" r="38" fill="url(#castrolGreen)" />
+          <!-- Red wave pattern -->
+          <path
+            d="M25 50 Q37.5 38 50 50 T75 50"
+            fill="none"
+            stroke="url(#castrolWave)"
+            stroke-width="7"
+            stroke-linecap="round"
+          />
+          <path
+            d="M25 50 Q37.5 62 50 50 T75 50"
+            fill="none"
+            stroke="url(#castrolWave)"
+            stroke-width="5"
+            stroke-linecap="round"
+            opacity="0.8"
+          />
+          <!-- Red text with shadow -->
+          <text
+            x="115"
+            y="62"
+            font-family="'Arial Black', Arial, sans-serif"
+            font-size="38"
+            font-weight="900"
+            fill="#E31E24"
+            letter-spacing="-1"
+          >
+            Castrol
+          </text>
+        </svg>
+      </div>
     </header>
 
     <main id="app"></main>
