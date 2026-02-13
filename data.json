@@ -51,10 +51,10 @@
       "id": "bodensee-ring-konstanz-stadtkurs",
       "name": "Stadtkurs Konstanz",
       "image": "/images/stadtkurs-konstanz.jpg",
-      "description": "Der Stadtkurs Konstanz am Bodensee ist eine einzigartige Rennstrecke, die durch die malerische Altstadt von Konstanz führt. Mit einer Länge von etwa 2,8 Kilometern bietet der Kurs eine spannende Mischung aus engen Kurven, schnellen Geraden und spektakulären Passagen entlang des Bodensees. Die Strecke ist bekannt für ihre anspruchsvollen Kurvenkombinationen und die atemberaubende Kulisse, die den Fahrern ein unvergessliches Rennerlebnis bietet. Der Stadtkurs Konstanz ist ein Highlight der Formel D – Continental Sprint Liga und zieht jedes Jahr zahlreiche Motorsportfans an.",
+      "description": "Der Stadtkurs in Konstanz ist der längste City‑Track des Kalenders – ein schneller Seeufer‑Loop mit langen Geraden und winkligen Altstadt‑Passagen. Ein besonderes Highlight: Für ein kurzes Stück führt die Strecke über die Grenze nach Kreuzlingen und damit auf Schweizer Boden, bevor sie zurück nach Deutschland schneidet. Die beiden DRS‑Zonen entlang der Ufergeraden und auf dem Südbogen sorgen für Überholchancen trotz enger Leitplanken.Setup‑Kompromiss zwischen Topspeed am Seerhein und Traktion in den 90‑Grad‑Ecken der Innenstadt.",
 
-      "map_id": null,
-      "map_image": null,
+      "map_id": "stadtkurs-konstanz",
+      "map_image": "stadtkurs-konstanz.png",
 
       "winners_last3": [
         {
