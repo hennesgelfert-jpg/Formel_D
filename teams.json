@@ -1,0 +1,15 @@
+{
+  "teams": [
+    { "id": "audi-wd40-racing",          "name": "Audi WD-40 Racing",          "logo": "logos/audi-wd40-racing.png" },
+    { "id": "audi-redline-racing",       "name": "Audi Redline Racing",        "logo": "logos/audi-redline-racing.png" },
+    { "id": "adac-racing-team",          "name": "ADAC Racing Team",           "logo": "logos/adac-racing-team.png" },
+    { "id": "dekra-bmw-motorsport",      "name": "DEKRA BMW Motorsport",       "logo": "logos/dekra-bmw-motorsport.png" },
+    { "id": "opel-performance-motorsport","name": "Opel Performance Motorsport","logo": "logos/opel-performance-motorsport.png" },
+    { "id": "mercedes-amg-petronas",     "name": "Mercedes-AMG Petronas",      "logo": "logos/mercedes-amg-petronas.png" },
+    { "id": "porsche-motorsport",        "name": "Porsche Motorsport",         "logo": "logos/porsche-motorsport.png" },
+    { "id": "liqui-moly-motorsport",     "name": "Liqui Moly Motorsport",      "logo": "logos/liqui-moly-motorsport.png" },
+    { "id": "dhl-racing",                "name": "DHL Racing",                  "logo": "logos/dhl-racing.png" },
+    { "id": "sap-vw-motorsport",         "name": "SAP VW Motorsport",          "logo": "logos/sap-vw-motorsport.png" },
+    { "id": "aral-mini-racing",          "name": "Aral-Mini Racing",           "logo": "logos/aral-mini-racing.png" }
+  ]
+}

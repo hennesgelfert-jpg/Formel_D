@@ -407,6 +407,18 @@ function extractTimesFromEntry(entry) {
   return { duration, fastest };
 }
 
+// === Teams Loader (3.1) — direkt unterhalb von extractTimesFromEntry(...) einfügen ===
+const TEAMS_URL = 'teams.json';
+let TEAMS = null;
+async function getTeams() {
+  if (TEAMS) return TEAMS;
+  const res = await fetch(TEAMS_URL);
+  if (!res.ok) throw new Error('Konnte teams.json nicht laden');
+  TEAMS = await res.json();
+  return TEAMS;
+}
+``
+
 function trackCard(t) {
   const last = t.winners_last3?.[0];
   const lastTxt = last ? `${last.driver} (${last.season})` : "–";
@@ -417,6 +429,25 @@ function trackCard(t) {
 function renderGallery() {
   document.getElementById("title").textContent = "Strecken";
   const cards = DATA.tracks.map(trackCard).join("");
+  app.innerHTML = `<section class="grid">${cards}</section>`;
+}
+
+async function renderTeams() {
+  const data = await getTeams();
+  document.getElementById('title').textContent = 'Teams';
+
+  const cards = (data.teams || []).map(t => `
+    <article class="card team-card">
+      <div class="team-card-body">
+        <img class="team-logo"
+             src="${t.logo}"
+             alt="${t.name}"
+             onerror="this.src='https://picsum.photos/seed/${t.id}/160/160'">
+        <h2>${t.name}</h2>
+      </div>
+    </article>
+  `).join('');
+
   app.innerHTML = `<section class="grid">${cards}</section>`;
 }
 
@@ -679,6 +710,10 @@ function route() {
     const trackId = decodeURIComponent(hash.split("/")[1]);
     console.info(`[route] Decoded track ID from hash: '${trackId}'`);
     return renderTrack(trackId);
+  }
+
+  if (hash === '/teams') { renderTeams(); return;
+
   }
   renderGallery();
 }

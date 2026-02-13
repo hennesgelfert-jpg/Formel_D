@@ -448,3 +448,23 @@ a.back:hover {
     justify-content: flex-start;
   }
 }
+
+.team-card .team-card-body {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 16px;
+}
+.team-logo {
+  width: 84px; height: 84px;
+  object-fit: contain;
+  background: rgba(255,255,255,.02);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 8px;
+}
+.team-card h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 650;
+}
