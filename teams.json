@@ -1,14 +1,243 @@
 {
   "teams": [
-    { "id": "audi-wd40-racing",          "name": "Audi WD-40 Racing",          "logo": "/logos/audi-wd40-racing.png" },
-    { "id": "audi-redline-racing",       "name": "Audi Redline Racing",        "logo": "/logos/audi-redline-racing.png" },
-    { "id": "adac-racing-team",          "name": "ADAC Racing Team",           "logo": "/logos/adac-racing-team.png" },
-    { "id": "dekra-bmw-motorsport",      "name": "DEKRA BMW Motorsport",       "logo": "/logos/dekra-bmw-motorsport.png" },
-    { "id": "opel-performance-motorsport","name": "Opel Performance Motorsport","logo": "/logos/opel-performance-motorsport.png" },
-    { "id": "mercedes-amg-petronas",     "name": "Mercedes-AMG Petronas",      "logo": "/logos/mercedes-amg-petronas.png" },
-    { "id": "porsche-motorsport",        "name": "Porsche Motorsport",         "logo": "/logos/porsche-motorsport.png" },
-    { "id": "liqui-moly-motorsport",     "name": "Liqui Moly Motorsport",      "logo": "/logos/liqui-moly-motorsport.png" },
-    { "id": "dhl-racing",                "name": "DHL Racing",                  "logo": "/logos/dhl-racing.png" },
-    { "id": "aral-mini-racing",          "name": "Aral-Mini Racing",           "logo": "/logos/aral-mini-racing.png" }
+    {
+      "id": "audi-wd40-racing",
+      "name": "Audi WD-40 Racing",
+      "logo": "/logos/audi-wd40-racing.png",
+      "drivers": [
+        {
+          "id": "richard-verschoor",
+          "name": "Richard Verschoor",
+          "cr": 91,
+          "sr": 88,
+          "perSeason": { "2026": 54, "2027": 63, "2028": 67 },
+          "wins": 3
+        },
+        {
+          "id": "thomas-gobilod",
+          "name": "Thomas Gobilod",
+          "cr": 87,
+          "sr": 86,
+          "perSeason": { "2026": 42, "2027": 51, "2028": 48 },
+          "wins": 1
+        }
+      ]
+    },
+
+    {
+      "id": "audi-redline-racing",
+      "name": "Audi Redline Racing",
+      "logo": "/logos/audi-redline-racing.png",
+      "drivers": [
+        {
+          "id": "pierre-gasly",
+          "name": "Pierre Gäsly",
+          "cr": 96,
+          "sr": 92,
+          "perSeason": { "2026": 78, "2027": 83, "2028": 89 },
+          "wins": 7
+        },
+        {
+          "id": "luca-jaculi",
+          "name": "Luca Jaculi",
+          "cr": 90,
+          "sr": 87,
+          "perSeason": { "2026": 51, "2027": 57, "2028": 63 },
+          "wins": 2
+        }
+      ]
+    },
+
+    {
+      "id": "adac-racing-team",
+      "name": "ADAC Racing Team",
+      "logo": "/logos/adac-racing-team.png",
+      "drivers": [
+        {
+          "id": "max-mustermann",
+          "name": "Max Mustermann",
+          "cr": 82,
+          "sr": 85,
+          "perSeason": { "2026": 33, "2027": 41, "2028": 38 },
+          "wins": 1
+        },
+        {
+          "id": "ronny-rongus",
+          "name": "Ronny Rongus",
+          "cr": 89,
+          "sr": 90,
+          "perSeason": { "2026": 47, "2027": 72, "2028": 80 },
+          "wins": 4
+        }
+      ]
+    },
+
+    {
+      "id": "dekra-bmw-motorsport",
+      "name": "DEKRA BMW Motorsport",
+      "logo": "/logos/dekra-bmw-motorsport.png",
+      "drivers": [
+        {
+          "id": "sebastian-veuttel",
+          "name": "Sebastian Veuttel",
+          "cr": 88,
+          "sr": 87,
+          "perSeason": { "2026": 49, "2027": 58, "2028": 61 },
+          "wins": 2
+        },
+        {
+          "id": "nico-hoelkenberg",
+          "name": "Nico Hölkenberg",
+          "cr": 86,
+          "sr": 91,
+          "perSeason": { "2026": 44, "2027": 52, "2028": 56 },
+          "wins": 1
+        }
+      ]
+    },
+
+    {
+      "id": "opel-performance-motorsport",
+      "name": "Opel Performance Motorsport",
+      "logo": "/logos/opel-performance-motorsport.png",
+      "drivers": [
+        {
+          "id": "nico-wagler",
+          "name": "Nico Wagler",
+          "cr": 93,
+          "sr": 89,
+          "perSeason": { "2026": 67, "2027": 74, "2028": 77 },
+          "wins": 4
+        },
+        {
+          "id": "johannes-loetschi",
+          "name": "Johannes Lötschi",
+          "cr": 84,
+          "sr": 83,
+          "perSeason": { "2026": 39, "2027": 45, "2028": 41 },
+          "wins": 0
+        }
+      ]
+    },
+
+    {
+      "id": "mercedes-amg-petronas",
+      "name": "Mercedes-AMG Petronas",
+      "logo": "/logos/mercedes-amg-petronas.png",
+      "drivers": [
+        {
+          "id": "marcus-webberton",
+          "name": "Marcus Webberton",
+          "cr": 90,
+          "sr": 88,
+          "perSeason": { "2026": 53, "2027": 60, "2028": 58 },
+          "wins": 2
+        },
+        {
+          "id": "louis-schinkton",
+          "name": "Louis Schinkton",
+          "cr": 87,
+          "sr": 89,
+          "perSeason": { "2026": 41, "2027": 47, "2028": 50 },
+          "wins": 1
+        }
+      ]
+    },
+
+    {
+      "id": "porsche-motorsport",
+      "name": "Porsche Motorsport",
+      "logo": "/logos/porsche-motorsport.png",
+      "drivers": [
+        {
+          "id": "fritz-schibidi",
+          "name": "Fritz Schibidi",
+          "cr": 88,
+          "sr": 90,
+          "perSeason": { "2026": 48, "2027": 55, "2028": 59 },
+          "wins": 2
+        },
+        {
+          "id": "ralf-zumacher",
+          "name": "Ralf Zumacher",
+          "cr": 85,
+          "sr": 86,
+          "perSeason": { "2026": 37, "2027": 40, "2028": 43 },
+          "wins": 0
+        }
+      ]
+    },
+
+    {
+      "id": "liqui-moly-motorsport",
+      "name": "Liqui Moly Motorsport",
+      "logo": "/logos/liqui-moly-motorsport.png",
+      "drivers": [
+        {
+          "id": "hennes-gelfert",
+          "name": "Hennes Gelfert",
+          "cr": 91,
+          "sr": 92,
+          "perSeason": { "2026": 59, "2027": 63, "2028": 69 },
+          "wins": 3
+        },
+        {
+          "id": "kai-hai",
+          "name": "Kai Hai",
+          "cr": 84,
+          "sr": 83,
+          "perSeason": { "2026": 34, "2027": 39, "2028": 36 },
+          "wins": 0
+        }
+      ]
+    },
+
+    {
+      "id": "dhl-racing",
+      "name": "DHL Racing",
+      "logo": "/logos/dhl-racing.png",
+      "drivers": [
+        {
+          "id": "fernando-rookie",
+          "name": "Fernando Rookie",
+          "cr": 89,
+          "sr": 85,
+          "perSeason": { "2026": 70, "2027": 71, "2028": 77 },
+          "wins": 4
+        },
+        {
+          "id": "maximalian-verstoppen",
+          "name": "Maximalian Verstoppen",
+          "cr": 86,
+          "sr": 80,
+          "perSeason": { "2026": 44, "2027": 48, "2028": 52 },
+          "wins": 1
+        }
+      ]
+    },
+
+    {
+      "id": "aral-mini-racing",
+      "name": "Aral-Mini Racing",
+      "logo": "/logos/aral-mini-racing.png",
+      "drivers": [
+        {
+          "id": "kenny-kleeberg",
+          "name": "Kenny Kleeberg",
+          "cr": 92,
+          "sr": 95,
+          "perSeason": { "2026": 81, "2027": 86, "2028": 90 },
+          "wins": 6
+        },
+        {
+          "id": "charlie-loeckle",
+          "name": "Charlie Löckle",
+          "cr": 87,
+          "sr": 88,
+          "perSeason": { "2026": 47, "2027": 53, "2028": 55 },
+          "wins": 1
+        }
+      ]
+    }
   ]
 }

@@ -6,6 +6,7 @@
   --card: #14141a;
   --border: #2a2a30;
   --radius: 12px;
+
   --racing-green: #004225;
   --british-racing-green: #004225;
   --continental-ochre: #f0ad4e;
@@ -39,6 +40,9 @@ body {
     sans-serif;
 }
 
+/* ---------------------------------------------------------
+   HEADER
+--------------------------------------------------------- */
 .top {
   padding: 20px;
   border-bottom: 1px solid var(--border);
@@ -59,14 +63,16 @@ h1 {
   font-weight: 650;
 }
 
-/* Title and Tabs Container */
+/* Title + Tabs */
 .title-and-tabs {
   display: flex;
   align-items: center;
   gap: 24px;
 }
 
-/* Tabs Navigation */
+/* ---------------------------------------------------------
+   TABS
+--------------------------------------------------------- */
 .tabs {
   display: flex;
   gap: 4px;
@@ -117,6 +123,9 @@ h1 {
   border-radius: 2px 2px 0 0;
 }
 
+/* ---------------------------------------------------------
+   SPONSORS
+--------------------------------------------------------- */
 .sponsors {
   display: flex;
   gap: 20px;
@@ -128,18 +137,16 @@ h1 {
   justify-self: end;
 }
 
-/* Improved sponsor logo styling */
 .sponsor-logo {
   height: 75px;
   width: auto;
   filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.3));
   transition:
-    transform 0.25s cubic-bezier(0.4, 0, 0.2, 1),
-    filter 0.25s ease;
+    transform 0.25s,
+    filter 0.25s;
   cursor: pointer;
 }
 
-/* Wide logos like Castrol need more width */
 .sponsor-logo-wide {
   height: 75px;
   width: 140px;
@@ -151,28 +158,9 @@ h1 {
     drop-shadow(0 0 12px rgba(213, 31, 38, 0.3));
 }
 
-/* Individual logo animations */
-.sponsor-logo:nth-child(1):hover {
-  filter: drop-shadow(0 6px 16px rgba(255, 229, 0, 0.4))
-    drop-shadow(0 0 12px rgba(221, 29, 33, 0.3));
-}
-
-.sponsor-logo:nth-child(2):hover {
-  filter: drop-shadow(0 6px 16px rgba(200, 16, 46, 0.5))
-    drop-shadow(0 0 12px rgba(255, 255, 255, 0.2));
-}
-
-.sponsor-logo:nth-child(3):hover {
-  filter: drop-shadow(0 6px 16px rgba(0, 90, 49, 0.4))
-    drop-shadow(0 0 12px rgba(200, 16, 46, 0.3));
-}
-
-.sponsor-logo:nth-child(4):hover {
-  filter: drop-shadow(0 6px 16px rgba(0, 166, 81, 0.4))
-    drop-shadow(0 0 12px rgba(227, 30, 36, 0.4));
-}
-
-/* Select/Dropdown Styling */
+/* ---------------------------------------------------------
+   SELECT
+--------------------------------------------------------- */
 select {
   appearance: none;
   background: linear-gradient(
@@ -197,9 +185,7 @@ select {
 
 select:hover {
   border-color: var(--racing-green);
-  box-shadow:
-    0 0 12px rgba(0, 200, 83, 0.25),
-    0 0 8px rgba(0, 66, 37, 0.15);
+  box-shadow: 0 0 12px rgba(0, 200, 83, 0.25);
 }
 
 select:focus {
@@ -214,6 +200,9 @@ select option {
   padding: 8px;
 }
 
+/* ---------------------------------------------------------
+   GRID + CARDS
+--------------------------------------------------------- */
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
@@ -228,9 +217,9 @@ select option {
   overflow: hidden;
   cursor: pointer;
   transition:
-    transform 0.12s ease,
-    box-shadow 0.12s ease,
-    border-color 0.12s ease;
+    transform 0.12s,
+    box-shadow 0.12s,
+    border-color 0.12s;
 }
 
 .card:hover {
@@ -243,10 +232,9 @@ select option {
 
 .thumb {
   aspect-ratio: 16/9;
-  background: #0b0d12;
-  display: block;
   width: 100%;
   object-fit: cover;
+  background: #0b0d12;
 }
 
 .card-body {
@@ -269,10 +257,9 @@ select option {
   font-size: 12px;
 }
 
-.breadcrumb {
-  padding: 18px;
-}
-
+/* ---------------------------------------------------------
+   HERO
+--------------------------------------------------------- */
 .hero {
   display: flex;
   gap: 18px;
@@ -288,14 +275,25 @@ select option {
   box-shadow: 0 8px 24px rgba(0, 66, 37, 0.4);
 }
 
-.section {
-  padding: 0 18px 24px;
+.hero-body {
+  flex: 1;
 }
 
-ul {
-  margin: 8px 0 0 18px;
+.hero-title {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
 }
 
+.hero-subtitle {
+  color: var(--muted);
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+/* ---------------------------------------------------------
+   BACK BUTTON
+--------------------------------------------------------- */
 a.back {
   display: inline-block;
   margin: 12px 18px;
@@ -306,7 +304,7 @@ a.back {
   border-radius: 8px;
   font-size: 14px;
   font-weight: 500;
-  transition: all 0.2s ease;
+  transition: all 0.2s;
 }
 
 a.back:hover {
@@ -316,235 +314,16 @@ a.back:hover {
   box-shadow: 0 0 8px rgba(0, 200, 83, 0.3);
 }
 
-.record {
-  margin-top: 6px;
-  color: var(--muted);
-}
-
-/* Placements table styling */
-.placements {
-  width: 100%;
-  border-collapse: collapse;
-  margin-top: 12px;
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent);
-  border-radius: 10px;
-  overflow: hidden;
-  box-shadow: 0 6px 18px rgba(2, 6, 23, 0.6);
-}
-
-.placements thead {
-  background: linear-gradient(
-    90deg,
-    rgba(0, 66, 37, 0.12),
-    rgba(0, 200, 83, 0.08)
-  );
-  border-top: 2px solid rgba(0, 66, 37, 0.4);
-}
-
-.placements th,
-.placements td {
-  padding: 10px 12px;
-  text-align: left;
-  font-size: 14px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
-}
-
-.placements th {
-  color: var(--muted);
-  font-weight: 700;
-  font-size: 12px;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-}
-
-.placements tbody tr:nth-child(even) {
-  background: rgba(255, 255, 255, 0.01);
-}
-
-.placements tbody tr:hover {
-  background: rgba(0, 66, 37, 0.08);
-}
-
-.placements td:first-child {
-  width: 64px;
-  font-weight: 800;
-  color: var(--accent);
-}
-
-.placements td:nth-child(3) {
-  color: var(--muted);
-}
-
-.placements .driver {
-  font-weight: 600;
-}
-
-.placements .team {
-  color: var(--muted);
-  font-size: 13px;
-}
-
-@media (max-width: 640px) {
-  .hero {
-    flex-direction: column;
-    align-items: center;
-  }
-  .top {
-    grid-template-columns: 1fr;
-    gap: 16px;
-  }
-  .title-and-tabs {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 12px;
-    width: 100%;
-  }
-  .tabs {
-    width: 100%;
-  }
-  .tab {
-    flex: 1;
-    justify-content: center;
-  }
-  .sponsors {
-    width: 100%;
-    justify-content: space-around;
-    justify-self: stretch;
-    gap: 10px;
-    padding: 8px 10px;
-  }
-  .sponsor-logo {
-    height: 55px;
-  }
-  .sponsor-logo-wide {
-    height: 55px;
-    width: 105px;
-  }
-}
-
-/* Mini-Map neben den Track-Details */
-.track-side {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.track-map {
-  width: 420px;
-  max-width: 100%;
-  aspect-ratio: 16 / 10;
-  object-fit: contain;
-  background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0)),
-    repeating-conic-gradient(
-      from 45deg,
-      rgba(0, 66, 37, 0.08) 0 25%,
-      transparent 0 50%
-    );
-  background-size:
-    auto,
-    12px 12px;
-  border: 2px solid var(--racing-green);
-  border-radius: var(--radius);
-  padding: 10px;
-  box-shadow: 0 0 16px rgba(0, 200, 83, 0.2);
-}
-
-.map-caption {
-  color: var(--muted);
-  font-size: 12px;
-}
-
-/* Track description/editor */
-.track-side .description {
-  color: var(--fg);
-  margin-top: 10px;
-  line-height: 1.5;
-  color: var(--muted);
-}
-
-.desc-editor textarea {
-  background: var(--card);
-  border: 1px solid var(--border);
-  color: var(--fg);
-  padding: 10px;
-  border-radius: 8px;
-}
-
-.desc-editor button {
-  background: transparent;
-  border: 1px solid var(--border);
-  color: var(--fg);
-  padding: 6px 10px;
-  border-radius: 8px;
-  cursor: pointer;
-  margin-right: 6px;
-  transition: all 0.2s ease;
-}
-
-.desc-editor button:hover {
-  background: rgba(0, 66, 37, 0.1);
-  border-color: var(--racing-green);
-  color: var(--racing-green);
-}
-
-/* Zweispalter: links Sieger, Mitte = Mini-Map */
-.track-bottom {
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
-  gap: 18px;
-  align-items: start;
-}
-
-.track-bottom .col-left {
-  grid-column: 1;
-}
-
-.track-bottom .col-right {
-  grid-column: 2;
-  display: flex;
-  justify-content: center;
-}
-
-@media (max-width: 900px) {
-  .track-bottom {
-    grid-template-columns: 1fr;
-  }
-  .track-bottom .col-right {
-    justify-content: flex-start;
-  }
-}
-
-.team-card .team-card-body {
-  display: flex;
-  gap: 14px;
-  align-items: center;
-  padding: 16px;
-}
-.team-logo {
-  width: 84px;
-  height: 84px;
-  object-fit: contain;
-  background: rgba(255, 255, 255, 0.02);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 8px;
-}
-.team-card h2 {
-  margin: 0;
-  font-size: 18px;
-  font-weight: 650;
-}
-
-/* Teams-Grid: 5 Spalten auf Desktop, darunter stufenweise weniger */
+/* ---------------------------------------------------------
+   TEAM GRID
+--------------------------------------------------------- */
 .grid.grid-teams {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr)); /* 5 Spalten */
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 16px;
-  padding: 18px; /* gleich wie bei deinen Strecken-Kacheln */
+  padding: 18px;
 }
 
-/* Responsiv nach unten skalieren */
 @media (max-width: 1400px) {
   .grid.grid-teams {
     grid-template-columns: repeat(4, 1fr);
@@ -566,19 +345,17 @@ a.back:hover {
   }
 }
 
-/* Kartenlayout für Teams – kompakt & mittig */
-.team-card .team-card-body {
+.team-card-body {
   display: grid;
-  grid-template-rows: auto auto;
-  justify-items: start; /* Name links neben/unter Logo? -> auf 'center' setzen, wenn du zentrieren willst */
+  grid-template-columns: auto 1fr;
   gap: 14px;
   padding: 16px;
+  align-items: center;
 }
 
-/* LOGO-GRÖSSE — hier drehst du an EINER Schraube */
 .team-logo {
-  width: 160px; /* ← mach größer/kleiner: z. B. 180px oder 200px */
-  height: 160px; /* ← gleich groß halten für sauberes Raster */
+  width: 160px;
+  height: 160px;
   object-fit: contain;
   background: rgba(255, 255, 255, 0.02);
   border: 1px solid var(--border);
@@ -586,10 +363,194 @@ a.back:hover {
   padding: 8px;
 }
 
-/* Teamtitel etwas kräftiger */
-.team-card h2 {
-  margin: 0;
+/* ---------------------------------------------------------
+   DRIVER CARDS + RATING
+--------------------------------------------------------- */
+.drivers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.driver-card .driver-name {
+  margin: 0 0 8px;
   font-size: 18px;
-  font-weight: 650;
-  line-height: 1.2;
+  font-weight: 700;
+}
+
+.driver-meta {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: color-mix(in srgb, var(--card), var(--accent) 7%);
+  color: color-mix(in srgb, var(--accent), white 10%);
+  font-size: 12px;
+}
+
+.rating {
+  display: grid;
+  grid-template-columns: 34px 1fr 40px;
+  gap: 8px;
+  align-items: center;
+  margin: 6px 0;
+}
+
+.rating-label {
+  color: var(--muted);
+  font-size: 12px;
+  text-align: right;
+}
+
+.rating-track {
+  height: 8px;
+  background: #0b0d12;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.rating-fill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 999px;
+}
+
+.rating-value {
+  font-size: 12px;
+  color: var(--fg);
+}
+
+/* ---------------------------------------------------------
+   TABLES
+--------------------------------------------------------- */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent);
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 12px;
+}
+
+.table th,
+.table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  text-align: left;
+}
+
+.table th {
+  color: var(--muted);
+  font-weight: 700;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.table tbody tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.01);
+}
+
+.table tbody tr:hover {
+  background: rgba(0, 66, 37, 0.08);
+}
+
+/* ---------------------------------------------------------
+   TRACK VIEW
+--------------------------------------------------------- */
+.track-map {
+  width: 420px;
+  max-width: 100%;
+  aspect-ratio: 16/10;
+  object-fit: contain;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent),
+    repeating-conic-gradient(
+      from 45deg,
+      rgba(0, 66, 37, 0.08) 0 25%,
+      transparent 0 50%
+    );
+  background-size:
+    auto,
+    12px 12px;
+  border: 2px solid var(--racing-green);
+  border-radius: var(--radius);
+  padding: 10px;
+  box-shadow: 0 0 16px rgba(0, 200, 83, 0.2);
+}
+
+.track-bottom {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 18px;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .track-bottom {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------------------------------------------------------
+   RESPONSIVE HERO
+--------------------------------------------------------- */
+@media (max-width: 640px) {
+  .hero {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .top {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .title-and-tabs {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    width: 100%;
+  }
+
+  .tabs {
+    width: 100%;
+  }
+
+  .tab {
+    flex: 1;
+    justify-content: center;
+  }
+
+  .sponsors {
+    width: 100%;
+    justify-content: space-around;
+    gap: 10px;
+    padding: 8px 10px;
+  }
+
+  .sponsor-logo,
+  .sponsor-logo-wide {
+    height: 55px;
+  }
+}
+
+/* ---------------------------------------------------------
+   LISTS
+--------------------------------------------------------- */
+ul {
+  margin: 8px 0 0 18px;
+}
+
+/* ---------------------------------------------------------
+   SECTIONS
+--------------------------------------------------------- */
+.section {
+  padding: 0 18px 24px;
 }
