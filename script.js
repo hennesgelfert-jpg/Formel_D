@@ -452,7 +452,7 @@ async function renderTeams() {
     )
     .join("");
 
-  app.innerHTML = `<section class="grid">${cards}</section>`;
+  app.innerHTML = `<section class="grid grid-teams">${cards}</section>`
 }
 
 function renderTrack(id) {
