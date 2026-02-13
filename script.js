@@ -710,6 +710,10 @@ ${JSON.stringify(t.seasons, null, 2)}
 
 function route() {
   const hash = location.hash.slice(1);
+  
+  // Update active tab styling
+  updateActiveTab();
+  
   if (hash.startsWith("track/")) {
     const trackId = decodeURIComponent(hash.split("/")[1]);
     console.info(`[route] Decoded track ID from hash: '${trackId}'`);
@@ -721,6 +725,20 @@ function route() {
     return;
   }
   renderGallery();
+}
+
+// Function to update active tab based on current hash
+function updateActiveTab() {
+  const hash = location.hash.slice(1) || '/';
+  const tabs = document.querySelectorAll(".tabs .tab");
+  tabs.forEach((tab) => {
+    const href = tab.getAttribute('href').slice(1); // remove the # from href
+    if (href === hash) {
+      tab.classList.add('active');
+    } else {
+      tab.classList.remove('active');
+    }
+  });
 }
 
 async function init() {
@@ -784,13 +802,9 @@ document.getElementById("Saison").addEventListener("change", function () {
 });
 const tabs = document.querySelectorAll(".tabs > a");
 console.log("Found tabs: ", tabs);
-var currentTab = tabs[0];
 tabs.forEach((tab) => {
   tab.addEventListener("click", (e) => {
-    e.preventDefault();
     console.log("Tab clicked:", e.target.textContent);
-    currentTab?.classList.remove("active");
-    currentTab = e.target;
-    currentTab.classList.add("active");
+    // Active class will be updated automatically by updateActiveTab() in route()
   });
 });
