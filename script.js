@@ -252,7 +252,7 @@ async function renderTeams() {
   const cards = (data.teams || [])
     .map(
       (t) => `
-    <article class="card team-card" onclick="location.hash='team/${t.id}'">
+    <article class="card team-card" onclick="location.hash='#/team/${t.id}'"
       <div class="team-card-body">
         <img class="team-logo" src="${t.logo}" alt="${t.name}"
              onerror="this.src='https://picsum.photos/seed/${t.id}/160/160'">
@@ -392,19 +392,26 @@ function updateActiveTab() {
 }
 
 function route() {
-  const hash = location.hash.slice(1);
+  const hash = location.hash.slice(1); // "#/team/abc" -> "/team/abc"
 
-  updateActiveTab();
+  // /team/:id
+  if (hash.startsWith("/team/")) {
+    const id = decodeURIComponent(hash.split("/")[2] || "");
+    return renderTeam(id);
+  }
 
-  if (hash.startsWith("track/")) {
-    return renderTrack(hash.split("/")[1]);
-  }
-  if (hash.startsWith("team/")) {
-    return renderTeam(hash.split("/")[1]);
-  }
+  // /teams
   if (hash === "/teams") {
     return renderTeams();
   }
+
+  // /track/:id
+  if (hash.startsWith("/track/")) {
+    const id = decodeURIComponent(hash.split("/")[2] || "");
+    return renderTrack(id);
+  }
+
+  // Default: Galerie
   return renderGallery();
 }
 
