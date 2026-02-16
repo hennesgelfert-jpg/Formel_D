@@ -554,3 +554,16 @@ ul {
 .section {
   padding: 0 18px 24px;
 }
+
+.top { position: sticky; z-index: 10; }
+.tabs { display: inline-flex; gap: 12px; }
+.tabs a {
+  color: inherit; text-decoration: none;
+  padding: 6px 10px; border-radius: 8px;
+}
+.tabs a:hover { background: rgba(255,255,255,.06); }
+
+.tenure { display: grid; grid-template-columns: 1fr 2fr; gap: 16px; align-items: start; }
+.tenure h4 { margin: 0 0 8px; }
+.tenure ul { margin: 0; padding-left: 18px; }
+@media (max-width: 900px) { .tenure { grid-template-columns: 1fr; } }

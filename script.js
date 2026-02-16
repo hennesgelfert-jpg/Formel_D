@@ -176,6 +176,90 @@ function computeTeamDriverStats(teamName) {
   return { seasons: allSeasons, team, drivers: driverList };
 }
 
+// === Fahrer-Historie pro Team: wer fuhr wann (inkl. Stints) ===
+function computeTeamTenures(teamName) {
+  const norm = s => (s || '')
+    .toString()
+    .normalize('NFD').replace(/\p{Diacritic}/gu, '') // Umlaute/Diakritika
+    .toLowerCase().replace(/\s+/g, ' ').trim();
+
+  const target = norm(teamName);
+  const perDriverYears = new Map(); // driver -> Set(years)
+
+  // Jahre-Liste aus FULL ableiten (für "aktueller Kader")
+  let allYears = [];
+  if (DATA_FULL?.seasons) {
+    allYears = DATA_FULL.seasons.map(s => s.year);
+  }
+
+  // --- Primär: vollständige Klassifikation (data_full.json)
+  if (DATA_FULL?.seasons) {
+    for (const season of DATA_FULL.seasons) {
+      const year = season.year;
+      for (const race of season.races || []) {
+        for (const row of race.classification || []) {
+          if (!row) continue;
+          if (norm(row.team) !== target) continue;
+          const drv = (row.driver || '').trim();
+          if (!drv) continue;
+          if (!perDriverYears.has(drv)) perDriverYears.set(drv, new Set());
+          perDriverYears.get(drv).add(year);
+        }
+      }
+    }
+  }
+  // --- Fallback: data.json (nur Sieger; wenn FULL fehlt)
+  else if (DATA?.tracks) {
+    for (const tr of DATA.tracks) {
+      for (const w of tr.winners_last3 || []) {
+        if (norm(w.team) !== target) continue;
+        const drv = (w.driver || '').trim();
+        if (!perDriverYears.has(drv)) perDriverYears.set(drv, new Set());
+        perDriverYears.get(drv).add(w.season);
+        allYears.push(w.season);
+      }
+    }
+  }
+
+  // letztes verfügbares Jahr bestimmen (für "aktuellen Kader")
+  const uniqueYears = Array.from(new Set(allYears)).sort((a,b)=>a-b);
+  const latestYear = uniqueYears.length ? uniqueYears[uniqueYears.length - 1] : null;
+
+  // Sets -> sortierte Arrays und in Stints (zusammenhängende Jahre) gruppieren
+  const all = [];
+  perDriverYears.forEach((set, drv) => {
+    const ys = Array.from(set).sort((a,b)=>a-b);
+    const stints = [];
+    let start = null, prev = null;
+    for (const y of ys) {
+      if (start === null) { start = y; prev = y; continue; }
+      if (y === prev + 1) { prev = y; continue; }
+      stints.push({ from: start, to: prev });
+      start = y; prev = y;
+    }
+    if (start !== null) stints.push({ from: start, to: prev });
+
+    all.push({
+      driver: drv,
+      seasons: ys,
+      stints,
+      from: stints[0]?.from ?? ys[0] ?? null,
+      to: stints[stints.length - 1]?.to ?? ys[ys.length - 1] ?? null
+    });
+  });
+
+  // aktueller Kader = Fahrer, die im neuesten Jahr für das Team fuhren
+  const current = latestYear
+    ? all.filter(d => d.seasons.includes(latestYear)).map(d => d.driver)
+    : [];
+
+  // Sortierung: jüngste Zugehörigkeit zuerst, dann Name
+  all.sort((a,b) => (b.to - a.to) || a.driver.localeCompare(b.driver, 'de'));
+
+  return { latestYear, current: current.sort((a,b)=>a.localeCompare(b,'de')), all };
+}
+
+
 // === ECHTE Siege aus den Daten zählen (Team + Fahrer) ===
 function computeTeamAndDriverWins(teamName) {
   // robuste Normalisierung für Team-/Fahrernamen
@@ -317,7 +401,7 @@ function trackCard(t) {
      onerror="this.src='https://picsum.photos/seed/${t.id}/640/360'">`;
 
   return `
-    <article class="card" onclick="location.hash='track/${t.id}'">
+    <article class="card" onclick="location.hash='#/track/${t.id}'">
       ${img}
       <div class="card-body">
         <h2>${t.name}</h2>
@@ -360,8 +444,9 @@ async function renderTeams() {
 // ---------------------------------------------------------------
 // TEAM — Detailseite
 // ---------------------------------------------------------------
-// === TEAM-DETAIL: echte Fahrer + Siege/Podiums je Saison ===
+// === TEAM-DETAIL: echte Fahrer + Siege/Podiums je Saison + Historie ===
 async function renderTeam(id) {
+  // Teams-Liste laden & Team finden
   const data = await getTeams();
   const team = (data.teams || []).find(x => x.id === id);
   if (!team) {
@@ -369,12 +454,14 @@ async function renderTeam(id) {
     return;
   }
 
-  // Echte Stats aus Daten
+  // Echte Stats aus den Daten berechnen
   const { seasons, team: teamStats, drivers } = computeTeamDriverStats(team.name);
+  const tenure = computeTeamTenures(team.name);  // Historie (Stints, aktueller Kader)
 
-  // Kopfbereich
+  // Kopfbereich (Hero) inkl. funktionierendem Zurück-Link und echtem <img>
   app.innerHTML = `
-    <a class="back" href="#/teams">← Zurück</a>
+    #/teams← Zurück</a>
+
     <section class="hero">
       ${team.logo}
       <div class="hero-body">
@@ -385,13 +472,14 @@ async function renderTeam(id) {
         </div>
       </div>
     </section>
+
     <section class="section" id="team-body"></section>
   `;
 
-  // Tabellen rendern
+  // ====== Tabellen/Listen im Body ======
   const root = document.getElementById('team-body');
 
-  // Team-Season-Tabelle
+  // Team: Siege & Podiums pro Saison
   const teamRows = seasons.map(y => `
     <tr><td>${y}</td><td>${teamStats.winsBySeason[y]}</td><td>${teamStats.podiumsBySeason[y]}</td></tr>
   `).join('');
@@ -403,7 +491,31 @@ async function renderTeam(id) {
     </table>
   `;
 
-  // Fahrer-Tabellen
+  // Historie: aktueller Kader + alle Fahrer mit Stints (von–bis)
+  const fmtRange = s => s.from === s.to ? `${s.from}` : `${s.from}–${s.to}`;
+  const currentList = (tenure.current.length
+    ? tenure.current.map(n => `<li>${n}</li>`).join('')
+    : '<li>—</li>'
+  );
+  const allList = (tenure.all.length
+    ? tenure.all.map(d => `<li><strong>${d.driver}</strong>: ${d.stints.map(fmtRange).join(', ')}</li>`).join('')
+    : '<li>—</li>'
+  );
+  const historyBlock = `
+    <h3>Fahrer‑Historie</h3>
+    <div class="tenure">
+      <div class="tenure-current">
+        <h4>Aktueller Kader ${tenure.latestYear ? `(${tenure.latestYear})` : ''}</h4>
+        <ul>${currentList}</ul>
+      </div>
+      <div class="tenure-all">
+        <h4>Alle Fahrer (von–bis)</h4>
+        <ul>${allList}</ul>
+      </div>
+    </div>
+  `;
+
+  // Fahrer: Siege/Podiums je Saison (⇒ driverBlocks)
   const driverBlocks = drivers.length ? drivers.map(d => {
     const rows = seasons.map(y => `
       <tr><td>${y}</td><td>${d.winsBySeason[y]}</td><td>${d.podiumsBySeason[y]}</td></tr>
@@ -425,8 +537,10 @@ async function renderTeam(id) {
     `;
   }).join('') : `<p class="small">Keine Fahrer mit Ergebnissen gefunden.</p>`;
 
+  // Body zusammensetzen
   root.innerHTML = `
     ${teamTable}
+    ${historyBlock}
     <h3>Fahrer – Saisonbilanz</h3>
     <div class="drivers-grid">${driverBlocks}</div>
   `;
