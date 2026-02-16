@@ -85,6 +85,55 @@ async function getTeams() {
   return TEAMS;
 }
 
+// === ECHTE Siege aus den Daten zählen (Team + Fahrer) ===
+function computeTeamAndDriverWins(teamName) {
+  // robuste Normalisierung für Team-/Fahrernamen
+  const norm = s => (s || '')
+    .toString()
+    .normalize('NFD')                 // Umlaute trennen
+    .replace(/\p{Diacritic}/gu, '')   // Diakritika entfernen
+    .toLowerCase()
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  const target = norm(teamName);
+  const byDriver = new Map();
+  let teamWins = 0;
+
+  // 1) Primär: data_full.json
+  if (DATA_FULL && Array.isArray(DATA_FULL.seasons)) {
+    for (const season of DATA_FULL.seasons) {
+      for (const race of season.races || []) {
+        const rows = race.classification || [];
+        const win = rows.find(r => Number(r.position) === 1);
+        if (win && norm(win.team) === target) {
+          teamWins += 1;
+          const drv = (win.driver || '').trim();
+          byDriver.set(drv, (byDriver.get(drv) || 0) + 1);
+        }
+      }
+    }
+  }
+  // 2) Fallback: data.json (letzte 3 Sieger pro Strecke)
+  else if (DATA && Array.isArray(DATA.tracks)) {
+    for (const tr of DATA.tracks) {
+      for (const w of tr.winners_last3 || []) {
+        if (norm(w.team) === target) {
+          teamWins += 1;
+          const drv = (w.driver || '').trim();
+          byDriver.set(drv, (byDriver.get(drv) || 0) + 1);
+        }
+      }
+    }
+  }
+
+  const drivers = Array.from(byDriver.entries())
+    .map(([driver, wins]) => ({ driver, wins }))
+    .sort((a, b) => b.wins - a.wins || a.driver.localeCompare(b.driver, 'de'));
+
+  return { teamWins, drivers };
+}
+
 // ---------------------------------------------------------------
 // Fahrerprofile pro Team erzeugen oder laden
 // ---------------------------------------------------------------
@@ -220,110 +269,49 @@ async function renderTeams() {
 // ---------------------------------------------------------------
 // TEAM — Detailseite
 // ---------------------------------------------------------------
+// === TEAM-DETAIL: echte Fahrer & echte Siege ===
 async function renderTeam(id) {
   const data = await getTeams();
-  const team = (data.teams || []).find((x) => x.id === id);
-
+  const team = (data.teams || []).find(x => x.id === id);
   if (!team) {
     app.innerHTML = `<p style="padding:18px">Team nicht gefunden.</p>`;
     return;
   }
 
-  const seasons = DATA?.seasons || [];
-  const teamStats = computeTeamSeasonStats(team.name);
-  const profile = getOrCreateTeamProfile(team, seasons);
+  // Echte Siege pro Team & Fahrer auswerten
+  const { teamWins, drivers } = computeTeamAndDriverWins(team.name);
 
-  for (const s of seasons) {
-    const share = teamStats.bySeason[s.year]?.points || 0;
-    const d0 = profile.drivers[0];
-    const d1 = profile.drivers[1];
-    d0.perSeason[s.year] =
-      (d0.perSeason[s.year] || 0) + Math.round(share * 0.6);
-    d1.perSeason[s.year] =
-      (d1.perSeason[s.year] || 0) + Math.round(share * 0.4);
-  }
+  // Fahrer-Karten (nur Name + Siege)
+  const driverCards = drivers.length
+    ? drivers.map(d => `
+        <article class="card driver-card">
+          <div class="card-body">
+            <h3 class="driver-name">${d.driver}</h3>
+            <div class="driver-meta small">
+              <span class="badge">Siege: ${d.wins}</span>
+            </div>
+          </div>
+        </article>
+      `).join('')
+    : `<p class="small">Keine Sieger in den geladenen Daten.</p>`;
 
-  for (const d of profile.drivers) {
-    d.totalPoints = Object.values(d.perSeason).reduce((a, b) => a + b, 0);
-  }
-  if (teamStats.totalWins > 0) {
-    profile.drivers[0].wins = Math.ceil(teamStats.totalWins * 0.65);
-    profile.drivers[1].wins = Math.max(
-      0,
-      teamStats.totalWins - profile.drivers[0].wins,
-    );
-  }
-
-  const ratingBar = (label, val, color = "var(--accent)") => `
-    <div class="rating">
-      <div class="rating-label">${label}</div>
-      <div class="rating-track"><div class="rating-fill" style="width:${val}%; background:${color}"></div></div>
-      <div class="rating-value">${val}</div>
-    </div>
-  `;
-
-  const driverCard = (d) => `
-    <article class="card driver-card">
-      <div class="card-body">
-        <h3 class="driver-name">${d.name}</h3>
-        <div class="driver-ratings">
-          ${ratingBar("CR", d.cr)}
-          ${ratingBar("SR", d.sr, "linear-gradient(90deg, #22c55e, #2dd4bf)")}
-        </div>
-        <div class="driver-meta small">
-          <span class="badge">Siege: ${d.wins}</span>
-          <span class="badge">Punkte gesamt: ${d.totalPoints}</span>
-        </div>
-        <table class="table driver-season">
-          <thead><tr><th>Season</th><th>Punkte</th></tr></thead>
-          <tbody>
-            ${seasons
-              .map(
-                (s) =>
-                  `<tr><td>${s.year}</td><td>${d.perSeason[s.year] || 0}</td></tr>`,
-              )
-              .join("")}
-          </tbody>
-        </table>
-      </div>
-    </article>
-  `;
-
-  const seasonRows = seasons
-    .map((s) => {
-      const st = teamStats.bySeason[s.year] || { wins: 0, points: 0 };
-      return `<tr><td>${s.year}</td><td>${st.wins}</td><td>${st.points}</td></tr>`;
-    })
-    .join("");
-
+  // Seite rendern
   app.innerHTML = `
-    <a class="back" href="#/teams">← Zurück</a>
+    #/teams← Zurück</a>
 
     <section class="hero">
       <img class="team-logo" src="${team.logo}" alt="${team.name}">
       <div class="hero-body">
         <h2 class="hero-title">${team.name}</h2>
-        <p class="hero-subtitle">Fahrer, CR/SR, Punkte je Season sowie alle aus data.json ermittelten Teamstatistiken.</p>
-        <div class="small">
-          Gesamtsiege: <strong>${teamStats.totalWins}</strong> •
-          Teampunkte gesamt: <strong>${teamStats.totalPoints}</strong>
-        </div>
+        <div class="small">Gesamtsiege: <strong>${teamWins}</strong></div>
       </div>
     </section>
 
     <section class="section">
-      <h3>Fahrer</h3>
+      <h3>Fahrer – Siege im Team</h3>
       <div class="drivers-grid">
-        ${profile.drivers.map(driverCard).join("")}
+        ${driverCards}
       </div>
-    </section>
-
-    <section class="section">
-      <h3>Teamstatistik nach Saisons</h3>
-      <table class="table">
-        <thead><tr><th>Season</th><th>Siege</th><th>Team-Punkte</th></tr></thead>
-        <tbody>${seasonRows}</tbody>
-      </table>
     </section>
   `;
 }
