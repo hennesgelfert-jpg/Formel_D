@@ -460,10 +460,10 @@ async function renderTeam(id) {
 
   // Kopfbereich (Hero) inkl. funktionierendem Zurück-Link und echtem <img>
   app.innerHTML = `
-    #/teams← Zurück</a>
+    <a class="back" href="#/teams">← Zurück</a>
 
     <section class="hero">
-      ${team.logo}
+      <img src="${team.logo}" alt="${team.name}" onerror="this.src='https://picsum.photos/seed/${team.id}/800/450'">
       <div class="hero-body">
         <h2 class="hero-title">${team.name}</h2>
         <div class="small">
@@ -611,7 +611,7 @@ function updateActiveTab() {
     if (
       !match &&
       href === "/teams" &&
-      (raw === "/teams" || raw.startsWith("team/"))
+      (raw === "/teams" || raw.startsWith("/team"))
     ) {
       match = true;
     }

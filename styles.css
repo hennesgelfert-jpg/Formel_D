@@ -205,9 +205,10 @@ select option {
 --------------------------------------------------------- */
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  gap: 14px;
-  padding: 18px;
+  /* größere Karten: min width erhöht, so füllen sie Seiten besser */
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 18px;
+  padding: 20px;
 }
 
 .card {
@@ -235,6 +236,8 @@ select option {
   width: 100%;
   object-fit: cover;
   background: #0b0d12;
+  /* leicht größere Vorschaubilder */
+  height: auto;
 }
 
 .card-body {
@@ -319,9 +322,10 @@ a.back:hover {
 --------------------------------------------------------- */
 .grid.grid-teams {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 16px;
-  padding: 18px;
+  /* weniger Spalten standardmäßig, größere Team-Kacheln */
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  padding: 20px;
 }
 
 @media (max-width: 1400px) {
@@ -354,13 +358,36 @@ a.back:hover {
 }
 
 .team-logo {
-  width: 160px;
-  height: 160px;
+  width: 220px;
+  height: 220px;
   object-fit: contain;
   background: rgba(255, 255, 255, 0.02);
   border: 1px solid var(--border);
   border-radius: 12px;
-  padding: 8px;
+  padding: 10px;
+}
+
+/* Druck-Optimierungen: A4 besser ausfüllen */
+@media print {
+  :root { --bg: #ffffff; --fg: #000000; }
+  body { background: white; color: black; }
+  .top { display: none; }
+  .grid, .grid.grid-teams, .drivers-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 12px !important;
+    padding: 8mm !important;
+  }
+  .card, .team-card, .driver-card {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    page-break-after: auto;
+  }
+  .thumb, .team-logo, .hero img, .track-map {
+    max-width: 100% !important;
+    width: 100% !important;
+    height: auto !important;
+  }
+  a.back { display: none; }
 }
 
 /* ---------------------------------------------------------
