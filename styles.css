@@ -295,6 +295,55 @@ select option {
   margin-top: 4px;
 }
 
+.podium-tracks {
+  margin-top: 12px;
+}
+
+.podium-tracks h4 {
+  margin: 0 0 8px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--fg);
+}
+
+.track-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.track-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 120px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 8px;
+  background: rgba(255, 255, 255, 0.02);
+  transition: all 0.2s ease;
+}
+
+.track-card:hover {
+  background: rgba(0, 200, 83, 0.05);
+  border-color: rgba(0, 200, 83, 0.3);
+}
+
+.track-card img {
+  width: 100%;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 4px;
+}
+
+.track-name {
+  font-size: 12px;
+  text-align: center;
+  color: var(--fg);
+  line-height: 1.2;
+}
+
 /* ---------------------------------------------------------
    BACK BUTTON
 --------------------------------------------------------- */

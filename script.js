@@ -176,6 +176,77 @@ function computeTeamDriverStats(teamName) {
   return { seasons: allSeasons, team, drivers: driverList };
 }
 
+// === Strecken mit Podiums für ein Team ===
+function computeTeamPodiumTracks(teamName) {
+  const norm = s => (s || '')
+    .toString()
+    .normalize('NFD').replace(/\p{Diacritic}/gu, '')
+    .toLowerCase().replace(/\s+/g, ' ').trim();
+
+  const target = norm(teamName);
+  const podiumTracks = new Set();
+
+  // --- Primär: vollständige Klassifikation aus data_full.json
+  if (DATA_FULL?.seasons) {
+    for (const season of DATA_FULL.seasons) {
+      for (const race of season.races || []) {
+        const trackName = race.track;
+        for (const row of race.classification || []) {
+          if (!row || norm(row.team) !== target) continue;
+          const pos = Number(row.position);
+          if (pos && pos <= 3) {
+            podiumTracks.add(trackName);
+          }
+        }
+      }
+    }
+  }
+
+  return Array.from(podiumTracks).sort();
+}
+
+// === Hilfsfunktion: Bild-Name für Strecke ===
+function getTrackImage(trackName) {
+  const trackImageMap = {
+    "Nürburgring (verkürzt)": "nürburgring-verkürzt.jpg",
+    "Hockenheimring (Kurzlayout)": "hockenheimring-kurzlayout.jpg",
+    "Lausitzring": "lausitzring.jpg",
+    "Norisring – Nürnberg (Stadtkurs)": "norisring-nürnberg-stadtkurs.jpg",
+    "Schleizer Dreieck": "schleizer-dreieck.jpg",
+    "Motorsport Arena Oschersleben": "motorsport-arena-oschersleben.jpg",
+    "Bilster Berg": "bilster-berg.jpg",
+    "Tempelhofer Feld – Berlin Rundkurs": "tempelhofkurs-berlin.jpg",
+    "Nordküsten Kurzstrecke Schleswig Holstein": "schleswig-holstein-küstenkurs.jpg",
+    "Breisgau Sprintkurs Freiburg": "breisgau-sprintkurs.jpg",
+    "Senftenberg See Rundkurs": "senftenberg-seerundkurs.jpg",
+    "Bodensee Ring Konstanz (Stadtkurs)": "stadtkurs-konstanz.jpg",
+    "Sachsenring (Finale)": "sachsenring.jpg",
+    "Breisgau–Sprintkurs Freiburg": "breisgau-sprintkurs.jpg",
+    "Bodensee–Ring Konstanz (Stadtkurs)": "stadtkurs-konstanz.jpg",
+    "Nordküsten–Kurzstrecke Schleswig-Holstein": "schleswig-holstein-küstenkurs.jpg"
+  };
+
+  if (trackImageMap[trackName]) {
+    return `images/${trackImageMap[trackName]}`;
+  }
+
+  // Fallback: Normalisierung
+  const norm = (s) => (s || '')
+    .toString()
+    .normalize('NFD').replace(/\p{Diacritic}/gu, '')
+    .toLowerCase()
+    .replace(/[ä]/g, "ae")
+    .replace(/[ö]/g, "oe")
+    .replace(/[ü]/g, "ue")
+    .replace(/[ß]/g, "ss")
+    .replace(/[^a-z0-9]/g, "-")
+    .replace(/-+/g, "-")
+    .replace(/^-|-$/g, "");
+
+  const base = norm(trackName);
+  return `images/${base}.jpg`;
+}
+
 // === Fahrer-Historie pro Team: wer fuhr wann (inkl. Stints) ===
 function computeTeamTenures(teamName) {
   const norm = s => (s || '')
@@ -457,6 +528,7 @@ async function renderTeam(id) {
   // Echte Stats aus den Daten berechnen
   const { seasons, team: teamStats, drivers } = computeTeamDriverStats(team.name);
   const tenure = computeTeamTenures(team.name);  // Historie (Stints, aktueller Kader)
+  const podiumTracks = computeTeamPodiumTracks(team.name);  // Strecken mit Podiums
 
   // Kopfbereich (Hero) inkl. funktionierendem Zurück-Link und echtem <img>
   app.innerHTML = `
@@ -470,6 +542,19 @@ async function renderTeam(id) {
           Team-Gesamtsiege: <strong>${teamStats.totalWins}</strong> ·
           Team-Podiums: <strong>${teamStats.totalPodiums}</strong>
         </div>
+        ${podiumTracks.length > 0 ? `
+        <div class="podium-tracks">
+          <h4>Podium-Strecken:</h4>
+          <div class="track-cards">
+            ${podiumTracks.map(track => `
+              <div class="track-card">
+                <img src="${getTrackImage(track)}" alt="${track}" onerror="this.src='images/placeholder.jpg'">
+                <div class="track-name">${track}</div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+        ` : ''}
       </div>
     </section>
 
