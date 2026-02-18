@@ -622,6 +622,7 @@ function updateActiveTab() {
 }
 
 function route() {
+  updateActiveTab(); // Update active tab indicator
   const hash = location.hash.slice(1); // "#/team/abc" -> "/team/abc"
 
   // /team/:id
