@@ -673,9 +673,9 @@ function renderTrack(id) {
       <div class="col-left">
         <h3>Grand‑Prix‑Sieger der letzten 3 Saisons</h3>
         <ul class="winners">${winners}</ul>
-        ${record}
       </div>
       <aside class="col-right">
+        ${record}
         ${mapHTML}
       </aside>
     </section>

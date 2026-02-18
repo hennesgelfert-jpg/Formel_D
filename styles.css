@@ -569,6 +569,28 @@ a.back:hover {
   align-items: start;
 }
 
+.col-left {
+  grid-column: 1;
+}
+
+.col-right {
+  grid-column: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.record {
+  text-align: center;
+  font-size: 14px;
+  color: var(--fg);
+  padding: 8px 12px;
+  background: rgba(0, 200, 83, 0.05);
+  border: 1px solid rgba(0, 200, 83, 0.2);
+  border-radius: var(--radius);
+}
+
 @media (max-width: 900px) {
   .track-bottom {
     grid-template-columns: 1fr;
