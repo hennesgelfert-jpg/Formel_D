@@ -3,6 +3,7 @@
   --fg: #f0f0f2;
   --muted: #9a9aa5;
   --accent: #00c853;
+  --team-color: #004225;
   --card: #14141a;
   --border: #2a2a30;
   --radius: 12px;
@@ -27,7 +28,7 @@ html,
 body {
   margin: 0;
   padding: 0;
-  background: linear-gradient(90deg, #004225 0%, #000000 50%, #004225 100%);
+  background: linear-gradient(90deg, var(--team-color) 0%, #000000 50%, var(--team-color) 100%);
   background-attachment: fixed;
   min-height: 100vh;
   color: var(--fg);

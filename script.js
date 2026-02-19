@@ -484,6 +484,10 @@ function trackCard(t) {
 
 function renderGallery() {
   document.getElementById("title").textContent = "Strecken";
+  
+  // Setze Farbe auf Standard British Racing Green zurück
+  document.documentElement.style.setProperty('--team-color', '#004225');
+  
   const cards = DATA.tracks.map(trackCard).join("");
   app.innerHTML = `<section class="grid">${cards}</section>`;
 }
@@ -494,6 +498,9 @@ function renderGallery() {
 async function renderTeams() {
   const data = await getTeams();
   document.getElementById("title").textContent = "Teams";
+  
+  // Setze Farbe auf Standard British Racing Green zurück
+  document.documentElement.style.setProperty('--team-color', '#004225');
 
   const cards = (data.teams || [])
     .map(
@@ -510,6 +517,24 @@ async function renderTeams() {
     .join("");
 
   app.innerHTML = `<section class="grid grid-teams">${cards}</section>`;
+}
+
+// === Team-Farbe basierend auf Team-Namen ===
+function getTeamAccentColor(teamName) {
+  const colorMap = {
+    "Audi WD-40 Racing": "#8B7500",           // Dunkelgelb
+    "Audi Redline Racing": "#8B0000",        // Dunkelrot
+    "ADAC Racing Team": "#8B7500",            // Dunkelgelb
+    "DEKRA BMW Motorsport": "#004D00",       // Dunkelgrün
+    "Opel Performance Motorsport": "#8B7500", // Dunkelgelb
+    "Mercedes-AMG Petronas": "#006666",       // Dunkeltürkis
+    "Porsche Motorsport": "#000000",         // Schwarz
+    "Liqui Moly Motorsport": "#6B0033",      // Blau Rot (Dunkelrot mit Blau)
+    "DHL Racing": "#660000",                   // Dunkles Rot
+    "Aral-Mini Racing": "#003366"              // Blau
+  };
+
+  return colorMap[teamName] || "#004225"; // Fallback auf Standardgrün
 }
 
 // ---------------------------------------------------------------
@@ -529,6 +554,10 @@ async function renderTeam(id) {
   const { seasons, team: teamStats, drivers } = computeTeamDriverStats(team.name);
   const tenure = computeTeamTenures(team.name);  // Historie (Stints, aktueller Kader)
   const podiumTracks = computeTeamPodiumTracks(team.name);  // Strecken mit Podiums
+  const teamColor = getTeamAccentColor(team.name);
+
+  // Setze Team-Farbe für Background-Gradient
+  document.documentElement.style.setProperty('--team-color', teamColor);
 
   // Kopfbereich (Hero) inkl. funktionierendem Zurück-Link und echtem <img>
   app.innerHTML = `
