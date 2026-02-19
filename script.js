@@ -522,15 +522,15 @@ async function renderTeams() {
 // === Team-Farbe basierend auf Team-Namen ===
 function getTeamAccentColor(teamName) {
   const colorMap = {
-    "Audi WD-40 Racing": "#8B7500",           // Dunkelgelb
-    "Audi Redline Racing": "#8B0000",        // Dunkelrot
-    "ADAC Racing Team": "#8B7500",            // Dunkelgelb
+    "Audi WD-40 Racing": "#7B7500",           // Dunkelgelb
+    "Audi Redline Racing": "#7B0000",        // Dunkelrot
+    "ADAC Racing Team": "#7B7500",            // Dunkelgelb
     "DEKRA BMW Motorsport": "#004D00",       // Dunkelgrün
-    "Opel Performance Motorsport": "#8B7500", // Dunkelgelb
+    "Opel Performance Motorsport": "#7B7500", // Dunkelgelb
     "Mercedes-AMG Petronas": "#006666",       // Dunkeltürkis
     "Porsche Motorsport": "#000000",         // Schwarz
     "Liqui Moly Motorsport": "#6B0033",      // Blau Rot (Dunkelrot mit Blau)
-    "DHL Racing": "#660000",                   // Dunkles Rot
+    "DHL Racing": "#7c0202",                   // Dunkles Rot
     "Aral-Mini Racing": "#003366"              // Blau
   };
 
