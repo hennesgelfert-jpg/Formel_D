@@ -570,6 +570,175 @@ a.back:hover {
   align-items: start;
 }
 
+/* ---------------------------------------------------------
+   NEWS SECTION
+--------------------------------------------------------- */
+.news-section {
+  margin-top: 48px;
+  padding: 32px;
+  border-top: 3px solid var(--team-color);
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.2), transparent);
+}
+
+.news-section h2 {
+  margin-top: 0;
+  font-size: 32px;
+  font-weight: 900;
+  margin-bottom: 32px;
+  color: var(--fg);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  border-bottom: 4px solid var(--team-color);
+  padding-bottom: 12px;
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.news-card {
+  background: linear-gradient(180deg, #1a1a20 0%, var(--card) 100%);
+  border: 3px solid #3a3a40;
+  border-radius: 0;
+  padding: 28px;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  position: relative;
+  overflow: hidden;
+}
+
+.news-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--team-color);
+}
+
+.news-card:hover {
+  border-color: var(--team-color);
+  box-shadow: 0 12px 32px rgba(0, 200, 83, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  transform: translateY(-4px);
+}
+
+.news-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 18px;
+  border-bottom: 2px solid var(--team-color);
+  padding-bottom: 12px;
+}
+
+.news-header h3 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 900;
+  color: var(--fg);
+  flex: 1;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  line-height: 1.2;
+}
+
+.news-date {
+  font-size: 13px;
+  color: var(--muted);
+  white-space: nowrap;
+  margin-left: 12px;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.news-body {
+  margin-bottom: 20px;
+  padding: 16px;
+  background: rgba(0, 66, 37, 0.1);
+  border-left: 4px solid var(--team-color);
+}
+
+.news-winner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  padding: 12px;
+  background: rgba(255, 215, 0, 0.08);
+  border-radius: 4px;
+}
+
+.news-winner strong {
+  color: var(--fg);
+  font-size: 16px;
+  font-weight: 900;
+}
+
+.news-winner em {
+  display: block;
+  font-style: normal;
+  font-size: 13px;
+  color: #f0f0f2;
+  font-weight: 600;
+}
+
+.badge-1st, .badge-2nd, .badge-3rd {
+  font-weight: 900;
+  font-size: 14px;
+  padding: 4px 10px;
+  border-radius: 2px;
+  min-width: 32px;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.badge-1st {
+  background: #FFD700;
+  color: #000;
+}
+
+.badge-2nd {
+  background: #C0C0C0;
+  color: #000;
+}
+
+.badge-3rd {
+  background: #CD7F32;
+  color: #fff;
+}
+
+.news-podium {
+  font-size: 14px;
+  color: var(--fg);
+  margin-bottom: 8px;
+  padding-left: 42px;
+  font-weight: 600;
+}
+
+.news-content {
+  flex: 1;
+  padding-top: 16px;
+  border-top: 2px dashed var(--border);
+  margin-top: auto;
+}
+
+.news-content p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--muted);
+  font-style: italic;
+  text-align: center;
+  padding: 16px 0;
+  line-height: 1.4;
+}
+
 .col-left {
   grid-column: 1;
 }
@@ -594,6 +763,10 @@ a.back:hover {
 
 @media (max-width: 900px) {
   .track-bottom {
+    grid-template-columns: 1fr;
+  }
+  
+  .news-grid {
     grid-template-columns: 1fr;
   }
 }

@@ -482,6 +482,99 @@ function trackCard(t) {
   `;
 }
 
+// === Letzte 4 Rennen aus 2028 für News-Sektion ===
+function getLatestRaces() {
+  if (!DATA_FULL?.seasons) return [];
+  const season2028 = DATA_FULL.seasons.find(s => s.year === 2028);
+  if (!season2028 || !season2028.races) return [];
+  
+  // Nimm die letzten 4 Rennen
+  const races = season2028.races.slice(-4).reverse();
+  return races.map(race => {
+    const firstPlace = race.classification?.[0];
+    const secondPlace = race.classification?.[1];
+    const thirdPlace = race.classification?.[2];
+    return {
+      track: race.track,
+      date: race.meta?.date || "–",
+      winner: firstPlace?.driver || "–",
+      winnerTeam: firstPlace?.team || "–",
+      second: secondPlace?.driver || "–",
+      third: thirdPlace?.driver || "–"
+    };
+  });
+}
+
+// === Hilfsfunktion: Bundesland für Strecke ermitteln ===
+function getStateForTrack(trackName) {
+  const s = (trackName || '').toLowerCase();
+  if (s.includes('berlin') || s.includes('tempelhof')) return 'Berlin';
+  if (s.includes('lausitz') || s.includes('senftenberg')) return 'Brandenburg';
+  if (s.includes('breisgau') || s.includes('freiburg') || s.includes('konstanz') || s.includes('bodensee')) return 'Baden‑Württemberg';
+  if (s.includes('hockenheim')) return 'Baden‑Württemberg';
+  if (s.includes('nürburgring') || s.includes('nurburgring') || s.includes('n-rburgring')) return 'Rheinland‑Pfalz';
+  if (s.includes('norisring') || s.includes('nürnberg') || s.includes('nurnberg')) return 'Bayern';
+  if (s.includes('bilster')) return 'Nordrhein‑Westfalen';
+  if (s.includes('oschersleben')) return 'Sachsen‑Anhalt';
+  if (s.includes('sachsenring')) return 'Sachsen';
+  // Schleizer Dreieck -> Thüringen
+  if (s.includes('schleiz') || s.includes('schleizer')) return 'Thüringen';
+  // Nord-/Nordküsten‑Rundkurs -> Schleswig-Holstein
+  if (s.includes('nord') || s.includes('nordküsten') || s.includes('schleswig')) return 'Schleswig-Holstein';
+  return trackName || 'Deutschland';
+}
+
+// === Helfer: Datum auf ganzes Wochenende erweitern ===
+function getWeekendRange(dateStr) {
+  if (!dateStr) return dateStr || '–';
+  // Versuche ersten Tag, Monat und Jahr zu extrahieren
+  const m = dateStr.match(/(\d{1,2}).*?([A-Za-zÄÖÜäöüß]+)\s+(\d{4})/);
+  if (!m) return dateStr;
+  const startDay = parseInt(m[1], 10);
+  const monthName = m[2];
+  const year = parseInt(m[3], 10);
+
+  const months = {
+    jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7, sep: 8, oct: 9, nov: 10, dec: 11,
+    januar:0, februar:1, märz:2, maerz:2, april:3, mai:4, juni:5, juli:6, august:7, september:8, oktober:9, november:10, dezember:11,
+    march:2, april:3, may:4, june:5, july:6
+  };
+
+  const key = monthName.toLowerCase().slice(0,3);
+  const monthIdx = months[key] !== undefined ? months[key] : months[monthName.toLowerCase()] || 0;
+
+  const startDate = new Date(year, monthIdx, startDay);
+  const endDate = new Date(startDate);
+  endDate.setDate(startDate.getDate() + 2);
+
+  const monthDisplay = (d) => d.toLocaleString('de-DE', { month: 'long' });
+  if (startDate.getMonth() === endDate.getMonth()) {
+    return `${startDate.getDate()}.–${endDate.getDate()}. ${monthDisplay(startDate)} ${startDate.getFullYear()}`;
+  }
+  return `${startDate.getDate()}. ${monthDisplay(startDate)} – ${endDate.getDate()}. ${monthDisplay(endDate)} ${startDate.getFullYear()}`;
+}
+
+// === Helfer: Farbe für Trophäe pro Strecke ===
+function getTrophyColor(trackName) {
+  const palette = ['#FFD700','#C0C0C0','#CD7F32','#d32f2f','#0066cc','#003366','#6B0033','#00D4FF','#004D00'];
+  if (!trackName) return palette[0];
+  let h = 0;
+  for (let i=0;i<trackName.length;i++) h = (h*31 + trackName.charCodeAt(i)) >>> 0;
+  return palette[h % palette.length];
+}
+
+// === Helfer: kleines animiertes Trophäen-SVG (inline) ===
+function trophySVG(color) {
+  return `
+    <span class="news-trophy" style="--trophy-color:${color}">
+      <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M8 2h8v2a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4V2z" fill="var(--trophy-color)" />
+        <path d="M6 6v2a4 4 0 0 0 4 4h4a4 4 0 0 0 4-4V6" stroke="#111" stroke-opacity="0.12" />
+        <rect x="8" y="14" width="8" height="2" rx="1" fill="#222" opacity="0.6" />
+      </svg>
+    </span>
+  `;
+}
 function renderGallery() {
   document.getElementById("title").textContent = "Strecken";
   
@@ -489,7 +582,42 @@ function renderGallery() {
   document.documentElement.style.setProperty('--team-color', '#004225');
   
   const cards = DATA.tracks.map(trackCard).join("");
-  app.innerHTML = `<section class="grid">${cards}</section>`;
+  const latestRaces = getLatestRaces();
+  const newsHTML = latestRaces.length > 0 ? `
+    <section class="news-section">
+      <h2>Aktuelle News – Saison 2028</h2>
+      <div class="news-grid">
+        ${latestRaces.map(race => `
+          <article class="news-card">
+            <div class="news-header">
+              ${trophySVG(getTrophyColor(race.track))}
+              <h3>Der Große Preis von ${getStateForTrack(race.track)}</h3>
+              <span class="news-date">${getWeekendRange(race.date)}</span>
+            </div>
+            <div class="news-body">
+              <div class="news-winner">
+                <span class="badge-1st">1.</span>
+                <div>
+                  <strong>${race.winner}</strong>
+                  <em>${race.winnerTeam}</em>
+                </div>
+              </div>
+              <div class="news-podium">
+                <span class="badge-2nd">2.</span> ${race.second}
+              </div>
+              <div class="news-podium">
+                <span class="badge-3rd">3.</span> ${race.third}
+              </div>
+            </div>
+            <div class="news-content">
+              <p>Platz für Rennbericht...</p>
+            </div>
+          </article>
+        `).join('')}
+      </div>
+    </section>
+  ` : '';
+  app.innerHTML = `<section class="grid">${cards}</section>${newsHTML}`;
 }
 
 // ---------------------------------------------------------------
