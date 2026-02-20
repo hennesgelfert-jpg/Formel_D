@@ -482,6 +482,70 @@ function trackCard(t) {
   `;
 }
 
+// === Track-Name zu ID auflösen (mit explizitem Mapping) ===
+function getTrackIdByName(trackName) {
+  if (!trackName || !DATA?.tracks) return null;
+  
+  // Explizite Mapping-Tabelle für alle Namensvarianten in data_full.json -> data.json IDs
+  const trackNameToId = {
+    "Bilster Berg": "bilster-berg",
+    "Bodensee Ring Konstanz (Stadtkurs)": "bodensee-ring-konstanz-stadtkurs",
+    "Bodensee–Ring Konstanz (Stadtkurs)": "bodensee-ring-konstanz-stadtkurs",
+    "Breisgau Sprintkurs Freiburg": "breisgau-sprintkurs-freiburg",
+    "Breisgau–Sprintkurs Freiburg": "breisgau-sprintkurs-freiburg",
+    "Hockenheimring (Kurzlayout)": "hockenheimring-kurzlayout",
+    "Lausitzring": "lausitzring",
+    "Motorsport Arena Oschersleben": "motorsport-arena-oschersleben",
+    "Nordküsten Kurzstrecke Schleswig Holstein": "nordküsten-kurzstrecke-schleswig-holstein",
+    "Nordküsten–Kurzstrecke Schleswig-Holstein": "nordküsten-kurzstrecke-schleswig-holstein",
+    "Norisring – Nürnberg (Stadtkurs)": "norisring-n-rnberg-stadtkurs",
+    "Nürburgring (verkürzt)": "n-rburgring-verk-rzt",
+    "Sachsenring (Finale)": "sachsenring",
+    "Schleizer Dreieck": "schleizer-dreieck",
+    "Senftenberg See Rundkurs": "senftenberg-see-rundkurs",
+    "Senftenberg–See–Rundkurs": "senftenberg-see-rundkurs",
+    "Tempelhofer Feld – Berlin Rundkurs": "tempelhofer-feld-berlin-rundkurs"
+  };
+  
+  // Direkt aus Mapping-Tabelle
+  if (trackNameToId[trackName]) {
+    return trackNameToId[trackName];
+  }
+  
+  // Fallback: versuche Direct-Match in DATA.tracks
+  const track = DATA.tracks.find(t => (t.name || '').toLowerCase() === trackName.toLowerCase());
+  if (track?.id) return track.id;
+  
+  return null;
+}
+
+// === Rennstrecken für eine bestimmte Saison (sortiert nach Round) ===
+function raceCardForSeason(race, raceIndex) {
+  const trackName = race.track || "–";
+  const trackId = getTrackIdByName(trackName) || normalizeName(trackName);
+  const round = race.round || (raceIndex + 1);
+  const date = getWeekendRange(race.meta?.date) || "–";
+  const firstPlace = race.classification?.[0];
+  const winner = firstPlace?.driver || "–";
+  const winnerTeam = firstPlace?.team || "–";
+  
+  // Bild für die Strecke
+  const img = `<img class="thumb" src="${getTrackImage(trackName)}" alt="${trackName}"
+     onerror="this.src='https://picsum.photos/seed/${normalizeName(trackName)}/640/360'">`;
+
+  return `
+    <article class="card" onclick="location.hash='#/track/${trackId}'">
+      <div class="race-round-badge">${round}. Rennen</div>
+      ${img}
+      <div class="card-body">
+        <h2>${trackName}</h2>
+        <p><span class="small race-date">${date}</span></p>
+        <p><span class="small">Sieger: ${winner} (${winnerTeam})</span></p>
+      </div>
+    </article>
+  `;
+}
+
 // === Letzte 4 Rennen aus 2028 für News-Sektion ===
 function getLatestRaces() {
   if (!DATA_FULL?.seasons) return [];
@@ -581,8 +645,25 @@ function renderGallery() {
   // Setze Farbe auf Standard British Racing Green zurück
   document.documentElement.style.setProperty('--team-color', '#004225');
   
-  const cards = DATA.tracks.map(trackCard).join("");
-  const latestRaces = getLatestRaces();
+  // Wenn selectedYear gesetzt ist, zeige Rennen aus dieser Saison
+  let cardsHTML = "";
+  if (selectedYear && DATA_FULL?.seasons) {
+    const season = DATA_FULL.seasons.find(s => s.year === selectedYear);
+    if (season && season.races && season.races.length > 0) {
+      // Sortiere Races nach round
+      const sortedRaces = [...season.races].sort((a, b) => (a.round || 0) - (b.round || 0));
+      cardsHTML = sortedRaces.map((race, idx) => raceCardForSeason(race, idx)).join("");
+    } else if (DATA?.tracks) {
+      // Fallback auf statische Tracks, falls Saison nicht in DATA_FULL vorhanden ist
+      cardsHTML = DATA.tracks.map(trackCard).join("");
+    }
+  } else if (DATA?.tracks) {
+    // Fallback auf statische Tracks, wenn selectedYear nicht gesetzt ist
+    cardsHTML = DATA.tracks.map(trackCard).join("");
+  }
+  
+  // News-Sektion nur für 2028-Saison
+  const latestRaces = selectedYear === 2028 ? getLatestRaces() : [];
   const newsHTML = latestRaces.length > 0 ? `
     <section class="news-section">
       <h2>Aktuelle News – Saison 2028</h2>
@@ -617,7 +698,8 @@ function renderGallery() {
       </div>
     </section>
   ` : '';
-  app.innerHTML = `<section class="grid">${cards}</section>${newsHTML}`;
+  
+  app.innerHTML = `<section class="grid">${cardsHTML}</section>${newsHTML}`;
 }
 
 // ---------------------------------------------------------------
