@@ -324,10 +324,18 @@ select option {
   font-weight: 700;
 }
 
-.hero-subtitle {
+..hero-subtitle {
   color: var(--muted);
   font-size: 14px;
   margin-top: 4px;
+}
+
+.season-description {
+  margin-top: 12px;
+  color: #666;
+  font-size: 0.96rem;
+  line-height: 1.55;
+  max-width: 720px;
 }
 
 .podium-tracks {

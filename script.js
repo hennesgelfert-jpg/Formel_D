@@ -160,7 +160,7 @@ function renderTeamLink(teamName) {
 }
 
 function getSeasonWinnerImage(year) {
-  return `winnerpics/${year}.png`;
+  return resolveAssetPath(`winnerpics/${year}.png`);
 }
 
 function computeSeasonDriverTeams(season) {
@@ -359,6 +359,7 @@ function transformSeason2029Data(rawSeason) {
     season_no: Number(rawSeason?.saison) || 4,
     season_name: `Saison ${Number(rawSeason?.saison) || 4}`,
     year: Number(rawSeason?.jahr) || 2029,
+    description: rawSeason?.beschreibung || rawSeason?.description || "",
     races,
     standings: {
       drivers: computedStandings.drivers,
@@ -384,12 +385,18 @@ async function loadSeason2029() {
 function mergeSeasonIntoBaseData(season) {
   if (!season?.year) return;
 
+  const seasonDescription = (DATA?.seasons || []).find(item => Number(item.year) === Number(season.year))?.description;
+  if (seasonDescription) {
+    season.description = seasonDescription;
+  }
+
   if (DATA?.seasons) {
     const exists = DATA.seasons.some(item => Number(item.year) === Number(season.year));
     if (!exists) {
       DATA.seasons.push({
         id: `s${season.season_no || DATA.seasons.length + 1}`,
-        year: Number(season.year)
+        year: Number(season.year),
+        description: seasonDescription || ""
       });
       DATA.seasons.sort((a, b) => Number(a.year) - Number(b.year));
     }
@@ -1117,6 +1124,11 @@ async function renderSeason(year) {
   const raceCount = (season.races || []).length;
   const winnerImage = getSeasonWinnerImage(seasonYear);
   const constructorLogo = getTeamLogoPathByName(teamChampion?.team);
+  const seasonDescription = displayText(
+    (DATA.seasons || []).find(item => Number(item.year) === seasonYear)?.description ||
+    season.description ||
+    ""
+  );
 
   const driverRows = driverStandings.map(row => `
     <tr${row.position === 1 ? ` class="champion-row"` : ""}>
@@ -1141,6 +1153,7 @@ async function renderSeason(year) {
         <div class="season-header-copy">
           <span class="season-kicker">Abschlussstand ${seasonYear}</span>
           <h2>Saison ${seasonYear}</h2>
+          ${seasonDescription ? `<p class="season-description">${seasonDescription}</p>` : ``}
           <p class="small">${raceCount} Rennen - Fahrerwertung und Konstrukteursmeisterschaft</p>
         </div>
         ${

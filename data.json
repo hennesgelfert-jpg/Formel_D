@@ -3,15 +3,23 @@
   "seasons": [
     {
       "id": "s1",
-      "year": 2026
+      "year": 2026,
+      "description": "Die erste Saison der Formel D startete im Jahr 2026 mit einem direkt spannenden Auftakt. Neue Teams, neu gebaute Strecken und ein durchaus erfahrenes Grid machten diese Saison zu einer ganz besonderen. Während wir nach den ersten 4 Rennen 4 verschiedene Sieger hatten, kristallisierte sich im Rest der Saison ein Zweikampf zwischen Pierre Gäsly (Audi Redline Racing) und Ronny Rongus (ADAC Racing Team) heraus, den am Ende Pierre Gäsly für sich entscheiden konnte."
     },
     {
       "id": "s2",
-      "year": 2027
+      "year": 2027,
+      "description": "Die Saison 2027 der Formel D startete mit einigen spannenden Transfers: Nico Wagler wechselte von Opel Performance Motorsport zu Audi WD-40 Racing, Thomas Gobilod ging von Audi zu Porsche Motorsport, Ralf Zumacher schloss sich nach seinem Wechsel Liqui Moly Motorsport an, Charlie Löckle ging zum ADAC Racing Team und Max Mustermann kehrte zu Opel Performance Motorsport zurück. Auf der Strecke entwickelte sich schnell ein intensiver Zweikampf zwischen Pierre Gäsly und Ronny Rongus, die sich über die gesamte Saison hinweg nichts schenkten. Beide lieferten konstant starke Ergebnisse, sodass die Entscheidung bis zum letzten Rennen offen blieb. Am Ende konnte sich Gäsly in einem historischen Finale durchsetzen und gewann seine zweite Weltmeisterschaft erst im letzten Rennen."
     },
     {
       "id": "s3",
-      "year": 2028
+      "year": 2028,
+      "description": "Die Saison 2028 der Formel D begann erneut mit einigen bedeutenden Wechseln im Fahrerfeld: Kai Hai ging von DEKRA BMW Motorsport zu Liqui Moly Motorsport, Charlie Löckle wechselte zu Aral-Mini Racing, Luca Jaculi schloss sich Audi Redline Racing an, Marcus Webberton ging zu Mercedes-AMG Petronas und Sebastian Veuttel kehrte zu DEKRA BMW Motorsport zurück. Auf der Strecke dominierte in diesem Jahr jedoch ein Fahrer klar das Geschehen. Pierre Gäsly zeigte über die gesamte Saison hinweg eine beeindruckende Konstanz und setzte sich früh an die Spitze der Meisterschaft, ohne ernsthaft unter Druck zu geraten. Das letzte Rennen am Schleizer Dreieck markierte schließlich nicht nur den Abschluss der Saison, sondern auch das Karriereende von Gäsly in der Formel D. Am Rennwochenende verkündete er überraschend seinen Rücktritt und krönte seine Abschiedssaison mit einem souveränen Weltmeistertitel."
+    },
+    {
+      "id": "s4",
+      "year": 2029,
+      "description": "Die Saison 2029 der Formel D begann mit einigen großen Veränderungen. Neue Regeln wie der Performancefaktor für die Fahrzeuge, strengere Mindestgewichte und das neue E-Boost-System sorgten für frischen Wind im Feld. Zudem trat Pierre Gäsly nach seinem Titelgewinn 2028 zurück, woraufhin Audi Redline Racing mit Rookie Rene Redo Dost in die Saison ging. Auch auf dem Transfermarkt war viel Bewegung: Richard Verschoor wechselte zu Mercedes-AMG Petronas, Louis Schinkton zu Porsche Motorsport, Fritz Schibidi zu Liqui Moly Motorsport, Charlie Löckle zu Aral-Mini Racing und Luca Jaculi zurück zu Audi WD-40 Racing. Auf der Strecke entwickelte sich die Saison jedoch deutlich einseitiger als erwartet. Ronny Rongus dominierte das Jahr von Beginn an und ließ der Konkurrenz kaum eine Chance. Mit konstant starken Leistungen und zahlreichen Siegen setzte er sich früh an die Spitze der Meisterschaft. Am Ende krönte sich Rongus mit einer der dominantesten Saisons der Geschichte zum Weltmeister und gewann den Titel mit einem Vorsprung von 88 Punkten auf Marcus Webberton – ein historischer Abstand in der Formel D."
     }
   ],
   "tracks": [
