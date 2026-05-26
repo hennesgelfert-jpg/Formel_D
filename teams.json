@@ -3,7 +3,7 @@
     {
       "id": "audi-wd40-racing",
       "name": "Audi WD-40 Racing",
-      "logo": "/logos/audi-wd40-racing.png",
+      "logo": "logos/audi-wd40-racing.png",
       "drivers": [
         {
           "id": "richard-verschoor",
@@ -27,7 +27,7 @@
     {
       "id": "audi-redline-racing",
       "name": "Audi Redline Racing",
-      "logo": "/logos/audi-redline-racing.png",
+      "logo": "logos/audi-redline-racing.png",
       "drivers": [
         {
           "id": "pierre-gasly",
@@ -51,7 +51,7 @@
     {
       "id": "adac-racing-team",
       "name": "ADAC Racing Team",
-      "logo": "/logos/adac-racing-team.png",
+      "logo": "logos/adac-racing-team.png",
       "drivers": [
         {
           "id": "max-mustermann",
@@ -75,7 +75,7 @@
     {
       "id": "dekra-bmw-motorsport",
       "name": "DEKRA BMW Motorsport",
-      "logo": "/logos/dekra-bmw-motorsport.png",
+      "logo": "logos/dekra-bmw-motorsport.png",
       "drivers": [
         {
           "id": "sebastian-veuttel",
@@ -99,7 +99,7 @@
     {
       "id": "opel-performance-motorsport",
       "name": "Opel Performance Motorsport",
-      "logo": "/logos/opel-performance-motorsport.png",
+      "logo": "logos/opel-performance-motorsport.png",
       "drivers": [
         {
           "id": "nico-wagler",
@@ -123,7 +123,7 @@
     {
       "id": "mercedes-amg-petronas",
       "name": "Mercedes-AMG Petronas",
-      "logo": "/logos/mercedes-amg-petronas.png",
+      "logo": "logos/mercedes-amg-petronas.png",
       "drivers": [
         {
           "id": "marcus-webberton",
@@ -147,7 +147,7 @@
     {
       "id": "porsche-motorsport",
       "name": "Porsche Motorsport",
-      "logo": "/logos/porsche-motorsport.png",
+      "logo": "logos/porsche-motorsport.png",
       "drivers": [
         {
           "id": "fritz-schibidi",
@@ -171,7 +171,7 @@
     {
       "id": "liqui-moly-motorsport",
       "name": "Liqui Moly Motorsport",
-      "logo": "/logos/liqui-moly-motorsport.png",
+      "logo": "logos/liqui-moly-motorsport.png",
       "drivers": [
         {
           "id": "hennes-gelfert",
@@ -195,7 +195,7 @@
     {
       "id": "dhl-racing",
       "name": "DHL Racing",
-      "logo": "/logos/dhl-racing.png",
+      "logo": "logos/dhl-racing.png",
       "drivers": [
         {
           "id": "fernando-rookie",
@@ -219,7 +219,7 @@
     {
       "id": "aral-mini-racing",
       "name": "Aral-Mini Racing",
-      "logo": "/logos/aral-mini-racing.png",
+      "logo": "logos/aral-mini-racing.png",
       "drivers": [
         {
           "id": "kenny-kleeberg",

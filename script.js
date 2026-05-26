@@ -247,6 +247,11 @@ function getTrackImage(trackName) {
   return `images/${base}.jpg`;
 }
 
+function resolveAssetPath(path) {
+  if (!path) return path;
+  return path.startsWith("/") ? path.slice(1) : path;
+}
+
 // === Fahrer-Historie pro Team: wer fuhr wann (inkl. Stints) ===
 function computeTeamTenures(teamName) {
   const norm = s => (s || '')
@@ -546,14 +551,14 @@ function raceCardForSeason(race, raceIndex) {
   `;
 }
 
-// === Letzte 4 Rennen aus 2028 für News-Sektion ===
-function getLatestRaces() {
+// === Letzte 4 Rennen für eine Saison (für News-Sektion) ===
+function getLatestRaces(year) {
   if (!DATA_FULL?.seasons) return [];
-  const season2028 = DATA_FULL.seasons.find(s => s.year === 2028);
-  if (!season2028 || !season2028.races) return [];
+  const season = DATA_FULL.seasons.find(s => s.year === year);
+  if (!season || !season.races) return [];
   
   // Nimm die letzten 4 Rennen
-  const races = season2028.races.slice(-4).reverse();
+  const races = season.races.slice(-4).reverse();
   return races.map(race => {
     const firstPlace = race.classification?.[0];
     const secondPlace = race.classification?.[1];
@@ -639,6 +644,54 @@ function trophySVG(color) {
     </span>
   `;
 }
+
+// === Erzeuge kurzen, spannenden Rennbericht für Newsfeed ===
+function generateRaceReport(race) {
+  const track = race.track || "unbekannter Strecke";
+  const winner = race.winner || "ein Fahrer";
+  const second = race.second || "ein Konkurrent";
+  const third = race.third || "ein weiterer Fahrer";
+
+  // Zufallsgenerator mit fester Seed für Konsistenz über Seitenladevorgänge
+  function seededRandom(seed) {
+    let h = 2166136261 >>> 0;
+    for (let i = 0; i < seed.length; i++) {
+      h ^= seed.charCodeAt(i);
+      h = Math.imul(h, 16777619) >>> 0;
+    }
+    return function () {
+      h ^= h << 13;
+      h >>>= 0;
+      h ^= h >>> 17;
+      h >>>= 0;
+      h ^= h << 5;
+      h >>>= 0;
+      return (h >>> 0) / 0xffffffff;
+    };
+  }
+  const rnd = seededRandom(track + winner);
+
+  const startPos = Math.floor(rnd() * 7) + 2; // 2–8
+
+  // Templates für Variation
+  const templates = [
+    `Nach chaotischem Start auf der ${track} kämpfte sich ${winner} von Platz ${startPos} nach vorne und überholte ${second} in der letzten Runde.`,
+    `${winner} dominierte das Feld am ${track} und lieferte sich ein spannendes Duell mit ${second}, bevor er sich vorn behauptete.`,
+    `Am ${track} gab es ein dramatisches Finish: ${winner} setzte in Kurve 12 zum Überholmanöver gegen ${second} an und sicherte sich so den Sieg.`,
+    `Trotz Startposition ${startPos} auf der ${track} arbeitete sich ${winner} Runde um Runde nach vorn und ließ ${second} und ${third} hinter sich.`,
+    `Ein technisches Problem kostete ${winner} Zeit, doch auf der ${track} bewies er Kampfgeist und eroberte in einem spektakulären Schlussspurt den ersten Platz.`
+  ];
+
+  let report;
+  // Sonderfall für namentlich genannten Fahrer
+  if (winner.toLowerCase().includes("hennes gelfert")) {
+    report = `Hennes Gelfert startete das Rennen auf dem ${track} überraschend nur von Platz ${startPos}, kämpfte sich aber unaufhaltsam an die Spitze zurück und gewann schließlich.`;
+  } else {
+    report = templates[Math.floor(rnd() * templates.length)];
+  }
+
+  return report + " Ein Rennen, das noch lange in Erinnerung bleibt!";
+}
 function renderGallery() {
   document.getElementById("title").textContent = "Strecken";
   
@@ -662,11 +715,12 @@ function renderGallery() {
     cardsHTML = DATA.tracks.map(trackCard).join("");
   }
   
-  // News-Sektion nur für 2028-Saison
-  const latestRaces = selectedYear === 2028 ? getLatestRaces() : [];
+  // News-Sektion für die ausgewählte Saison (oder die aktuellste, falls keine Wahl)
+  const newsYear = selectedYear || (DATA_FULL?.seasons?.slice(-1)[0]?.year);
+  const latestRaces = newsYear ? getLatestRaces(newsYear) : [];
   const newsHTML = latestRaces.length > 0 ? `
     <section class="news-section">
-      <h2>Aktuelle News – Saison 2028</h2>
+      <h2>Aktuelle News – Saison ${newsYear}</h2>
       <div class="news-grid">
         ${latestRaces.map(race => `
           <article class="news-card">
@@ -691,7 +745,7 @@ function renderGallery() {
               </div>
             </div>
             <div class="news-content">
-              <p>Platz für Rennbericht...</p>
+              <p>${generateRaceReport(race)}</p>
             </div>
           </article>
         `).join('')}
@@ -717,7 +771,7 @@ async function renderTeams() {
       (t) => `
     <article class="card team-card" onclick="location.hash='#/team/${t.id}'"
       <div class="team-card-body">
-        <img class="team-logo" src="${t.logo}" alt="${t.name}"
+        <img class="team-logo" src="${resolveAssetPath(t.logo)}" alt="${t.name}"
              onerror="this.src='https://picsum.photos/seed/${t.id}/160/160'">
         <h2>${t.name}</h2>
       </div>
@@ -774,7 +828,7 @@ async function renderTeam(id) {
     <a class="back" href="#/teams">← Zurück</a>
 
     <section class="hero">
-      <img src="${team.logo}" alt="${team.name}" onerror="this.src='https://picsum.photos/seed/${team.id}/800/450'">
+      <img src="${resolveAssetPath(team.logo)}" alt="${team.name}" onerror="this.src='https://picsum.photos/seed/${team.id}/800/450'">
       <div class="hero-body">
         <h2 class="hero-title">${team.name}</h2>
         <div class="small">
