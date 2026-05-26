@@ -75,6 +75,7 @@ function pick(rnd, arr) {
 // TEAMS — Laden
 // ---------------------------------------------------------------
 const TEAMS_URL = "teams.json";
+const SEASON_2029_SOURCE_URL = "formel_d_saison4_komplett_v2.js";
 let TEAMS = null;
 const FALLBACK_TEAM_BY_SEASON_POINTS = {
   2026: { 150: "Audi WD-40 Racing" },
@@ -141,6 +142,13 @@ function getTeamIdByName(teamName) {
   const target = normalizeName(displayText(teamName));
   const match = teams.find(team => normalizeName(displayText(team.name)) === target);
   return match?.id || null;
+}
+
+function getTeamLogoPathByName(teamName) {
+  const teams = TEAMS?.teams || [];
+  const target = normalizeName(displayText(teamName));
+  const match = teams.find(team => normalizeName(displayText(team.name)) === target);
+  return match?.logo ? resolveAssetPath(match.logo) : null;
 }
 
 function renderTeamLink(teamName) {
@@ -243,6 +251,156 @@ async function loadJsonWithFallback(urls) {
   }
 
   throw new Error(`Konnte keine der Dateien laden: ${urls.join(", ")}`);
+}
+
+async function loadTextWithFallback(urls) {
+  for (const url of urls) {
+    try {
+      const res = await fetch(url);
+      if (!res.ok) continue;
+      return await res.text();
+    } catch (_) {}
+  }
+
+  throw new Error(`Konnte keine der Dateien laden: ${urls.join(", ")}`);
+}
+
+function buildSeasonStandingsFromRaces(races) {
+  const driverTotals = new Map();
+  const teamTotals = new Map();
+
+  for (const race of races || []) {
+    for (const row of race.classification || []) {
+      const driver = (row.driver || "").trim();
+      const team = (row.team || "").trim();
+      const points = Number(row.points) || 0;
+
+      if (driver) driverTotals.set(driver, (driverTotals.get(driver) || 0) + points);
+      if (team) teamTotals.set(team, (teamTotals.get(team) || 0) + points);
+    }
+  }
+
+  const drivers = Array.from(driverTotals.entries())
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "de"))
+    .map(([driver, points], index) => ({
+      position: index + 1,
+      driver,
+      points
+    }));
+
+  const teams = Array.from(teamTotals.entries())
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "de"))
+    .map(([team, points], index) => ({
+      position: index + 1,
+      team,
+      points
+    }));
+
+  return { drivers, teams };
+}
+
+function normalizeSeason2029Race(rawRace) {
+  return {
+    round: Number(rawRace?.rennen_nummer) || 0,
+    track: rawRace?.strecke || "–",
+    meta: {
+      date: rawRace?.datum || "–",
+      distance_laps: rawRace?.distanz_runden ?? null,
+      base_lap_time_hint: rawRace?.basis_rundenzeit || null,
+      weather: rawRace?.wetter || null,
+      fastest_overall: rawRace?.schnellste_runde_gesamt
+        ? {
+            driver: rawRace.schnellste_runde_gesamt.fahrer || null,
+            team: rawRace.schnellste_runde_gesamt.team || null,
+            time: rawRace.schnellste_runde_gesamt.zeit || null
+          }
+        : null
+    },
+    classification: (rawRace?.ergebnisse || []).map(row => ({
+      position: Number(row?.pos) || null,
+      driver: row?.fahrer || null,
+      team: row?.team || null,
+      laps: row?.runden ?? null,
+      total_time: row?.gesamtzeit || null,
+      avg_lap: row?.durchschnittsrunde || null,
+      best_lap: row?.bestzeit || null,
+      pit_stops: row?.stopps ?? null,
+      points: row?.punkte ?? 0,
+      fl_point: row?.fastest_lap_marked ? 1 : 0,
+      status: row?.status || null,
+      start_position: row?.startplatz ?? null
+    })),
+    fastest_laps: (rawRace?.fahrer_schnellste_runden || []).map(row => ({
+      driver: row?.fahrer || null,
+      team: row?.team || null,
+      time: row?.zeit || null
+    }))
+  };
+}
+
+function transformSeason2029Data(rawSeason) {
+  const races = (rawSeason?.rennen || [])
+    .map(normalizeSeason2029Race)
+    .sort((a, b) => (a.round || 0) - (b.round || 0));
+
+  const computedStandings = buildSeasonStandingsFromRaces(races);
+
+  const teamStandings = (rawSeason?.teamwertung_gesamt || []).length
+    ? rawSeason.teamwertung_gesamt
+        .map(row => ({
+          position: Number(row?.pos) || 0,
+          team: row?.team || null,
+          points: Number(row?.punkte) || 0
+        }))
+        .sort((a, b) => a.position - b.position || b.points - a.points)
+    : computedStandings.teams;
+
+  return {
+    season_no: Number(rawSeason?.saison) || 4,
+    season_name: `Saison ${Number(rawSeason?.saison) || 4}`,
+    year: Number(rawSeason?.jahr) || 2029,
+    races,
+    standings: {
+      drivers: computedStandings.drivers,
+      teams: teamStandings
+    }
+  };
+}
+
+async function loadSeason2029() {
+  const text = await loadTextWithFallback([SEASON_2029_SOURCE_URL]);
+  const start = text.indexOf("{");
+  const end = text.lastIndexOf("};");
+
+  if (start === -1 || end === -1 || end <= start) {
+    throw new Error("Konnte Saison-2029-Daten nicht parsen");
+  }
+
+  const objectText = text.slice(start, end + 1);
+  const rawSeason = JSON.parse(objectText);
+  return transformSeason2029Data(rawSeason);
+}
+
+function mergeSeasonIntoBaseData(season) {
+  if (!season?.year) return;
+
+  if (DATA?.seasons) {
+    const exists = DATA.seasons.some(item => Number(item.year) === Number(season.year));
+    if (!exists) {
+      DATA.seasons.push({
+        id: `s${season.season_no || DATA.seasons.length + 1}`,
+        year: Number(season.year)
+      });
+      DATA.seasons.sort((a, b) => Number(a.year) - Number(b.year));
+    }
+  }
+
+  if (DATA_FULL?.seasons) {
+    DATA_FULL.seasons = DATA_FULL.seasons
+      .filter(item => Number(item.year) !== Number(season.year))
+      .concat(season)
+      .sort((a, b) => Number(a.year) - Number(b.year));
+  }
 }
 
 // === Team & Fahrer: Siege und Podiums pro Saison auswerten ===
@@ -689,6 +847,7 @@ function raceCardForSeason(race, raceIndex) {
   const trackName = race.track || "–";
   const trackId = getTrackIdByName(trackName) || normalizeName(trackName);
   const round = race.round || (raceIndex + 1);
+  const displayDate = formatRaceDate(race.meta?.date);
   const date = getWeekendRange(race.meta?.date) || "–";
   const firstPlace = race.classification?.[0];
   const winner = firstPlace?.driver || "–";
@@ -704,7 +863,7 @@ function raceCardForSeason(race, raceIndex) {
       ${img}
       <div class="card-body">
         <h2>${trackName}</h2>
-        <p><span class="small race-date">${date}</span></p>
+        <p><span class="small race-date">${displayDate || date}</span></p>
         <p><span class="small">Sieger: ${winner} (${winnerTeam})</span></p>
       </div>
     </article>
@@ -735,6 +894,32 @@ function getLatestRaces(year) {
 }
 
 // === Hilfsfunktion: Bundesland für Strecke ermitteln ===
+function formatRaceDate(dateStr) {
+  if (!dateStr) return dateStr || "â€“";
+
+  const numericRange = dateStr.match(/(\d{1,2})\.(\d{1,2})\.(\d{4}).*?(\d{1,2})\.(\d{1,2})\.(\d{4})/);
+  if (numericRange) {
+    const startDate = new Date(
+      Number(numericRange[3]),
+      Number(numericRange[2]) - 1,
+      Number(numericRange[1])
+    );
+    const endDate = new Date(
+      Number(numericRange[6]),
+      Number(numericRange[5]) - 1,
+      Number(numericRange[4])
+    );
+
+    const monthDisplay = (d) => d.toLocaleString("de-DE", { month: "long" });
+    if (startDate.getMonth() === endDate.getMonth()) {
+      return `${startDate.getDate()}.â€“${endDate.getDate()}. ${monthDisplay(startDate)} ${startDate.getFullYear()}`;
+    }
+    return `${startDate.getDate()}. ${monthDisplay(startDate)} â€“ ${endDate.getDate()}. ${monthDisplay(endDate)} ${startDate.getFullYear()}`;
+  }
+
+  return getWeekendRange(dateStr);
+}
+
 function getStateForTrack(trackName) {
   const s = (trackName || '').toLowerCase();
   if (s.includes('berlin') || s.includes('tempelhof')) return 'Berlin';
@@ -931,6 +1116,7 @@ async function renderSeason(year) {
   const teamChampion = teamStandings[0];
   const raceCount = (season.races || []).length;
   const winnerImage = getSeasonWinnerImage(seasonYear);
+  const constructorLogo = getTeamLogoPathByName(teamChampion?.team);
 
   const driverRows = driverStandings.map(row => `
     <tr${row.position === 1 ? ` class="champion-row"` : ""}>
@@ -957,6 +1143,21 @@ async function renderSeason(year) {
           <h2>Saison ${seasonYear}</h2>
           <p class="small">${raceCount} Rennen - Fahrerwertung und Konstrukteursmeisterschaft</p>
         </div>
+        ${
+          constructorLogo
+            ? `<figure class="season-constructor-mark">
+                <img
+                  src="${constructorLogo}"
+                  alt="Konstrukteursmeister ${displayText(teamChampion?.team || "")}"
+                  loading="lazy"
+                  onerror="this.parentElement.style.display='none'">
+                <figcaption>
+                  <strong>${displayText(teamChampion?.team || "-")}</strong>
+                  <span>Konstrukteursmeister</span>
+                </figcaption>
+              </figure>`
+            : ""
+        }
         <figure class="season-winner-media">
           <img
             src="${winnerImage}"
@@ -1288,6 +1489,13 @@ async function init() {
   try {
     DATA_FULL_ORIG = await loadJsonWithFallback(["data_full.original.json"]);
   } catch (_) {}
+
+  try {
+    const season2029 = await loadSeason2029();
+    mergeSeasonIntoBaseData(season2029);
+  } catch (err) {
+    console.warn("Saison 2029 konnte nicht geladen werden:", err);
+  }
 
   const sel = document.getElementById("Saison");
   if (sel && DATA.seasons && DATA.seasons.length) {

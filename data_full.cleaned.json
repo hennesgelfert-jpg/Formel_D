@@ -3143,7 +3143,7 @@
           "round": 1,
           "track": "Tempelhofer Feld – Berlin Rundkurs",
           "meta": {
-            "date": "13.–13. March 2027",
+            "date": "13.–15. März 2027",
             "distance_laps": 70,
             "base_lap_time_hint": "1:08.00",
             "weather": "Starker Regen, 10–14°C",
@@ -3370,7 +3370,7 @@
           "round": 2,
           "track": "Bilster Berg",
           "meta": {
-            "date": "24.–24. March 2027",
+            "date": "24.–26. März 2027",
             "distance_laps": 57,
             "base_lap_time_hint": "1:16.00",
             "weather": "Starker Regen, 10–14°C",
@@ -3597,7 +3597,7 @@
           "round": 3,
           "track": "Lausitzring",
           "meta": {
-            "date": "04.–04. April 2027",
+            "date": "04.–06. April 2027",
             "distance_laps": 58,
             "base_lap_time_hint": "1:14.00",
             "weather": "Heiß, 30–34°C",
@@ -3824,7 +3824,7 @@
           "round": 4,
           "track": "Breisgau–Sprintkurs Freiburg",
           "meta": {
-            "date": "16.–16. April 2027",
+            "date": "16.–18. April 2027",
             "distance_laps": 59,
             "base_lap_time_hint": "1:13.00",
             "weather": "Sonnig, 24–28°C",
@@ -4051,7 +4051,7 @@
           "round": 5,
           "track": "Sachsenring (Finale)",
           "meta": {
-            "date": "28.–28. April 2027",
+            "date": "28.–30. April 2027",
             "distance_laps": 56,
             "base_lap_time_hint": "1:15.00",
             "weather": "Starker Regen, 10–14°C",
@@ -4266,7 +4266,7 @@
           "round": 6,
           "track": "Motorsport Arena Oschersleben",
           "meta": {
-            "date": "13.–13. May 2027",
+            "date": "13.–15. Mai 2027",
             "distance_laps": 64,
             "base_lap_time_hint": "1:11.00",
             "weather": "Bewölkt, 16–20°C",
@@ -4481,7 +4481,7 @@
           "round": 7,
           "track": "Bodensee–Ring Konstanz (Stadtkurs)",
           "meta": {
-            "date": "28.–28. May 2027",
+            "date": "28.–30. Mai 2027",
             "distance_laps": 70,
             "base_lap_time_hint": "1:07.00",
             "weather": "Wechselhaft, gelegentliche Schauer",
@@ -4696,7 +4696,7 @@
           "round": 8,
           "track": "Nordküsten–Kurzstrecke Schleswig-Holstein",
           "meta": {
-            "date": "08.–08. June 2027",
+            "date": "08.–10. Juni 2027",
             "distance_laps": 74,
             "base_lap_time_hint": "1:04.00",
             "weather": "Sonnig, 24–28°C",
@@ -4923,7 +4923,7 @@
           "round": 9,
           "track": "Norisring – Nürnberg (Stadtkurs)",
           "meta": {
-            "date": "23.–23. June 2027",
+            "date": "23.–25. Juni 2027",
             "distance_laps": 72,
             "base_lap_time_hint": "1:06.00",
             "weather": "Wechselhaft, gelegentliche Schauer",
@@ -5138,7 +5138,7 @@
           "round": 10,
           "track": "Schleizer Dreieck",
           "meta": {
-            "date": "05.–05. July 2027",
+            "date": "05.–07. Juli 2027",
             "distance_laps": 55,
             "base_lap_time_hint": "1:19.00",
             "weather": "Wechselhaft, gelegentliche Schauer",
@@ -5365,7 +5365,7 @@
           "round": 11,
           "track": "Nürburgring (verkürzt)",
           "meta": {
-            "date": "21.–21. July 2027",
+            "date": "21.–23. Juli 2027",
             "distance_laps": 60,
             "base_lap_time_hint": "1:12.00",
             "weather": "Wechselhaft, gelegentliche Schauer",
@@ -5580,7 +5580,7 @@
           "round": 12,
           "track": "Hockenheimring (Kurzlayout)",
           "meta": {
-            "date": "06.–06. August 2027",
+            "date": "06.–08. August 2027",
             "distance_laps": 62,
             "base_lap_time_hint": "1:10.00",
             "weather": "Bewölkt, 16–20°C",
@@ -5807,7 +5807,7 @@
           "round": 13,
           "track": "Senftenberg–See–Rundkurs",
           "meta": {
-            "date": "22.–22. August 2027",
+            "date": "22.–24. August 2027",
             "distance_laps": 73,
             "base_lap_time_hint": "1:05.00",
             "weather": "Heiß, 30–34°C",
@@ -6185,7 +6185,7 @@
           "round": 1,
           "track": "Bilster Berg",
           "meta": {
-            "date": "11.–11. March 2028",
+            "date": "11.–13. März 2028",
             "distance_laps": 57,
             "base_lap_time_hint": "1:16.00",
             "weather": "Sonnig, 22–28°C",
@@ -6547,7 +6547,7 @@
           "round": 2,
           "track": "Motorsport Arena Oschersleben",
           "meta": {
-            "date": "25.–25. March 2028",
+            "date": "25.–27. März 2028",
             "distance_laps": 64,
             "base_lap_time_hint": "1:11.00",
             "weather": "Heiß, 30–35°C",
@@ -6909,7 +6909,7 @@
           "round": 3,
           "track": "Bodensee–Ring Konstanz (Stadtkurs)",
           "meta": {
-            "date": "05.–05. April 2028",
+            "date": "05.–07. April 2028",
             "distance_laps": 70,
             "base_lap_time_hint": "1:07.00",
             "weather": "Leichter Regen, 11–16°C",
@@ -7272,7 +7272,7 @@
           "round": 4,
           "track": "Norisring – Nürnberg (Stadtkurs)",
           "meta": {
-            "date": "16.–16. April 2028",
+            "date": "16.–18. April 2028",
             "distance_laps": 72,
             "base_lap_time_hint": "1:06.00",
             "weather": "Sonnig, 22–28°C",
@@ -7634,7 +7634,7 @@
           "round": 5,
           "track": "Nürburgring (verkürzt)",
           "meta": {
-            "date": "29.–29. April 2028",
+            "date": "29.–01. Mai 2028",
             "distance_laps": 60,
             "base_lap_time_hint": "1:12.00",
             "weather": "Leichter Regen, 11–16°C",
@@ -7997,7 +7997,7 @@
           "round": 6,
           "track": "Sachsenring (Finale)",
           "meta": {
-            "date": "13.–13. May 2028",
+            "date": "13.–15. Mai 2028",
             "distance_laps": 56,
             "base_lap_time_hint": "1:15.00",
             "weather": "Starker Regen, 9–13°C",
@@ -8359,7 +8359,7 @@
           "round": 7,
           "track": "Senftenberg–See–Rundkurs",
           "meta": {
-            "date": "24.–24. May 2028",
+            "date": "24.–26. Mai 2028",
             "distance_laps": 73,
             "base_lap_time_hint": "1:05.00",
             "weather": "Leichter Regen, 11–16°C",
@@ -8722,7 +8722,7 @@
           "round": 8,
           "track": "Breisgau–Sprintkurs Freiburg",
           "meta": {
-            "date": "07.–07. June 2028",
+            "date": "07.–09. Juni 2028",
             "distance_laps": 59,
             "base_lap_time_hint": "1:13.00",
             "weather": "Starker Regen, 9–13°C",
@@ -9084,7 +9084,7 @@
           "round": 9,
           "track": "Lausitzring",
           "meta": {
-            "date": "20.–20. June 2028",
+            "date": "20.–22. Juni 2028",
             "distance_laps": 58,
             "base_lap_time_hint": "1:14.00",
             "weather": "Wechselhaft, vereinzelte Schauer",
@@ -9443,7 +9443,7 @@
           "round": 10,
           "track": "Tempelhofer Feld – Berlin Rundkurs",
           "meta": {
-            "date": "05.–05. July 2028",
+            "date": "05.–07. Juli 2028",
             "distance_laps": 70,
             "base_lap_time_hint": "1:08.00",
             "weather": "Sonnig, 22–28°C",
@@ -9805,7 +9805,7 @@
           "round": 11,
           "track": "Nordküsten–Kurzstrecke Schleswig-Holstein",
           "meta": {
-            "date": "19.–19. July 2028",
+            "date": "19.–21. Juli 2028",
             "distance_laps": 74,
             "base_lap_time_hint": "1:04.00",
             "weather": "Sonnig, 22–28°C",
@@ -10167,7 +10167,7 @@
           "round": 12,
           "track": "Hockenheimring (Kurzlayout)",
           "meta": {
-            "date": "02.–02. August 2028",
+            "date": "02.–04. August 2028",
             "distance_laps": 62,
             "base_lap_time_hint": "1:10.00",
             "weather": "Bewölkt, 14–20°C",
@@ -10529,7 +10529,7 @@
           "round": 13,
           "track": "Schleizer Dreieck",
           "meta": {
-            "date": "17.–17. August 2028",
+            "date": "17.–19. August 2028",
             "distance_laps": 55,
             "base_lap_time_hint": "1:19.00",
             "weather": "Leichter Regen, 11–16°C",
