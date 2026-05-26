@@ -76,6 +76,11 @@ function pick(rnd, arr) {
 // ---------------------------------------------------------------
 const TEAMS_URL = "teams.json";
 let TEAMS = null;
+const FALLBACK_TEAM_BY_SEASON_POINTS = {
+  2026: { 150: "Audi WD-40 Racing" },
+  2027: { 154: "Audi WD-40 Racing" },
+  2028: { 115: "Audi WD-40 Racing" }
+};
 
 async function getTeams() {
   if (TEAMS) return TEAMS;
@@ -83,6 +88,161 @@ async function getTeams() {
   if (!res.ok) throw new Error("Konnte teams.json nicht laden");
   TEAMS = await res.json();
   return TEAMS;
+}
+
+function decodePossiblyBrokenText(value) {
+  const text = (value || "").toString();
+  if (!/[Ãâ]/.test(text)) return text;
+
+  try {
+    return decodeURIComponent(escape(text));
+  } catch (_) {
+    return text;
+  }
+}
+
+function displayText(value) {
+  return decodeNormalizedText(value);
+}
+
+function decodeNormalizedText(value) {
+  const text = value == null ? "" : String(value);
+  if (!/[\u00C3\u00E2]/.test(text)) return text;
+
+  try {
+    return decodeURIComponent(escape(text));
+  } catch (_) {
+    return text;
+  }
+}
+
+function isPlaceholderTeamName(value) {
+  const team = displayText(value).trim();
+  if (!team) return true;
+  if (/^\d+$/.test(team)) return true;
+
+  const normalized = team.toLowerCase();
+  return normalized === "racing" || normalized === "rennen";
+}
+
+function isMeaningfulTeamName(value) {
+  const team = displayText(value).trim();
+  return Boolean(team) && !isPlaceholderTeamName(team);
+}
+
+function getCleanStandingTeamName(teamName, seasonYear, points) {
+  const team = displayText(teamName).trim();
+  if (isMeaningfulTeamName(team)) return team;
+  return FALLBACK_TEAM_BY_SEASON_POINTS[seasonYear]?.[Number(points)] || null;
+}
+
+function getTeamIdByName(teamName) {
+  const teams = TEAMS?.teams || [];
+  const target = normalizeName(displayText(teamName));
+  const match = teams.find(team => normalizeName(displayText(team.name)) === target);
+  return match?.id || null;
+}
+
+function renderTeamLink(teamName) {
+  const label = displayText(teamName).trim() || "-";
+  const id = getTeamIdByName(label);
+  return id
+    ? `<a class="team-link" href="#/team/${encodeURIComponent(id)}">${label}</a>`
+    : label;
+}
+
+function getSeasonWinnerImage(year) {
+  return `winnerpics/${year}.png`;
+}
+
+function computeSeasonDriverTeams(season) {
+  const counts = new Map();
+
+  const registerTeam = (driverName, teamName) => {
+    const driver = displayText(driverName).trim();
+    const team = displayText(teamName).trim();
+    if (!driver || !isMeaningfulTeamName(team)) return;
+
+    if (!counts.has(driver)) counts.set(driver, new Map());
+    const perTeam = counts.get(driver);
+    perTeam.set(team, (perTeam.get(team) || 0) + 1);
+  };
+
+  for (const race of season?.races || []) {
+    for (const row of race.classification || []) {
+      registerTeam(row?.driver, row?.team);
+    }
+
+    for (const lap of race.fastest_laps || []) {
+      registerTeam(lap?.driver, lap?.team);
+    }
+  }
+
+  const resolved = {};
+  counts.forEach((teams, driver) => {
+    const bestTeam = Array.from(teams.entries())
+      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "de"))[0]?.[0];
+    if (bestTeam) resolved[driver] = bestTeam;
+  });
+
+  return resolved;
+}
+
+function buildSeasonDriverStandings(season) {
+  const driverTeams = computeSeasonDriverTeams(season);
+
+  return (season?.standings?.drivers || []).map(row => {
+    const driver = displayText(row?.driver).trim();
+    return {
+      position: Number(row?.position) || 0,
+      driver,
+      team: driverTeams[driver] || "-",
+      points: Number(row?.points) || 0
+    };
+  });
+}
+
+function buildSeasonTeamStandings(season) {
+  const cleaned = new Map();
+
+  for (const row of season?.standings?.teams || []) {
+    const team = getCleanStandingTeamName(row?.team, season?.year, row?.points);
+    if (!team) continue;
+
+    const points = Number(row?.points) || 0;
+    const position = Number(row?.position) || 999;
+    const current = cleaned.get(team);
+
+    if (
+      !current ||
+      points > current.points ||
+      (points === current.points && position < current.position)
+    ) {
+      cleaned.set(team, { team, points, position });
+    }
+  }
+
+  const teamRows = Array.from(cleaned.values())
+    .sort((a, b) => b.points - a.points || a.team.localeCompare(b.team, "de"))
+    .map((row, index) => ({
+      position: index + 1,
+      team: row.team,
+      points: row.points
+    }));
+
+  return teamRows;
+}
+
+async function loadJsonWithFallback(urls) {
+  for (const url of urls) {
+    try {
+      const res = await fetch(url);
+      if (!res.ok) continue;
+      return await res.json();
+    } catch (_) {}
+  }
+
+  throw new Error(`Konnte keine der Dateien laden: ${urls.join(", ")}`);
 }
 
 // === Team & Fahrer: Siege und Podiums pro Saison auswerten ===
@@ -473,8 +633,8 @@ function computeTeamSeasonStats(teamName) {
 function trackCard(t) {
   const last = t.winners_last3?.[0];
   const lastTxt = last ? `${last.driver} (${last.season})` : "–";
-  const img = `<img class="thumb" src="${t.image}" alt="${t.name}"
-     onerror="this.src='https://picsum.photos/seed/${t.id}/640/360'">`;
+    const img = `<img class="thumb" src="${resolveAssetPath(t.image)}" alt="${t.name}"
+      onerror="this.src='https://picsum.photos/seed/${t.id}/640/360'">`;
 
   return `
     <article class="card" onclick="location.hash='#/track/${t.id}'">
@@ -714,46 +874,8 @@ function renderGallery() {
     // Fallback auf statische Tracks, wenn selectedYear nicht gesetzt ist
     cardsHTML = DATA.tracks.map(trackCard).join("");
   }
-  
-  // News-Sektion für die ausgewählte Saison (oder die aktuellste, falls keine Wahl)
-  const newsYear = selectedYear || (DATA_FULL?.seasons?.slice(-1)[0]?.year);
-  const latestRaces = newsYear ? getLatestRaces(newsYear) : [];
-  const newsHTML = latestRaces.length > 0 ? `
-    <section class="news-section">
-      <h2>Aktuelle News – Saison ${newsYear}</h2>
-      <div class="news-grid">
-        ${latestRaces.map(race => `
-          <article class="news-card">
-            <div class="news-header">
-              ${trophySVG(getTrophyColor(race.track))}
-              <h3>Der Große Preis von ${getStateForTrack(race.track)}</h3>
-              <span class="news-date">${getWeekendRange(race.date)}</span>
-            </div>
-            <div class="news-body">
-              <div class="news-winner">
-                <span class="badge-1st">1.</span>
-                <div>
-                  <strong>${race.winner}</strong>
-                  <em>${race.winnerTeam}</em>
-                </div>
-              </div>
-              <div class="news-podium">
-                <span class="badge-2nd">2.</span> ${race.second}
-              </div>
-              <div class="news-podium">
-                <span class="badge-3rd">3.</span> ${race.third}
-              </div>
-            </div>
-            <div class="news-content">
-              <p>${generateRaceReport(race)}</p>
-            </div>
-          </article>
-        `).join('')}
-      </div>
-    </section>
-  ` : '';
-  
-  app.innerHTML = `<section class="grid">${cardsHTML}</section>${newsHTML}`;
+
+  app.innerHTML = `<section class="grid">${cardsHTML}</section>`;
 }
 
 // ---------------------------------------------------------------
@@ -769,7 +891,7 @@ async function renderTeams() {
   const cards = (data.teams || [])
     .map(
       (t) => `
-    <article class="card team-card" onclick="location.hash='#/team/${t.id}'"
+    <article class="card team-card" onclick="location.hash='#/team/${t.id}'">
       <div class="team-card-body">
         <img class="team-logo" src="${resolveAssetPath(t.logo)}" alt="${t.name}"
              onerror="this.src='https://picsum.photos/seed/${t.id}/160/160'">
@@ -781,6 +903,118 @@ async function renderTeams() {
     .join("");
 
   app.innerHTML = `<section class="grid grid-teams">${cards}</section>`;
+}
+
+async function renderSeason(year) {
+  const seasonYear = Number(year);
+  const season = DATA_FULL?.seasons?.find(s => Number(s.year) === seasonYear);
+
+  if (!season) {
+    app.innerHTML = `<p style="padding:18px">Saison nicht gefunden.</p>`;
+    return;
+  }
+
+  try {
+    await getTeams();
+  } catch (_) {}
+
+  document.getElementById("title").textContent = `Saison ${seasonYear}`;
+  document.documentElement.style.setProperty("--team-color", "#004225");
+
+  selectedYear = seasonYear;
+  const sel = document.getElementById("Saison");
+  if (sel) sel.value = String(seasonYear);
+
+  const driverStandings = buildSeasonDriverStandings(season);
+  const teamStandings = buildSeasonTeamStandings(season);
+  const driverChampion = driverStandings[0];
+  const teamChampion = teamStandings[0];
+  const raceCount = (season.races || []).length;
+  const winnerImage = getSeasonWinnerImage(seasonYear);
+
+  const driverRows = driverStandings.map(row => `
+    <tr${row.position === 1 ? ` class="champion-row"` : ""}>
+      <td>${row.position}</td>
+      <td>${displayText(row.driver)}</td>
+      <td>${renderTeamLink(row.team)}</td>
+      <td>${row.points}</td>
+    </tr>
+  `).join("");
+
+  const teamRows = teamStandings.map(row => `
+    <tr${row.position === 1 ? ` class="champion-row"` : ""}>
+      <td>${row.position}</td>
+      <td>${renderTeamLink(row.team)}</td>
+      <td>${row.points}</td>
+    </tr>
+  `).join("");
+
+  app.innerHTML = `
+    <section class="section season-shell">
+      <div class="season-header">
+        <div class="season-header-copy">
+          <span class="season-kicker">Abschlussstand ${seasonYear}</span>
+          <h2>Saison ${seasonYear}</h2>
+          <p class="small">${raceCount} Rennen - Fahrerwertung und Konstrukteursmeisterschaft</p>
+        </div>
+        <figure class="season-winner-media">
+          <img
+            src="${winnerImage}"
+            alt="Saisonsieger ${displayText(driverChampion?.driver || "")} ${seasonYear}"
+            loading="lazy"
+            onerror="this.parentElement.style.display='none'">
+          <figcaption>Champion ${displayText(driverChampion?.driver || "-")}</figcaption>
+        </figure>
+      </div>
+
+      <div class="season-overview">
+        <article class="season-summary">
+          <span class="season-summary-label">Weltmeister</span>
+          <strong class="season-summary-title">${displayText(driverChampion?.driver || "-")}</strong>
+          <span class="season-summary-meta">${renderTeamLink(driverChampion?.team || "-")}</span>
+          <span class="season-summary-points">${driverChampion?.points || 0} Punkte</span>
+        </article>
+
+        <article class="season-summary">
+          <span class="season-summary-label">Konstrukteursmeister</span>
+          <strong class="season-summary-title">${displayText(teamChampion?.team || "-")}</strong>
+          <span class="season-summary-meta">Teamwertung Saison ${seasonYear}</span>
+          <span class="season-summary-points">${teamChampion?.points || 0} Punkte</span>
+        </article>
+      </div>
+
+      <div class="season-layout">
+        <article class="season-panel">
+          <h3>Abschlusstabelle Fahrer</h3>
+          <table class="table standings-table">
+            <thead>
+              <tr>
+                <th>Pos.</th>
+                <th>Fahrer</th>
+                <th>Team</th>
+                <th>Punkte</th>
+              </tr>
+            </thead>
+            <tbody>${driverRows}</tbody>
+          </table>
+        </article>
+
+        <article class="season-panel">
+          <h3>Konstrukteursmeisterschaft</h3>
+          <table class="table standings-table">
+            <thead>
+              <tr>
+                <th>Pos.</th>
+                <th>Team</th>
+                <th>Punkte</th>
+              </tr>
+            </thead>
+            <tbody>${teamRows}</tbody>
+          </table>
+        </article>
+      </div>
+    </section>
+  `;
 }
 
 // === Team-Farbe basierend auf Team-Namen ===
@@ -956,7 +1190,7 @@ function renderTrack(id) {
     <a class="back" href="#/">← Zurück</a>
 
     <section class="hero">
-      <img src="${t.image}" alt="${t.name}" onerror="this.src='https://picsum.photos/seed/${t.id}/800/450'">
+      <img src="${resolveAssetPath(t.image)}" alt="${t.name}" onerror="this.src='https://picsum.photos/seed/${t.id}/800/450'">
       <div class="track-side">
         <p class="description">${t.description || ""}</p>
       </div>
@@ -988,6 +1222,14 @@ function updateActiveTab() {
 
     if (
       !match &&
+      href === "/" &&
+      (raw === "/" || raw.startsWith("/track"))
+    ) {
+      match = true;
+    }
+
+    if (
+      !match &&
       href === "/teams" &&
       (raw === "/teams" || raw.startsWith("/team"))
     ) {
@@ -1014,6 +1256,12 @@ function route() {
     return renderTeams();
   }
 
+  // /season/:year
+  if (hash.startsWith("/season/")) {
+    const year = parseInt(hash.split("/")[2] || "", 10);
+    return renderSeason(year);
+  }
+
   // /track/:id
   if (hash.startsWith("/track/")) {
     const id = decodeURIComponent(hash.split("/")[2] || "");
@@ -1028,17 +1276,17 @@ function route() {
 // INIT
 // ---------------------------------------------------------------
 async function init() {
-  const res = await fetch("data.json");
-  DATA = await res.json();
+  DATA = await loadJsonWithFallback(["data.json"]);
 
   try {
-    const r2 = await fetch("data_full.json");
-    DATA_FULL = await r2.json();
+    DATA_FULL = await loadJsonWithFallback([
+      "data_full.cleaned.json",
+      "data_full.json"
+    ]);
   } catch (_) {}
 
   try {
-    const r3 = await fetch("data_full.original.json");
-    DATA_FULL_ORIG = await r3.json();
+    DATA_FULL_ORIG = await loadJsonWithFallback(["data_full.original.json"]);
   } catch (_) {}
 
   const sel = document.getElementById("Saison");
@@ -1054,6 +1302,10 @@ async function init() {
     sel.value = selectedYear;
     sel.addEventListener("change", function () {
       selectedYear = parseInt(this.value, 10);
+      if ((location.hash.slice(1) || "/").startsWith("/season/")) {
+        location.hash = `#/season/${selectedYear}`;
+        return;
+      }
       route();
     });
   }
