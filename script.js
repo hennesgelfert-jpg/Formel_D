@@ -151,6 +151,25 @@ function getTeamLogoPathByName(teamName) {
   return match?.logo ? resolveAssetPath(match.logo) : null;
 }
 
+function getTeamCarImage(teamName) {
+  const normalized = normalizeName(displayText(teamName));
+  const map = {
+    "audi wd 40 racing": "Audi_WD40_Racing.png",
+    "audi redline racing": "Audi_Redline_Racing.png",
+    "adac racing team": "ADAC_Racing_Team.png",
+    "dekra bmw motorsport": "Dekra_BMW.png",
+    "dhl racing": "DHL_Racing.png",
+    "liqui moly motorsport": "Liqui_Moly.png",
+    "mercedes amg petronas": "Mercedes_AMG.png",
+    "opel performance motorsport": "opel_performance.png",
+    "porsche motorsport": "Porsch_Motorsports.png",
+    "aral mini racing": "Aral_Mini.png"
+  };
+
+  const fileName = map[normalized];
+  return fileName ? resolveAssetPath(`Car_Pics/${fileName}`) : null;
+}
+
 function renderTeamLink(teamName) {
   const label = displayText(teamName).trim() || "-";
   const id = getTeamIdByName(label);
@@ -1262,6 +1281,8 @@ async function renderTeam(id) {
     return;
   }
 
+  const carImage = getTeamCarImage(team.name);
+
   // Echte Stats aus den Daten berechnen
   const { seasons, team: teamStats, drivers } = computeTeamDriverStats(team.name);
   const tenure = computeTeamTenures(team.name);  // Historie (Stints, aktueller Kader)
@@ -1283,19 +1304,27 @@ async function renderTeam(id) {
           Team-Gesamtsiege: <strong>${teamStats.totalWins}</strong> ·
           Team-Podiums: <strong>${teamStats.totalPodiums}</strong>
         </div>
-        ${podiumTracks.length > 0 ? `
-        <div class="podium-tracks">
-          <h4>Podium-Strecken:</h4>
-          <div class="track-cards">
-            ${podiumTracks.map(track => `
-              <div class="track-card">
-                <img src="${getTrackImage(track)}" alt="${track}" onerror="this.src='images/placeholder.jpg'">
-                <div class="track-name">${track}</div>
+        <div class="hero-meta">
+          ${podiumTracks.length > 0 ? `
+            <div class="podium-tracks">
+              <h4>Podium-Strecken:</h4>
+              <div class="track-cards">
+                ${podiumTracks.map(track => `
+                  <div class="track-card">
+                    <img src="${getTrackImage(track)}" alt="${track}" onerror="this.src='images/placeholder.jpg'">
+                    <div class="track-name">${track}</div>
+                  </div>
+                `).join('')}
               </div>
-            `).join('')}
-          </div>
+            </div>
+          ` : ''}
+          ${carImage ? `
+            <figure class="team-car-hero">
+              <img src="${carImage}" alt="${team.name} Rennwagen" loading="lazy" onerror="this.src='images/placeholder.jpg'">
+              <figcaption>livery 2029</figcaption>
+            </figure>
+          ` : ''}
         </div>
-        ` : ''}
       </div>
     </section>
 
@@ -1376,6 +1405,7 @@ async function renderTeam(id) {
 // TRACKDETAIL — bleibt dein vorhandener Code (stark gekürzt)
 // ---------------------------------------------------------------
 function renderTrack(id) {
+  setTeamHeaderImage(null);
   const t = DATA.tracks.find((x) => x.id === id);
   if (!t) {
     app.innerHTML = `<p style="padding:18px">Strecke nicht gefunden.</p>`;
