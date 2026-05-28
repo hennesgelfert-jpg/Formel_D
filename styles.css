@@ -407,6 +407,10 @@ select option {
   border-color: rgba(0, 200, 83, 0.3);
 }
 
+.track-card[onclick] {
+  cursor: pointer;
+}
+
 .track-card img {
   width: 100%;
   height: 80px;

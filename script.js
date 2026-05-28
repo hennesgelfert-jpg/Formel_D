@@ -563,6 +563,7 @@ function getTrackImage(trackName) {
     "Nordküsten Kurzstrecke Schleswig Holstein": "schleswig-holstein-küstenkurs.jpg",
     "Breisgau Sprintkurs Freiburg": "breisgau-sprintkurs.jpg",
     "Senftenberg See Rundkurs": "senftenberg-seerundkurs.jpg",
+    "Senftenberg–See–Rundkurs": "senftenberg-seerundkurs.jpg",
     "Bodensee Ring Konstanz (Stadtkurs)": "stadtkurs-konstanz.jpg",
     "Sachsenring (Finale)": "sachsenring.jpg",
     "Breisgau–Sprintkurs Freiburg": "breisgau-sprintkurs.jpg",
@@ -856,13 +857,15 @@ function getTrackIdByName(trackName) {
     "Tempelhofer Feld – Berlin Rundkurs": "tempelhofer-feld-berlin-rundkurs"
   };
   
+  const normalizedTrackName = normalizeName(trackName);
+  
   // Direkt aus Mapping-Tabelle
   if (trackNameToId[trackName]) {
     return trackNameToId[trackName];
   }
   
-  // Fallback: versuche Direct-Match in DATA.tracks
-  const track = DATA.tracks.find(t => (t.name || '').toLowerCase() === trackName.toLowerCase());
+  // Fallback: suche nach normalisiertem Namen in DATA.tracks
+  const track = DATA.tracks.find(t => normalizeName(t.name || '') === normalizedTrackName);
   if (track?.id) return track.id;
   
   return null;
@@ -1309,12 +1312,15 @@ async function renderTeam(id) {
             <div class="podium-tracks">
               <h4>Podium-Strecken:</h4>
               <div class="track-cards">
-                ${podiumTracks.map(track => `
-                  <div class="track-card">
-                    <img src="${getTrackImage(track)}" alt="${track}" onerror="this.src='images/placeholder.jpg'">
-                    <div class="track-name">${track}</div>
-                  </div>
-                `).join('')}
+                ${podiumTracks.map(track => {
+                  const trackId = getTrackIdByName(track);
+                  return `
+                    <div class="track-card" ${trackId ? `onclick="location.hash='#/track/${trackId}'"` : ''}>
+                      <img src="${getTrackImage(track)}" alt="${track}" onerror="this.src='images/placeholder.jpg'">
+                      <div class="track-name">${track}</div>
+                    </div>
+                  `;
+                }).join('')}
               </div>
             </div>
           ` : ''}
@@ -1405,7 +1411,6 @@ async function renderTeam(id) {
 // TRACKDETAIL — bleibt dein vorhandener Code (stark gekürzt)
 // ---------------------------------------------------------------
 function renderTrack(id) {
-  setTeamHeaderImage(null);
   const t = DATA.tracks.find((x) => x.id === id);
   if (!t) {
     app.innerHTML = `<p style="padding:18px">Strecke nicht gefunden.</p>`;
