@@ -324,7 +324,7 @@ select option {
   font-weight: 700;
 }
 
-..hero-subtitle {
+.hero-subtitle {
   color: var(--muted);
   font-size: 14px;
   margin-top: 4px;
