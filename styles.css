@@ -1,4 +1,4 @@
-:root {
+﻿:root {
   --bg: #0a0a0c;
   --fg: #f0f0f2;
   --muted: #9a9aa5;
@@ -147,24 +147,31 @@ h1 {
 }
 
 .sponsor-logo {
-  height: 75px;
-  width: auto;
-  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.3));
-  transition:
-    transform 0.25s,
-    filter 0.25s;
-  cursor: pointer;
+  width: 78px;
+  height: 58px;
+  object-fit: contain;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  mix-blend-mode: multiply;
+  filter: brightness(1.6) drop-shadow(0 2px 5px rgba(0, 0, 0, 0.28));
+  transition: transform 0.25s, filter 0.25s;
 }
 
-.sponsor-logo-wide {
-  height: 75px;
-  width: 140px;
+.sponsor-logo-vw {
+  width: 190px;
+  filter: brightness(0) invert(1) drop-shadow(0 2px 5px rgba(0, 0, 0, 0.28));
+  mix-blend-mode: normal;
+}
+
+.sponsor-logo-r {
+  width: 112px;
+  mix-blend-mode: multiply;
 }
 
 .sponsor-logo:hover {
-  transform: scale(1.15) translateY(-2px);
-  filter: drop-shadow(0 6px 16px rgba(255, 255, 255, 0.2))
-    drop-shadow(0 0 12px rgba(213, 31, 38, 0.3));
+  transform: scale(1.08) translateY(-2px);
+  filter: brightness(1.6) drop-shadow(0 5px 10px rgba(0, 0, 0, 0.4));
 }
 
 .hero-meta {
@@ -254,7 +261,7 @@ select option {
 --------------------------------------------------------- */
 .grid {
   display: grid;
-  /* größere Karten: min width erhöht, so füllen sie Seiten besser */
+  /* grÃ¶ÃŸere Karten: min width erhÃ¶ht, so fÃ¼llen sie Seiten besser */
   grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
   gap: 18px;
   padding: 20px;
@@ -286,7 +293,7 @@ select option {
   width: 100%;
   object-fit: cover;
   background: #0b0d12;
-  /* leicht größere Vorschaubilder */
+  /* leicht grÃ¶ÃŸere Vorschaubilder */
   height: auto;
 }
 
@@ -454,7 +461,7 @@ a.back:hover {
 --------------------------------------------------------- */
 .grid.grid-teams {
   display: grid;
-  /* weniger Spalten standardmäßig, größere Team-Kacheln */
+  /* weniger Spalten standardmÃ¤ÃŸig, grÃ¶ÃŸere Team-Kacheln */
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 20px;
   padding: 20px;
@@ -499,7 +506,7 @@ a.back:hover {
   padding: 10px;
 }
 
-/* Druck-Optimierungen: A4 besser ausfüllen */
+/* Druck-Optimierungen: A4 besser ausfÃ¼llen */
 @media print {
   :root { --bg: #ffffff; --fg: #000000; }
   body { background: white; color: black; }
@@ -1090,18 +1097,22 @@ a.back:hover {
     padding: 8px 10px;
   }
 
-  .sponsor-logo,
-  .sponsor-logo-wide {
-    height: 55px;
+  .sponsor-logo {
+    width: 62px;
+    height: 48px;
+    object-fit: contain;
+    background: transparent;
+    border: 0;
+    mix-blend-mode: multiply;
   }
-}
 
-/* ---------------------------------------------------------
-   LISTS
---------------------------------------------------------- */
-ul {
-  margin: 8px 0 0 18px;
-}
+  .sponsor-logo-vw {
+    width: 130px;
+  }
+
+  .sponsor-logo-r {
+    width: 82px;
+  }
 
 /* ---------------------------------------------------------
    SECTIONS
@@ -1122,3 +1133,4 @@ ul {
 .tenure h4 { margin: 0 0 8px; }
 .tenure ul { margin: 0; padding-left: 18px; }
 @media (max-width: 900px) { .tenure { grid-template-columns: 1fr; } }
+

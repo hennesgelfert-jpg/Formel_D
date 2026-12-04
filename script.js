@@ -940,12 +940,16 @@ function formatRaceDate(dateStr) {
     );
 
     const monthDisplay = (d) => d.toLocaleString("de-DE", { month: "long" });
+    return `${startDate.getDate()}. ${monthDisplay(startDate)} bis ${endDate.getDate()}. ${monthDisplay(endDate)} ${endDate.getFullYear()}`;
+    /*
     if (startDate.getMonth() === endDate.getMonth()) {
       return `${startDate.getDate()}.â€“${endDate.getDate()}. ${monthDisplay(startDate)} ${startDate.getFullYear()}`;
     }
     return `${startDate.getDate()}. ${monthDisplay(startDate)} â€“ ${endDate.getDate()}. ${monthDisplay(endDate)} ${startDate.getFullYear()}`;
   }
 
+    */
+  }
   return getWeekendRange(dateStr);
 }
 
@@ -991,6 +995,8 @@ function getWeekendRange(dateStr) {
   endDate.setDate(startDate.getDate() + 2);
 
   const monthDisplay = (d) => d.toLocaleString('de-DE', { month: 'long' });
+  return `${startDate.getDate()}. ${monthDisplay(startDate)} bis ${endDate.getDate()}. ${monthDisplay(endDate)} ${endDate.getFullYear()}`;
+  /*
   if (startDate.getMonth() === endDate.getMonth()) {
     return `${startDate.getDate()}.–${endDate.getDate()}. ${monthDisplay(startDate)} ${startDate.getFullYear()}`;
   }
@@ -998,6 +1004,8 @@ function getWeekendRange(dateStr) {
 }
 
 // === Helfer: Farbe für Trophäe pro Strecke ===
+*/
+}
 function getTrophyColor(trackName) {
   const palette = ['#FFD700','#C0C0C0','#CD7F32','#d32f2f','#0066cc','#003366','#6B0033','#00D4FF','#004D00'];
   if (!trackName) return palette[0];

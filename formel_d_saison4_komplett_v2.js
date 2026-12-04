@@ -530,7 +530,7 @@ const formelDSaison4 = {
     {
       "rennen_nummer": 2,
       "strecke": "Hockenheimring (Kurzlayout)",
-      "datum": "Fr.–So. 22.03.2029–24.03.2029",
+      "datum": "Fr.–So. 23.03.2029–25.03.2029",
       "distanz_runden": 62,
       "basis_rundenzeit": "1:10.00",
       "wetter": "Wechselhaft, vereinzelte Schauer",
@@ -972,7 +972,7 @@ const formelDSaison4 = {
     {
       "rennen_nummer": 3,
       "strecke": "Senftenberg–See–Rundkurs",
-      "datum": "Fr.–So. 03.04.2029–05.04.2029",
+      "datum": "Fr.–So. 06.04.2029–08.04.2029",
       "distanz_runden": 73,
       "basis_rundenzeit": "1:05.00",
       "wetter": "Heiß, 29–34°C",
@@ -1414,7 +1414,7 @@ const formelDSaison4 = {
     {
       "rennen_nummer": 4,
       "strecke": "Nürburgring (verkürzt)",
-      "datum": "Fr.–So. 14.04.2029–16.04.2029",
+      "datum": "Fr.–So. 13.04.2029–15.04.2029",
       "distanz_runden": 60,
       "basis_rundenzeit": "1:12.00",
       "wetter": "Leichter Regen, 10–15°C",
@@ -1855,7 +1855,7 @@ const formelDSaison4 = {
     {
       "rennen_nummer": 5,
       "strecke": "Schleizer Dreieck",
-      "datum": "Fr.–So. 26.04.2029–28.04.2029",
+      "datum": "Fr.–So. 27.04.2029–29.04.2029",
       "distanz_runden": 55,
       "basis_rundenzeit": "1:19.00",
       "wetter": "Starker Regen, 9–12°C",
@@ -2295,7 +2295,7 @@ const formelDSaison4 = {
     {
       "rennen_nummer": 6,
       "strecke": "Sachsenring (Finale)",
-      "datum": "Fr.–So. 10.05.2029–12.05.2029",
+      "datum": "Fr.–So. 11.05.2029–13.05.2029",
       "distanz_runden": 56,
       "basis_rundenzeit": "1:15.00",
       "wetter": "Sonnig, 20–27°C",
@@ -2737,7 +2737,7 @@ const formelDSaison4 = {
     {
       "rennen_nummer": 7,
       "strecke": "Motorsport Arena Oschersleben",
-      "datum": "Fr.–So. 24.05.2029–26.05.2029",
+      "datum": "Fr.–So. 25.05.2029–27.05.2029",
       "distanz_runden": 64,
       "basis_rundenzeit": "1:11.00",
       "wetter": "Heiß, 29–34°C",
@@ -3179,7 +3179,7 @@ const formelDSaison4 = {
     {
       "rennen_nummer": 8,
       "strecke": "Breisgau–Sprintkurs Freiburg",
-      "datum": "Fr.–So. 07.06.2029–09.06.2029",
+      "datum": "Fr.–So. 08.06.2029–10.06.2029",
       "distanz_runden": 59,
       "basis_rundenzeit": "1:13.00",
       "wetter": "Starker Regen, 9–12°C",
@@ -3619,7 +3619,7 @@ const formelDSaison4 = {
     {
       "rennen_nummer": 9,
       "strecke": "Bodensee–Ring Konstanz (Stadtkurs)",
-      "datum": "Fr.–So. 18.06.2029–20.06.2029",
+      "datum": "Fr.–So. 22.06.2029–24.06.2029",
       "distanz_runden": 70,
       "basis_rundenzeit": "1:07.00",
       "wetter": "Heiß, 29–34°C",
@@ -4061,7 +4061,7 @@ const formelDSaison4 = {
     {
       "rennen_nummer": 10,
       "strecke": "Lausitzring",
-      "datum": "Fr.–So. 04.07.2029–06.07.2029",
+      "datum": "Fr.–So. 06.07.2029–08.07.2029",
       "distanz_runden": 58,
       "basis_rundenzeit": "1:14.00",
       "wetter": "Starker Regen, 9–12°C",
@@ -4501,7 +4501,7 @@ const formelDSaison4 = {
     {
       "rennen_nummer": 11,
       "strecke": "Tempelhofer Feld – Berlin Rundkurs",
-      "datum": "Fr.–So. 17.07.2029–19.07.2029",
+      "datum": "Fr.–So. 20.07.2029–22.07.2029",
       "distanz_runden": 70,
       "basis_rundenzeit": "1:08.00",
       "wetter": "Wechselhaft, vereinzelte Schauer",
@@ -4943,7 +4943,7 @@ const formelDSaison4 = {
     {
       "rennen_nummer": 12,
       "strecke": "Norisring – Nürnberg (Stadtkurs)",
-      "datum": "Fr.–So. 29.07.2029–31.07.2029",
+      "datum": "Fr.–So. 03.08.2029–05.08.2029",
       "distanz_runden": 72,
       "basis_rundenzeit": "1:06.00",
       "wetter": "Wechselhaft, vereinzelte Schauer",
@@ -5385,7 +5385,7 @@ const formelDSaison4 = {
     {
       "rennen_nummer": 13,
       "strecke": "Nordküsten–Kurzstrecke Schleswig-Holstein",
-      "datum": "Fr.–So. 09.08.2029–11.08.2029",
+      "datum": "Fr.–So. 10.08.2029–12.08.2029",
       "distanz_runden": 74,
       "basis_rundenzeit": "1:04.00",
       "wetter": "Wechselhaft, vereinzelte Schauer",
